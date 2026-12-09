@@ -1,0 +1,2028 @@
+- id: pet_kaludiya
+  num: 308
+  element: Bug
+  baseStats:
+    hp: 180
+    atk: 170
+    def: 159
+    spa: 165
+    spd: 162
+    spe: 164
+  heightRange:
+  - 60
+  - 65
+  weightRange:
+  - 98
+  - 103
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_cisha
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shunci
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xingci_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xingci_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xingci_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xingci_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xingci_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_duzhe
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xiexing
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yecha
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jiaosha
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_hudie
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lveduo
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xiewu
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_gelie
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xiejia
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xieshi
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zhiming
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yedieshuangshan
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_liuxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shunci
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingci
+    level: 60
+    hidden: true
+- id: pet_aieluosi
+  num: 309
+  element: Flying
+  baseStats:
+    hp: 180
+    atk: 164
+    def: 161
+    spa: 170
+    spd: 160
+    spe: 165
+  heightRange:
+  - 85
+  - 93
+  weightRange:
+  - 99
+  - 104
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_baoji
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_feixing
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_tianxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_tianxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_tianxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_tianxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_tianxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_yiji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_huanbu
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_sheshoubiaoji
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jinyansheji
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lianshe
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yixi
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_chongneng
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zhimingsheji
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_luanshe
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_juqi
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_juji
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jianmangshanyao
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_huixing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_feixing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_tianxing
+    level: 60
+    hidden: true
+- id: pet_yiaoniya
+  num: 310
+  element: Fighting
+  baseStats:
+    hp: 180
+    atk: 175
+    def: 168
+    spa: 161
+    spd: 160
+    spe: 156
+  heightRange:
+  - 84
+  - 89
+  weightRange:
+  - 97
+  - 102
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_fengmang
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_yuexi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xuanxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xuanxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xuanxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xuanxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xuanxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhongji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_nilin
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_liren
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_fengli
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_manjiaoji
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mantijianta
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuanwei
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jianfeng
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qixi
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jijiaozhili
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qijiaoshuanglian
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_aisikaliba
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yunxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yuexi
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuanxing
+    level: 60
+    hidden: true
+- id: pet_jiamouaosi
+  num: 311
+  element: Ice
+  baseStats:
+    hp: 180
+    atk: 161
+    def: 161
+    spa: 172
+    spd: 172
+    spe: 164
+  heightRange:
+  - 87
+  - 92
+  weightRange:
+  - 92
+  - 97
+  genderRatio:
+  - 10
+  - 0
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_binghuan
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xingzuan
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_fanxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_fanxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_fanxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_fanxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_fanxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_bingqiu
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bingshuang
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bingjiehuan
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lengkubingshu
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lengkushanji
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_dongjiebingxing
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_dongjiezhichu
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bingjieshenyuan
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_binglingcaijue
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_binglingjiu
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bingjieshu
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jiguangchengjie
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jixing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingzuan
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_fanxing
+    level: 60
+    hidden: true
+- id: pet_yabaifeika
+  num: 312
+  element: Water
+  baseStats:
+    hp: 180
+    atk: 158
+    def: 162
+    spa: 175
+    spd: 162
+    spe: 163
+  heightRange:
+  - 85
+  - 90
+  weightRange:
+  - 96
+  - 101
+  genderRatio:
+  - 10
+  - 0
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_dayi
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuici
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuixing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuixing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuixing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuixing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuixing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_paida
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_shuipao
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuilian
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuedu
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mogongjingji
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zuanshishuixing
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mozuanyingci
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuehongxili
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shufushuizao
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shenyuanqianghua
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuexingyuci
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shenyuanxuanwo
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mogongshengyan
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuici
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuixing
+    level: 60
+    hidden: true
+- id: pet_shiang
+  num: 313
+  element: Grass
+  baseStats:
+    hp: 181
+    atk: 172
+    def: 172
+    spa: 162
+    spd: 162
+    spe: 151
+  heightRange:
+  - 105
+  - 110
+  weightRange:
+  - 58
+  - 63
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_baicao
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xuanci
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_chenxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_chenxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_chenxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_chenxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_chenxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhongji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lvying
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_baicaofengmao
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_milinzhibi
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuancao
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bilvciji
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lvxizhiquan
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_linzhigu
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bilincixi
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_caojing
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuijingqiang
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingchenxuanzhuangong
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_chenxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xuanci
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_chenxing_star
+    level: 60
+    hidden: true
+- id: pet_aludiba
+  num: 314
+  element: Ground
+  baseStats:
+    hp: 183
+    atk: 171
+    def: 170
+    spa: 160
+    spd: 165
+    spe: 151
+  heightRange:
+  - 92
+  - 97
+  weightRange:
+  - 105
+  - 110
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_rennai
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_manxi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_jinxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_jinxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_jinxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_jinxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_jinxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhongji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qiangjiantipo
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mengliezhuangji
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yanshijupao
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yeniuzhixin
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yemanchongzhuang
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mengniuzhijiao
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_manniuyazhi
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_juhezhili
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_manxingbadao
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_juxinghaojiao
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_taitanxinxing
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zhuixing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_manxi
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jinxing
+    level: 60
+    hidden: true
+- id: pet_sajia
+  num: 315
+  element: Psychic
+  baseStats:
+    hp: 183
+    atk: 163
+    def: 160
+    spa: 172
+    spd: 161
+    spe: 164
+  heightRange:
+  - 90
+  - 96
+  weightRange:
+  - 99
+  - 104
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_lingxi
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shunquan
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuangxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuangxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuangxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuangxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shuangxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhongji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_guangzhinian
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuangzilianji
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuangshenganying
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yiciyuankongjian
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuangzimigong
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_huanmoquan
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yingzhinian
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_huimieciyuan
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mingxiangkuilei
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_huanlongmohuangquan
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yinhexingbao
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuoxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shunquan
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuangxing
+    level: 60
+    hidden: true
+- id: pet_manigete
+  num: 316
+  element: Shadow
+  baseStats:
+    hp: 182
+    atk: 172
+    def: 162
+    spa: 158
+    spd: 166
+    spe: 160
+  heightRange:
+  - 59
+  - 64
+  weightRange:
+  - 100
+  - 105
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_shiqi
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_qianci
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_qianxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_qianxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_qianxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_qianxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_qianxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhongji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jiaoli
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_linqi
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_juxieqiansha
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_juxiejiaosha
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shiguihunfan
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_hengxingbadao
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shiguichanrao
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shiqihuanrao
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shiqimingjiebo
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shiqiguicangyan
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shiqihunzangpo
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_hengxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qianci
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qianxing
+    level: 60
+    hidden: true
+- id: pet_yiliyasi
+  num: 317
+  element: Fire
+  baseStats:
+    hp: 180
+    atk: 176
+    def: 160
+    spa: 160
+    spd: 164
+    spe: 160
+  heightRange:
+  - 86
+  - 91
+  weightRange:
+  - 59
+  - 64
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_liexue
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_bushi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_mangxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_mangxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_mangxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_mangxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_mangxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhongji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_haodangqishi
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xiongshifanpu
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_liehuozhan
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jinshipo
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shuangrenjiaochazhan
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yanjinliren
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_paoxiaocangqiong
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xiongxionglieyan
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_ruorouqiangshi
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_jinshishuangren
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shandianguangsuquan
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_yaoxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_bushi
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_mangxing
+    level: 60
+    hidden: true
+- id: pet_ashimita
+  num: 318
+  element: Mystery
+  baseStats:
+    hp: 182
+    atk: 164
+    def: 160
+    spa: 169
+    spd: 165
+    spe: 160
+  heightRange:
+  - 119
+  - 124
+  weightRange:
+  - 59
+  - 64
+  genderRatio:
+  - 10
+  - 0
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_shaluo
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_zhushan
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xianxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xianxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xianxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xianxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_xianxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xiangji
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_ningshen
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shenzhichengjie
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_huanyingmizong
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shaluozhiguo
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xinyan
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shenzhibihu
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shenyouhudun
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shaluoshuangshu
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_tianmoxiangfu
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_tianwubaolun
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_liudaolunhui
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_canxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zhushan
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xianxing
+    level: 60
+    hidden: true
+- id: pet_tonghu
+  num: 319
+  element: Light
+  baseStats:
+    hp: 181
+    atk: 171
+    def: 164
+    spa: 163
+    spd: 160
+    spe: 161
+  heightRange:
+  - 120
+  - 125
+  weightRange:
+  - 61
+  - 66
+  genderRatio:
+  - 0
+  - 10
+  ability:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_ability_longhun
+  emblem:
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_shunshan
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_baxing_baoshi
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_baxing_baoshi_lv2
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_baxing_baoshi_lv3
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_baxing_baoshi_lv4
+  - $ref:
+      projectId: golden-zodiac-community
+      kind: mark
+      id: mark_emblem_baxing_baoshi_lv5
+  learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: base
+        kind: skill
+        id: skill_zhuangji
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_longquan
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_cuilian
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qianchuibailian
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_zhimingyiquan
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_tianlongdun
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_longzhaozhanxiang
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_posui
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lushanshenglongba
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lushanlongfeixiang
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lushankanglongba
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_qianrenyanwu
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_lushanbailongba
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_xingxiu
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_longxing
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_shunshan
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: skill
+        id: skill_baxing
+    level: 60
+    hidden: true

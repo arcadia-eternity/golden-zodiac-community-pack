@@ -1,0 +1,103 @@
+- id: mark_yijiyecha
+  config:
+    persistent: true
+  effect:
+  - effect_mark_increase_outgoing_physical_damage_35_percent
+- id: mark_yijihudie
+  config:
+    persistent: true
+  behaviors:
+  - useId: apply-strong-bleeding-on-special-hit-50
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: apply-strong-bleeding-on-special-hit-50
+- id: mark_boduo
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: limit-next-round-attack-damage-to-one-hundred
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: limit-next-round-attack-damage-to-one-hundred
+- id: mark_xieshihuifu
+  config:
+    persistent: false
+    duration: 3
+    durationClock:
+      kind: globalRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  effect:
+  - effect_mark_heal_self_50_turn_end
+- id: mark_erjiyecha
+  config:
+    persistent: true
+  behaviors:
+  - useId: boost-physical-damage-forty-five-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: boost-physical-damage-forty-five-percent
+- id: mark_erjihudie
+  config:
+    persistent: true
+  behaviors:
+  - useId: apply-strong-bleeding-on-special-hit-70
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: apply-strong-bleeding-on-special-hit-70
+- id: mark_sheshoubiaoji
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+  effect:
+  - effect_mark_increase_incoming_attack_damage_35
+- id: mark_chongneng
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: boost-next-round-damage-fifty-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: boost-next-round-damage-fifty-percent
+- id: mark_jianmangshanyao
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: boost-next-round-critical-rate-twenty
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: boost-next-round-critical-rate-twenty

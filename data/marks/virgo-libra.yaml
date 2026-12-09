@@ -1,0 +1,68 @@
+- id: mark_shenzhichengjie
+  config:
+    duration: 5
+    persistent: false
+  behaviors:
+    - useId: reflect-fifteen-percent-damage
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: reflect-fifteen-percent-damage
+- id: mark_shenzhibihu
+  config:
+    duration: 5
+    persistent: false
+  behaviors:
+    - useId: reduce-incoming-damage-fifteen-percent
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: reduce-incoming-damage-fifteen-percent
+- id: mark_shaluoshuangshu
+  config:
+    duration: 5
+    persistent: false
+  behaviors:
+    - useId: heal-one-eighth-each-turn
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: heal-one-eighth-each-turn
+- id: mark_shenyouhudun
+  config:
+    isShield: true
+    persistent: true
+    stackable: true
+    stackStrategy: "max"
+    maxStacks: 120
+    defaultStacks: 120
+  behaviors:
+    - useId: retaliate-fifty-on-shield-depletion
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: retaliate-fifty-on-shield-depletion
+- id: mark_qianchuibailian
+  config:
+    persistent: true
+  behaviors:
+    - useId: heal-thirty-if-attack-higher
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: heal-thirty-if-attack-higher
+- id: mark_tianlongdun
+  config:
+    persistent: true
+  behaviors:
+    - useId: reduce-next-damage-thirty-five-percent
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: reduce-next-damage-thirty-five-percent

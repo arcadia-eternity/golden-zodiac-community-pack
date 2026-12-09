@@ -1,0 +1,12 @@
+- id: mark_xingxiulingyu
+  tags:
+    - immune_star_shift
+  config:
+    persistent: true
+  behaviors:
+    - useId: add-fifteen-to-combat-stats
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: add-fifteen-to-combat-stats

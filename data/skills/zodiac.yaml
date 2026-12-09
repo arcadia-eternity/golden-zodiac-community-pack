@@ -1,0 +1,2022 @@
+- id: skill_duzhe
+  element: Bug
+  category: Special
+  power: 60
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_add_mark_opponent_zhongdu_10_percent
+- id: skill_xiexing
+  element: Normal
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spe_1_stage
+  target: self
+- id: skill_yecha
+  element: Bug
+  category: Physical
+  power: 65
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: equip-first-yaksha
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: equip-first-yaksha
+- id: skill_jiaosha
+  element: Bug
+  category: Physical
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: minimum-eighth-target-hp-with-yaksha
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: minimum-eighth-target-hp-with-yaksha
+- id: skill_hudie
+  element: Bug
+  category: Special
+  power: 65
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: equip-first-butterfly
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: equip-first-butterfly
+- id: skill_lveduo
+  element: Bug
+  category: Special
+  power: 65
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: deprive-with-first-butterfly
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: deprive-with-first-butterfly
+- id: skill_xiewu
+  element: Normal
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: raise-attack-and-special-defense-with-equipped-weapons
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-attack-and-special-defense-with-equipped-weapons
+  target: self
+- id: skill_gelie
+  element: Bug
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: refresh-strong-bleeding
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: refresh-strong-bleeding
+- id: skill_xiejia
+  element: Bug
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: bypass-shield-with-first-yaksha
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: bypass-shield-with-first-yaksha
+- id: skill_xieshi
+  element: Normal
+  category: Special
+  power: 65
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: gain-recovery-against-strong-bleeding
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-recovery-against-strong-bleeding
+- id: skill_zhiming
+  element: Normal
+  category: Physical
+  power: 90
+  rage: 25
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: raise-critical-rate-with-both-first-weapons
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-critical-rate-with-both-first-weapons
+- id: skill_yedieshuangshan
+  element: Bug
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: replace-first-weapons-with-both-second-weapons
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: replace-first-weapons-with-both-second-weapons
+- id: skill_xingxiu
+  element: Normal
+  category: Status
+  power: 0
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: grant-star-field-to-user
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-star-field-to-user
+  target: self
+- id: skill_liuxing
+  element: Normal
+  category: Physical
+  power: 45
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: add-strike-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-strike-in-star-field
+  multihit: 2
+- id: skill_shunci
+  element: Bug
+  category: Physical
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_xingci
+  element: Normal
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_add_mark_bizhong
+  sureHit: true
+- id: skill_zhuangji
+  element: Normal
+  category: Physical
+  power: 35
+  rage: 0
+  accuracy: 95
+  sureHit: true
+- id: skill_huanbu
+  element: Flying
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spe_1_stage
+  target: self
+- id: skill_sheshoubiaoji
+  element: Flying
+  category: Special
+  power: 50
+  rage: 10
+  accuracy: 95
+  behaviors:
+  - useId: apply-archer-target
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: apply-archer-target
+- id: skill_jinyansheji
+  element: Flying
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: silence-on-thirty-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: silence-on-thirty-percent
+- id: skill_lianshe
+  element: Normal
+  category: Special
+  power: 30
+  rage: 20
+  accuracy: 95
+  multihit:
+  - 3
+  - 4
+- id: skill_yixi
+  element: Flying
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  effect:
+  - effect_skill_reduce_target_accuracy_15_for_5_turns
+- id: skill_chongneng
+  element: Flying
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: grant-next-round-charged-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-next-round-charged-damage
+- id: skill_zhimingsheji
+  element: Flying
+  category: Special
+  power: 80
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: raise-critical-rate-against-archer-target
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-critical-rate-against-archer-target
+- id: skill_luanshe
+  element: Flying
+  category: Special
+  power: 20
+  rage: 25
+  accuracy: 95
+  multihit:
+  - 4
+  - 7
+- id: skill_juqi
+  element: Flying
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spa_1_stage
+  target: self
+- id: skill_juji
+  element: Flying
+  category: Special
+  power: 100
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: guarantee-hit-against-archer-target
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: guarantee-hit-against-archer-target
+  sureHit: false
+- id: skill_jianmangshanyao
+  element: Flying
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: grant-next-round-critical-rate
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-next-round-critical-rate
+- id: skill_huixing
+  element: Normal
+  category: Special
+  power: 70
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: add-comet-critical-rate-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-comet-critical-rate-in-star-field
+- id: skill_feixing
+  element: Flying
+  category: Special
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_tianxing
+  element: Normal
+  category: Special
+  power: 70
+  rage: 20
+  accuracy: 45
+  behaviors:
+  - useId: guarantee-critical-on-consecutive-attempts
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: guarantee-critical-on-consecutive-attempts
+- id: skill_nilin
+  element: Fighting
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_def_1_stage
+  target: self
+- id: skill_liren
+  element: Fighting
+  category: Physical
+  power: 65
+  rage: 10
+  accuracy: 95
+  behaviors:
+  - useId: higher-def-adds-half-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: higher-def-adds-half-damage
+- id: skill_manjiaoji
+  element: Fighting
+  category: Physical
+  power: 85
+  rage: 20
+  accuracy: 95
+  effect:
+  - effect_skill_heal_25_percent_damage_dealt
+- id: skill_mantijianta
+  element: Normal
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: minimum-ninety-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: minimum-ninety-damage
+- id: skill_xuanwei
+  element: Normal
+  category: Special
+  power: 80
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: reflect-quarter-on-first-action
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: reflect-quarter-on-first-action
+- id: skill_jianfeng
+  element: Fighting
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: higher-atk-adds-half-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: higher-atk-adds-half-damage
+- id: skill_qixi
+  element: Normal
+  category: Special
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_jijiaozhili
+  element: Fighting
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_raise_atk_1_stage
+  - effect_skill_raise_def_1_stage
+  target: self
+- id: skill_qijiaoshuanglian
+  element: Fighting
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: higher-atk-and-def-adds-half-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: higher-atk-and-def-adds-half-damage
+- id: skill_aisikaliba
+  element: Fighting
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: higher-atk-adds-fifty-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: higher-atk-adds-fifty-damage
+- id: skill_yunxing
+  element: Normal
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: star-field-adds-sixty-five-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-field-adds-sixty-five-damage
+- id: skill_yuexi
+  element: Fighting
+  category: Physical
+  power: 65
+  rage: 20
+  accuracy: 80
+  priority: 1
+- id: skill_xuanxing
+  element: Normal
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-speed-35-next-round
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-speed-35-next-round
+- id: skill_bingshuang
+  element: Ice
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spa_1_stage
+  target: self
+- id: skill_bingjiehuan
+  element: Ice
+  category: Special
+  power: 70
+  rage: 10
+  accuracy: 95
+  behaviors:
+  - useId: grant-ice-ring
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-ice-ring
+- id: skill_lengkubingshu
+  element: Ice
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: ten-power-per-ice-ring
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: ten-power-per-ice-ring
+- id: skill_lengkushanji
+  element: Ice
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: spend-ice-ring-for-fifty-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: spend-ice-ring-for-fifty-damage
+- id: skill_dongjiebingxing
+  element: Ice
+  category: Special
+  power: 35
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: four-strikes-above-two-ice-rings
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: four-strikes-above-two-ice-rings
+- id: skill_dongjiezhichu
+  element: Ice
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: ten-damage-per-ice-ring
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: ten-damage-per-ice-ring
+- id: skill_bingjieshenyuan
+  element: Ice
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 95
+  effect:
+  - effect_skill_reduce_opponent_spe_1_stage
+- id: skill_binglingcaijue
+  element: Normal
+  category: Special
+  power: 100
+  rage: 20
+  accuracy: 95
+  sureHit: true
+- id: skill_binglingjiu
+  element: Ice
+  category: Status
+  power: 0
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: spend-three-ice-rings-to-freeze
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: spend-three-ice-rings-to-freeze
+- id: skill_bingjieshu
+  element: Ice
+  category: Special
+  power: 95
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: spend-one-of-three-ice-rings-for-frostbite
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: spend-one-of-three-ice-rings-for-frostbite
+- id: skill_jiguangchengjie
+  element: Ice
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: ten-percent-damage-above-one-ice-ring
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: ten-percent-damage-above-one-ice-ring
+- id: skill_jixing
+  element: Ice
+  category: Special
+  power: 85
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: heal-thirty-five-doubled-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-thirty-five-doubled-in-star-field
+- id: skill_xingzuan
+  element: Ice
+  category: Special
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_fanxing
+  element: Ice
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-speed-35-next-round
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-speed-35-next-round
+- id: skill_shuilian
+  element: Water
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spa_1_stage
+  target: self
+- id: skill_xuedu
+  element: Water
+  category: Special
+  power: 65
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: inflict-blood-poison
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: inflict-blood-poison
+- id: skill_mogongjingji
+  element: Normal
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: increase-critical-against-blood-poison
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-critical-against-blood-poison
+- id: skill_zuanshishuixing
+  element: Water
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  ignoreOpponentStageStrategy: positive
+- id: skill_mozuanyingci
+  element: Water
+  category: Special
+  power: 95
+  rage: 20
+  accuracy: 95
+  sureHit: true
+- id: skill_xuehongxili
+  element: Water
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: drain-half-damage-against-blood-poison
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: drain-half-damage-against-blood-poison
+- id: skill_shufushuizao
+  element: Water
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 95
+  effect:
+  - effect_skill_reduce_opponent_spe_1_stage
+- id: skill_shenyuanqianghua
+  element: Water
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_raise_def_and_spd_1_stage
+  target: self
+- id: skill_xuexingyuci
+  element: Water
+  category: Physical
+  power: 95
+  rage: 20
+  accuracy: 95
+  ignoreShield: true
+- id: skill_shenyuanxuanwo
+  element: Water
+  category: Special
+  power: 70
+  rage: 25
+  accuracy: 50
+  behaviors:
+  - useId: add-special-attack-difference
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-special-attack-difference
+- id: skill_mogongshengyan
+  element: Water
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  effect:
+  - effect_skill_reduce_opponent_spe_1_stage_20_percent
+- id: skill_xingxing
+  element: Normal
+  category: Special
+  power: 85
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: increase-power-fifty-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-power-fifty-in-star-field
+- id: skill_shuici
+  element: Water
+  category: Special
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_shuixing
+  element: Water
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-mercury-even-on-miss
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-mercury-even-on-miss
+- id: skill_lvying
+  element: Grass
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spe_1_stage
+  target: self
+- id: skill_baicaofengmao
+  element: Grass
+  category: Special
+  power: 65
+  rage: 10
+  accuracy: 95
+  behaviors:
+  - useId: grant-flourishing-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-flourishing-grass
+- id: skill_milinzhibi
+  element: Grass
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  behaviors:
+  - useId: grant-forest-wall
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-forest-wall
+- id: skill_xuancao
+  element: Grass
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: chance-raise-attack-with-flourishing-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: chance-raise-attack-with-flourishing-grass
+- id: skill_bilvciji
+  element: Normal
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: add-forty-damage-with-flourishing-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-forty-damage-with-flourishing-grass
+- id: skill_lvxizhiquan
+  element: Grass
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_clear_self_negative_stage
+  behaviors:
+  - useId: cleanse-status-with-flourishing-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: cleanse-status-with-flourishing-grass
+- id: skill_linzhigu
+  element: Grass
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_atk_1_stage
+  behaviors:
+  - useId: lower-special-attack-with-flourishing-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: lower-special-attack-with-flourishing-grass
+- id: skill_bilincixi
+  element: Grass
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: add-forty-damage-with-flourishing-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-forty-damage-with-flourishing-grass
+- id: skill_caojing
+  element: Grass
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_shuijingqiang
+  element: Grass
+  category: Status
+  power: 0
+  rage: 25
+  accuracy: 100
+  target: self
+  behaviors:
+  - useId: shield-half-special-defense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: shield-half-special-defense
+- id: skill_xingchenxuanzhuangong
+  element: Grass
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: add-seventeen-percent-defense-to-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-seventeen-percent-defense-to-damage
+- id: skill_chenxing
+  element: Normal
+  category: Physical
+  power: 95
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: grant-dust-star-to-opponent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-dust-star-to-opponent
+- id: skill_xuanci
+  element: Grass
+  category: Physical
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_chenxing_star
+  element: Grass
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-special-defense-even-on-miss
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-special-defense-even-on-miss
+- id: skill_qiangjiantipo
+  element: Ground
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_def_1_stage
+- id: skill_mengliezhuangji
+  element: Ground
+  category: Physical
+  power: 70
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: add-forty-power-with-higher-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-forty-power-with-higher-hp
+- id: skill_yanshijupao
+  element: Ground
+  category: Special
+  power: 85
+  rage: 15
+  accuracy: 95
+  effect:
+  - effect_skill_kadundudu_reduce_spe_10_percent
+- id: skill_yeniuzhixin
+  element: Ground
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  behaviors:
+  - useId: heal-quarter-defense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-quarter-defense
+- id: skill_yemanchongzhuang
+  element: Ground
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: add-thirty-power-with-higher-max-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-thirty-power-with-higher-max-hp
+- id: skill_mengniuzhijiao
+  element: Ground
+  category: Special
+  power: 85
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: inflict-strong-bleeding
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: inflict-strong-bleeding
+- id: skill_manniuyazhi
+  element: Ground
+  category: Physical
+  power: 95
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_juhezhili
+  element: Ground
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_atk_1_stage
+  - effect_skill_raise_def_1_stage
+- id: skill_manxingbadao
+  element: Normal
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: minimum-hundred-damage-with-higher-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: minimum-hundred-damage-with-higher-hp
+- id: skill_juxinghaojiao
+  element: Ground
+  category: Physical
+  power: 125
+  rage: 35
+  accuracy: 95
+  behaviors:
+  - useId: add-nine-percent-defense-with-higher-max-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-nine-percent-defense-with-higher-max-hp
+- id: skill_taitanxinxing
+  element: Ground
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: add-twelve-percent-defense-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-twelve-percent-defense-damage
+- id: skill_zhuixing
+  element: Ground
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: add-forty-critical-rate-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-forty-critical-rate-in-star-field
+- id: skill_manxi
+  element: Ground
+  category: Physical
+  power: 55
+  rage: 15
+  accuracy: 100
+  priority: 1
+- id: skill_jinxing
+  element: Ground
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-fifty-special-defense-even-on-miss
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-fifty-special-defense-even-on-miss
+- id: skill_guangzhinian
+  element: Normal
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_spe_1_stage
+- id: skill_shuangzilianji
+  element: Psychic
+  category: Physical
+  power: 60
+  rage: 20
+  accuracy: 95
+  multihit:
+  - 1
+  - 2
+  behaviors:
+  - useId: grant-extra-low-power-hit-after-single-roll
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-extra-low-power-hit-after-single-roll
+- id: skill_shuangshenganying
+  element: Normal
+  category: Special
+  power: 85
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: gain-fifteen-rage-on-multiple-hits
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-fifteen-rage-on-multiple-hits
+- id: skill_yiciyuankongjian
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 95
+  behaviors:
+  - useId: lower-speed-or-apply-dimension
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: lower-speed-or-apply-dimension
+- id: skill_shuangzimigong
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 50
+  behaviors:
+  - useId: lower-attack-or-charm
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: lower-attack-or-charm
+- id: skill_huanmoquan
+  element: Psychic
+  category: Special
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_yingzhinian
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_spa_1_stage
+- id: skill_huimieciyuan
+  element: Psychic
+  category: Special
+  power: 50
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: consume-dimension-for-two-hundred-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: consume-dimension-for-two-hundred-damage
+- id: skill_mingxiangkuilei
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  behaviors:
+  - useId: grant-quarter-reflection
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-quarter-reflection
+- id: skill_huanlongmohuangquan
+  element: Psychic
+  category: Special
+  power: 100
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: execute-below-one-hundred-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: execute-below-one-hundred-hp
+- id: skill_yinhexingbao
+  element: Psychic
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: grant-double-boost-next-round
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-double-boost-next-round
+- id: skill_shuoxing
+  element: Normal
+  category: Special
+  power: 45
+  rage: 20
+  accuracy: 100
+  multihit: 2
+  behaviors:
+  - useId: add-strike-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-strike-in-star-field
+- id: skill_shunquan
+  element: Normal
+  category: Special
+  power: 55
+  rage: 15
+  accuracy: 100
+  priority: 1
+- id: skill_shuangxing
+  element: Normal
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+- id: skill_jiaoli
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_spe_1_stage
+- id: skill_linqi
+  element: Shadow
+  category: Special
+  power: 65
+  rage: 10
+  accuracy: 100
+  behaviors:
+  - useId: gain-quarter-healing-increase
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-quarter-healing-increase
+- id: skill_juxieqiansha
+  element: Shadow
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: recover-quarter-strike-hp-loss
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: recover-quarter-strike-hp-loss
+- id: skill_juxiejiaosha
+  element: Shadow
+  category: Special
+  power: 70
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: drain-fifty-target-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: drain-fifty-target-hp
+- id: skill_shiguihunfan
+  element: Shadow
+  category: Special
+  power: 10
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: drain-positive-current-hp-difference
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: drain-positive-current-hp-difference
+- id: skill_hengxingbadao
+  element: Shadow
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_shiguichanrao
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: opponent
+  behaviors:
+  - useId: raise-attack-or-lower-defense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-attack-or-lower-defense
+- id: skill_shiqihuanrao
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: opponent
+  behaviors:
+  - useId: raise-special-attack-or-lower-special-defense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-special-attack-or-lower-special-defense
+- id: skill_shiqimingjiebo
+  element: Shadow
+  category: Physical
+  power: 110
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: disable-next-round-attacks-twenty-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: disable-next-round-attacks-twenty-percent
+- id: skill_shiqiguicangyan
+  element: Shadow
+  category: Physical
+  power: 130
+  rage: 35
+  accuracy: 95
+  behaviors:
+  - useId: deal-fifty-to-both-combatants
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: deal-fifty-to-both-combatants
+- id: skill_shiqihunzangpo
+  element: Shadow
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  priority: -1
+  behaviors:
+  - useId: increase-strike-damage-thirty-five-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-strike-damage-thirty-five-percent
+- id: skill_hengxing
+  element: Normal
+  category: Physical
+  power: 95
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: gain-attack-and-field-special-defense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-attack-and-field-special-defense
+- id: skill_qianci
+  element: Shadow
+  category: Physical
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_qianxing
+  element: Shadow
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: gain-speed-thirty-five-on-hit
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-speed-thirty-five-on-hit
+- id: skill_haodangqishi
+  element: Fire
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_atk_1_stage
+- id: skill_xiongshifanpu
+  element: Fire
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: gain-counterattack-after-lower-round-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-counterattack-after-lower-round-damage
+- id: skill_liehuozhan
+  element: Fire
+  category: Physical
+  power: 80
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: burn-on-multiple-hits
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: burn-on-multiple-hits
+- id: skill_jinshipo
+  element: Fire
+  category: Physical
+  power: 95
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: inflict-strong-bleeding
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: inflict-strong-bleeding
+- id: skill_shuangrenjiaochazhan
+  element: Fire
+  category: Physical
+  power: 50
+  rage: 20
+  accuracy: 95
+  multihit: 2
+  behaviors:
+  - useId: lower-speed-thirty-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: lower-speed-thirty-percent
+- id: skill_yanjinliren
+  element: Fire
+  category: Special
+  power: 85
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: lower-defense-on-multiple-hits
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: lower-defense-on-multiple-hits
+- id: skill_paoxiaocangqiong
+  element: Fire
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 95
+  target: opponent
+  effect:
+  - effect_skill_reduce_opponent_spa_1_stage
+  - effect_skill_reduce_opponent_def_1_stage
+- id: skill_xiongxionglieyan
+  element: Fire
+  category: Physical
+  power: 95
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: ignore-positive-defenses-on-multiple-hits
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: ignore-positive-defenses-on-multiple-hits
+- id: skill_ruorouqiangshi
+  element: Fire
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: opponent
+  behaviors:
+  - useId: mark-target-as-prey
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: mark-target-as-prey
+- id: skill_jinshishuangren
+  element: Fire
+  category: Physical
+  power: 105
+  rage: 20
+  accuracy: 95
+  sureHit: true
+- id: skill_shandianguangsuquan
+  element: Fire
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: inflict-strong-bleeding-ten-percent
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: inflict-strong-bleeding-ten-percent
+- id: skill_yaoxing
+  element: Normal
+  category: Physical
+  power: 95
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: gain-opposing-speed-penalty-doubled-in-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-opposing-speed-penalty-doubled-in-field
+- id: skill_bushi
+  element: Fire
+  category: Physical
+  power: 55
+  rage: 20
+  accuracy: 100
+  priority: 1
+- id: skill_mangxing
+  element: Fire
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: gain-fifty-attack-on-hit-or-miss
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-fifty-attack-on-hit-or-miss
+- id: skill_xiangji
+  element: Mystery
+  category: Physical
+  power: 60
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_def_1_stage_5_percent
+- id: skill_ningshen
+  element: Mystery
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spd_1_stage
+  target: self
+- id: skill_shenzhichengjie
+  element: Mystery
+  category: Special
+  power: 70
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: grant-damage-reflection
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-damage-reflection
+- id: skill_huanyingmizong
+  element: Mystery
+  category: Special
+  power: 80
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: add-forty-damage-with-punishment
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-forty-damage-with-punishment
+- id: skill_shaluozhiguo
+  element: Mystery
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: heal-quarter-with-punishment
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-quarter-with-punishment
+  target: self
+- id: skill_xinyan
+  element: Mystery
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: halve-chance-drop-random-offense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: halve-chance-drop-random-offense
+- id: skill_shenzhibihu
+  element: Mystery
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: grant-divine-protection
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-divine-protection
+  target: self
+- id: skill_shenyouhudun
+  element: Mystery
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: grant-reflecting-shield
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-reflecting-shield
+  target: self
+- id: skill_shaluoshuangshu
+  element: Mystery
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-turn-healing-and-heal-with-protection
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-turn-healing-and-heal-with-protection
+  target: self
+- id: skill_tianmoxiangfu
+  element: Mystery
+  category: Physical
+  power: 95
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: strong-bleed-with-protection
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: strong-bleed-with-protection
+- id: skill_tianwubaolun
+  element: Mystery
+  category: Special
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_liudaolunhui
+  element: Mystery
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: add-seventeen-percent-special-defense
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-seventeen-percent-special-defense
+- id: skill_canxing
+  element: Mystery
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spd_1_stage
+  behaviors:
+  - useId: raise-defense-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-defense-in-star-field
+  target: self
+- id: skill_zhushan
+  element: Mystery
+  category: Special
+  power: 55
+  rage: 15
+  accuracy: 100
+  priority: 1
+- id: skill_xianxing
+  element: Mystery
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+- id: skill_longquan
+  element: Light
+  category: Physical
+  power: 60
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spe_1_stage_5_percent
+- id: skill_cuilian
+  element: Light
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_atk_1_stage
+  target: self
+- id: skill_qianchuibailian
+  element: Light
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: grant-attack-comparison-healing
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-attack-comparison-healing
+- id: skill_zhimingyiquan
+  element: Light
+  category: Physical
+  power: 80
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: compare-previous-round-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: compare-previous-round-damage
+  - useId: increase-crit-if-outdamaged
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-crit-if-outdamaged
+- id: skill_tianlongdun
+  element: Light
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: compare-previous-round-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: compare-previous-round-damage
+  - useId: grant-ward-if-dealt-more
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: grant-ward-if-dealt-more
+- id: skill_longzhaozhanxiang
+  element: Light
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: compare-previous-round-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: compare-previous-round-damage
+  - useId: sure-hit-if-outdamaged
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: sure-hit-if-outdamaged
+- id: skill_posui
+  element: Light
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: compare-previous-round-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: compare-previous-round-damage
+  - useId: bleed-if-dealt-more
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: bleed-if-dealt-more
+- id: skill_lushanshenglongba
+  element: Light
+  category: Physical
+  power: 85
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: increase-crit-thirty-five
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-crit-thirty-five
+  - useId: increase-critical-damage-fifteen
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-critical-damage-fifteen
+- id: skill_lushanlongfeixiang
+  element: Light
+  category: Physical
+  power: 85
+  rage: 25
+  accuracy: 95
+  behaviors:
+  - useId: increase-crit-thirty-five
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-crit-thirty-five
+  - useId: add-thirty-power-without-crit
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-thirty-power-without-crit
+- id: skill_lushankanglongba
+  element: Light
+  category: Special
+  power: 50
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: both-lose-hp-difference
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: both-lose-hp-difference
+- id: skill_qianrenyanwu
+  element: Light
+  category: Special
+  power: 25
+  rage: 15
+  accuracy: 95
+  multihit:
+  - 3
+  - 9
+- id: skill_lushanbailongba
+  element: Light
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: five-percent-petrify
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: five-percent-petrify
+- id: skill_longxing
+  element: Light
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_raise_atk_1_stage
+  behaviors:
+  - useId: raise-defense-in-star-field
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-defense-in-star-field
+  target: self
+- id: skill_shunshan
+  element: Light
+  category: Physical
+  power: 55
+  rage: 15
+  accuracy: 100
+  priority: 1
+- id: skill_baxing
+  element: Light
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100

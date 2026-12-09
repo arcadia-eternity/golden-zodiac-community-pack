@@ -1,0 +1,372 @@
+mark_ability_cisha:
+  name: 刺杀
+  description: 对手<mark>mark_qiangliliuxie</mark>时自身物攻增加10点威力
+mark_emblem_shunci:
+  name: 瞬刺
+  description: 使瞬刺造成伤害增加20%
+mark_emblem_xingci_baoshi:
+  name: 星刺魔能宝石 1级
+  description: 增加★星刺10点威力
+mark_emblem_xingci_baoshi_lv2:
+  name: 星刺魔能宝石 2级
+  description: 增加★星刺20点威力
+mark_emblem_xingci_baoshi_lv3:
+  name: 星刺魔能宝石 3级
+  description: 增加★星刺30点威力
+mark_emblem_xingci_baoshi_lv4:
+  name: 星刺魔能宝石 4级
+  description: 增加★星刺40点威力
+mark_emblem_xingci_baoshi_lv5:
+  name: 星刺魔能宝石 5级
+  description: 增加★星刺50点威力
+mark_ability_baoji:
+  name: 爆击
+  description: 暴击时清除对手双防强化1级
+mark_emblem_feixing:
+  name: 飞星
+  description: 使飞星暴击率增加20%
+mark_emblem_tianxing_baoshi:
+  name: 天星魔能宝石 1级
+  description: ★天星命中率增至49%
+mark_emblem_tianxing_baoshi_lv2:
+  name: 天星魔能宝石 2级
+  description: ★天星命中率增至54%
+mark_emblem_tianxing_baoshi_lv3:
+  name: 天星魔能宝石 3级
+  description: ★天星命中率增至58%
+mark_emblem_tianxing_baoshi_lv4:
+  name: 天星魔能宝石 4级
+  description: ★天星命中率增至63%
+mark_emblem_tianxing_baoshi_lv5:
+  name: 天星魔能宝石 5级
+  description: ★天星命中率增至67%
+mark_ability_fengmang:
+  name: 锋芒
+  description: 物攻附加威力35%的固伤
+mark_emblem_yuexi:
+  name: 跃袭
+  description: 使跃袭命中率增加20%
+mark_emblem_xuanxing_baoshi:
+  name: 旋星魔能宝石 1级
+  description: 使★旋星附加10点伤害
+mark_emblem_xuanxing_baoshi_lv2:
+  name: 旋星魔能宝石 2级
+  description: 使★旋星附加20点伤害
+mark_emblem_xuanxing_baoshi_lv3:
+  name: 旋星魔能宝石 3级
+  description: 使★旋星附加30点伤害
+mark_emblem_xuanxing_baoshi_lv4:
+  name: 旋星魔能宝石 4级
+  description: 使★旋星附加40点伤害
+mark_emblem_xuanxing_baoshi_lv5:
+  name: 旋星魔能宝石 5级
+  description: 使★旋星附加50点伤害
+mark_ability_binghuan:
+  name: 冰环
+  description: 每消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark>增加自身10点特攻值 最大60点
+mark_emblem_xingzuan:
+  name: 星钻
+  description: 使星钻附加15点伤害
+mark_emblem_fanxing_baoshi:
+  name: 繁星魔能宝石 1级
+  description: 使★繁星附加10点伤害
+mark_emblem_fanxing_baoshi_lv2:
+  name: 繁星魔能宝石 2级
+  description: 使★繁星附加20点伤害
+mark_emblem_fanxing_baoshi_lv3:
+  name: 繁星魔能宝石 3级
+  description: 使★繁星附加30点伤害
+mark_emblem_fanxing_baoshi_lv4:
+  name: 繁星魔能宝石 4级
+  description: 使★繁星附加40点伤害
+mark_emblem_fanxing_baoshi_lv5:
+  name: 繁星魔能宝石 5级
+  description: 使★繁星附加50点伤害
+mark_ability_dayi:
+  name: 大义
+  description: 对手体力＞50%时自身受到伤害减少20%
+mark_emblem_shuici:
+  name: 水刺
+  description: 使水刺增加10点威力
+mark_emblem_shuixing_baoshi:
+  name: 水星魔能宝石 1级
+  description: 魔能宝石无效
+mark_emblem_shuixing_baoshi_lv2:
+  name: 水星魔能宝石 2级
+  description: 魔能宝石无效
+mark_emblem_shuixing_baoshi_lv3:
+  name: 水星魔能宝石 3级
+  description: 魔能宝石无效
+mark_emblem_shuixing_baoshi_lv4:
+  name: 水星魔能宝石 4级
+  description: 魔能宝石无效
+mark_emblem_shuixing_baoshi_lv5:
+  name: 水星魔能宝石 5级
+  description: 魔能宝石无效
+mark_ability_baicao:
+  name: 百草
+  description: 具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时草系技能恢复自身30点体力
+mark_emblem_xuanci:
+  name: 旋刺
+  description: 使玄草附加15点伤害
+mark_emblem_chenxing_baoshi:
+  name: 辰星魔能宝石 1级
+  description: 使★辰星使自身获得10点<mark>golden-zodiac-community:mark_chenxingqianghua</mark>
+mark_emblem_chenxing_baoshi_lv2:
+  name: 辰星魔能宝石 2级
+  description: 使★辰星使自身获得20点<mark>golden-zodiac-community:mark_chenxingqianghua</mark>
+mark_emblem_chenxing_baoshi_lv3:
+  name: 辰星魔能宝石 3级
+  description: 使★辰星使自身获得30点<mark>golden-zodiac-community:mark_chenxingqianghua</mark>
+mark_emblem_chenxing_baoshi_lv4:
+  name: 辰星魔能宝石 4级
+  description: 使★辰星使自身获得40点<mark>golden-zodiac-community:mark_chenxingqianghua</mark>
+mark_emblem_chenxing_baoshi_lv5:
+  name: 辰星魔能宝石 5级
+  description: 使★辰星使自身获得50点<mark>golden-zodiac-community:mark_chenxingqianghua</mark>
+mark_ability_rennai:
+  name: 忍耐
+  description: 自身每减少2%的体力 受到的伤害则减少1%
+mark_emblem_manxi:
+  name: 蛮袭
+  description: 使蛮袭附加15点伤害
+mark_emblem_jinxing_baoshi:
+  name: 金星魔能宝石 1级
+  description: 使★金星使自身获得10点<mark>golden-zodiac-community:mark_wufangtisheng</mark>
+mark_emblem_jinxing_baoshi_lv2:
+  name: 金星魔能宝石 2级
+  description: 使★金星使自身获得20点<mark>golden-zodiac-community:mark_wufangtisheng</mark>
+mark_emblem_jinxing_baoshi_lv3:
+  name: 金星魔能宝石 3级
+  description: 使★金星使自身获得30点<mark>golden-zodiac-community:mark_wufangtisheng</mark>
+mark_emblem_jinxing_baoshi_lv4:
+  name: 金星魔能宝石 4级
+  description: 使★金星使自身获得40点<mark>golden-zodiac-community:mark_wufangtisheng</mark>
+mark_emblem_jinxing_baoshi_lv5:
+  name: 金星魔能宝石 5级
+  description: 使★金星使自身获得50点<mark>golden-zodiac-community:mark_wufangtisheng</mark>
+mark_ability_lingxi:
+  name: 灵犀
+  description: 受到偶数伤害时恢复自身最大体力的13%
+mark_emblem_shunquan:
+  name: 瞬拳
+  description: 使瞬拳附加15点伤害
+mark_emblem_shuangxing_baoshi:
+  name: 双星魔能宝石 1级
+  description: 增加★双星10点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+mark_emblem_shuangxing_baoshi_lv2:
+  name: 双星魔能宝石 2级
+  description: 增加★双星20点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+mark_emblem_shuangxing_baoshi_lv3:
+  name: 双星魔能宝石 3级
+  description: 增加★双星30点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+mark_emblem_shuangxing_baoshi_lv4:
+  name: 双星魔能宝石 4级
+  description: 增加★双星40点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+mark_emblem_shuangxing_baoshi_lv5:
+  name: 双星魔能宝石 5级
+  description: 增加★双星50点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+mark_ability_shiqi:
+  name: 尸气
+  description: 吸收体力时使自身获得10点<mark>golden-zodiac-community:mark_wugongtisheng_cancer</mark> 10点<mark>golden-zodiac-community:mark_tefangtisheng_cancer</mark>
+mark_emblem_qianci:
+  name: 钳刺
+  description: 使钳刺吸收对手15点体力
+mark_emblem_qianxing_baoshi:
+  name: 巨蟹魔能宝石 1级
+  description: 增加★钳星10点威力
+mark_emblem_qianxing_baoshi_lv2:
+  name: 巨蟹魔能宝石 2级
+  description: 增加★钳星20点威力
+mark_emblem_qianxing_baoshi_lv3:
+  name: 巨蟹魔能宝石 3级
+  description: 增加★钳星30点威力
+mark_emblem_qianxing_baoshi_lv4:
+  name: 巨蟹魔能宝石 4级
+  description: 增加★钳星40点威力
+mark_emblem_qianxing_baoshi_lv5:
+  name: 巨蟹魔能宝石 5级
+  description: 增加★钳星50点威力
+mark_ability_liexue:
+  name: 猎血
+  description: 对手<mark>mark_qiangliliuxie</mark>时自身每回合恢复25点体力
+mark_emblem_bushi:
+  name: 捕食
+  description: 使捕食附加15点伤害
+mark_emblem_mangxing_baoshi:
+  name: 狮子魔能宝石 1级
+  description: 增加★芒星10点威力
+mark_emblem_mangxing_baoshi_lv2:
+  name: 狮子魔能宝石 2级
+  description: 增加★芒星20点威力
+mark_emblem_mangxing_baoshi_lv3:
+  name: 狮子魔能宝石 3级
+  description: 增加★芒星30点威力
+mark_emblem_mangxing_baoshi_lv4:
+  name: 狮子魔能宝石 4级
+  description: 增加★芒星40点威力
+mark_emblem_mangxing_baoshi_lv5:
+  name: 狮子魔能宝石 5级
+  description: 增加★芒星50点威力
+mark_ability_shaluo:
+  name: 沙罗
+  description: 体力＜25%时恢复量增加35%
+mark_emblem_zhushan:
+  name: 珠闪
+  description: 使珠闪增加10点威力
+mark_emblem_xianxing_baoshi:
+  name: 处女魔能宝石 1级
+  description: 增加★仙星10点威力
+mark_emblem_xianxing_baoshi_lv2:
+  name: 处女魔能宝石 2级
+  description: 增加★仙星20点威力
+mark_emblem_xianxing_baoshi_lv3:
+  name: 处女魔能宝石 3级
+  description: 增加★仙星30点威力
+mark_emblem_xianxing_baoshi_lv4:
+  name: 处女魔能宝石 4级
+  description: 增加★仙星40点威力
+mark_emblem_xianxing_baoshi_lv5:
+  name: 处女魔能宝石 5级
+  description: 增加★仙星50点威力
+mark_ability_longhun:
+  name: 龙魂
+  description: 暴击时恢复30点体力
+mark_emblem_shunshan:
+  name: 瞬闪
+  description: 使瞬闪增加10点威力
+mark_emblem_baxing_baoshi:
+  name: 天秤魔能宝石 1级
+  description: 使★霸星附加15点伤害
+mark_emblem_baxing_baoshi_lv2:
+  name: 天秤魔能宝石 2级
+  description: 使★霸星附加30点伤害
+mark_emblem_baxing_baoshi_lv3:
+  name: 天秤魔能宝石 3级
+  description: 使★霸星附加45点伤害
+mark_emblem_baxing_baoshi_lv4:
+  name: 天秤魔能宝石 4级
+  description: 使★霸星附加60点伤害
+mark_emblem_baxing_baoshi_lv5:
+  name: 天秤魔能宝石 5级
+  description: 使★霸星附加75点伤害
+mark_yijiyecha:
+  name: 1级夜叉
+  description: 物攻伤害提升35%
+mark_yijihudie:
+  name: 1级蝴蝶
+  description: 特攻50%使对手<mark>mark_qiangliliuxie</mark>
+mark_boduo:
+  name: 剥夺
+  description: 造成伤害不超过100
+mark_xieshihuifu:
+  name: 蝎噬恢复
+  description: 每回合恢复50点体力
+mark_erjiyecha:
+  name: 2级夜叉
+  description: 物攻伤害提升45%
+mark_erjihudie:
+  name: 2级蝴蝶
+  description: 特攻70%使对手<mark>mark_qiangliliuxie</mark>
+mark_sheshoubiaoji:
+  name: 射手标记
+  description: 受到伤害增加35点
+mark_chongneng:
+  name: 充能
+  description: 造成伤害增加50%
+mark_jianmangshanyao:
+  name: 箭芒闪耀
+  description: 暴击率增加20%
+mark_xuedu:
+  name: 血毒
+  description: 每回合失去当前体力的13% 体力＜50%时无效
+mark_shuixing:
+  name: 水星
+  description: 提升50点特攻值
+mark_baicaofengmao:
+  name: 百草丰茂
+  description: 草系技能命中率提升25%
+mark_shuijingqiang:
+  name: 水晶墙
+  description: 受到伤害减少35% 抵挡自身特防值50%的伤害
+mark_milinzhibi:
+  name: 密林之壁
+  description: 受到普通系伤害减半
+mark_tefangtisheng_50:
+  name: 特防提升
+  description: 提升50点特防值
+mark_chenxing:
+  name: 尘星
+  description: 每层增加35点特防值 最多3层
+mark_shuangxinglianji:
+  name: 双星连击
+  description: 威力＜100点的攻击技能连击数+1
+mark_mingxiangkuilei:
+  name: 冥想傀儡
+  description: 反弹受到伤害的25% 无上限
+mark_qianghuafanbei:
+  name: 强化翻倍
+  description: 获得强化翻倍
+mark_yiyuankongjian:
+  name: 异元空间
+  description: 降低50点速度值
+mark_linqi:
+  name: 磷气
+  description: 恢复量增加<heal>25%</heal>
+mark_mingjiebo:
+  name: 冥界波
+  description: 下回合攻击技能无效
+mark_wugongtisheng_cancer:
+  name: 物攻提升
+  description: 物攻值增加等同于层数的点数 最多105点
+mark_tefangtisheng_cancer:
+  name: 特防提升
+  description: 特防值增加等同于层数的点数 最多105点
+mark_fanpu:
+  name: 反扑
+  description: 伤害＜对手时下个技能连击数+1
+mark_ruorouqiangshi:
+  name: 弱肉强食
+  description: 受到伤害增加20% 受到伤害＞对手当前体力时恢复对手最大体力的25%
+mark_yaoxing:
+  name: 耀星
+  description: 每层使对手速度值降低35点 最多105点
+mark_mangxing:
+  name: 芒星
+  description: 增加50点物攻值
+mark_shenzhichengjie:
+  name: 神之惩戒
+  description: 反弹受到伤害的15% 无上限
+mark_shenzhibihu:
+  name: 神之庇护
+  description: 受到伤害减少15%
+mark_shaluoshuangshu:
+  name: 沙罗双树
+  description: 每回合恢复自身最大体力的12.5%
+mark_shenyouhudun:
+  name: 神佑护盾
+  description: 抵挡120点伤害 达到120点时反弹50点伤害
+mark_qianchuibailian:
+  name: 千锤百炼
+  description: 物攻＞对手时每回合恢复30点体力
+mark_tianlongdun:
+  name: 天龙盾
+  description: 下一次受到伤害减少35%
+mark_chenxingqianghua:
+  name: 辰星强化
+  description: 增加{stack}点特防值
+mark_wufangtisheng:
+  name: 物防提升
+  description: 物防值增加{stack}点
+mark_xuanwei:
+  name: 旋尾
+  description: 反弹受到伤害的<damage>25%</damage> 无上限
+mark_bingjiehuan:
+  name: 冰结环
+  description: 每回合叠加1个 最多6个
+mark_tisu_35:
+  name: 提速
+  description: 速度值增加35点1回合
+mark_xingxiulingyu:
+  name: 星宿领域
+  description: 免疫星移且全能力值增加15点

@@ -1,0 +1,67 @@
+- id: mark_xuedu
+  config:
+    persistent: true
+  behaviors:
+    - useId: lose-current-hp-above-half
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: lose-current-hp-above-half
+- id: mark_shuixing
+  config:
+    persistent: true
+  effect:
+    - effect_mark_add_spa_50
+- id: mark_baicaofengmao
+  config:
+    persistent: true
+  behaviors:
+    - useId: increase-grass-accuracy
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: increase-grass-accuracy
+- id: mark_shuijingqiang
+  config:
+    persistent: true
+    isShield: true
+    stackable: true
+    maxStacks: 2147483647
+    stackStrategy: replace
+  effect:
+    - effect_mark_reduce_incoming_attack_damage_35_percent
+- id: mark_milinzhibi
+  config:
+    persistent: true
+  behaviors:
+    - useId: halve-normal-damage
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: halve-normal-damage
+- id: mark_tefangtisheng_50
+  config:
+    persistent: true
+  behaviors:
+    - useId: increase-special-defense-fifty
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: increase-special-defense-fifty
+- id: mark_chenxing
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 3
+    stackStrategy: stack
+  behaviors:
+    - useId: increase-special-defense-by-dust-stacks
+      definitionId:
+        $ref:
+          projectId: golden-zodiac-community
+          kind: behavior
+          id: increase-special-defense-by-dust-stacks

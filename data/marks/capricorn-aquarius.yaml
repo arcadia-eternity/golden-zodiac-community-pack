@@ -1,0 +1,29 @@
+- id: mark_xuanwei
+  config:
+    duration: 1
+    durationClock: { kind: globalRound }
+  behaviors:
+    - useId: reflect-quarter-of-damage
+      definitionId:
+        $ref: { projectId: golden-zodiac-community, kind: behavior, id: reflect-quarter-of-damage }
+- id: mark_bingjiehuan
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 6
+    stackStrategy: stack
+  behaviors:
+    - useId: grow-ice-ring-each-round
+      definitionId:
+        $ref: { projectId: golden-zodiac-community, kind: behavior, id: grow-ice-ring-each-round }
+- id: mark_tisu_35
+  config:
+    duration: 1
+    durationClock: { kind: globalRound, start: nextRound }
+    stackable: true
+    stackStrategy: refresh
+    maxStacks: 1
+  behaviors:
+    - useId: gain-thirty-five-speed
+      definitionId:
+        $ref: { projectId: golden-zodiac-community, kind: behavior, id: gain-thirty-five-speed }

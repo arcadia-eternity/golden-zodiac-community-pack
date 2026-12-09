@@ -1,0 +1,132 @@
+- id: pet_kaludiya
+  target:
+    kind: species
+    id: pet_kaludiya
+  icon: pet-icon-308
+  portrait: pet-portrait-308
+  cry: pet-cry-308
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-308
+    fallback: pet-portrait-308
+- id: pet_aieluosi
+  target:
+    kind: species
+    id: pet_aieluosi
+  icon: pet-icon-309
+  portrait: pet-portrait-309
+  cry: pet-cry-309
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-309
+    fallback: pet-portrait-309
+- id: pet_yiaoniya
+  target:
+    kind: species
+    id: pet_yiaoniya
+  icon: pet-icon-310
+  portrait: pet-portrait-310
+  cry: pet-cry-310
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-310
+    fallback: pet-portrait-310
+- id: pet_jiamouaosi
+  target:
+    kind: species
+    id: pet_jiamouaosi
+  icon: pet-icon-311
+  portrait: pet-portrait-311
+  cry: pet-cry-311
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-311
+    fallback: pet-portrait-311
+- id: pet_yabaifeika
+  target:
+    kind: species
+    id: pet_yabaifeika
+  icon: pet-icon-312
+  portrait: pet-portrait-312
+  cry: pet-cry-312
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-312
+    fallback: pet-portrait-312
+- id: pet_shiang
+  target:
+    kind: species
+    id: pet_shiang
+  icon: pet-icon-313
+  portrait: pet-portrait-313
+  cry: pet-cry-313
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-313
+    fallback: pet-portrait-313
+- id: pet_aludiba
+  target:
+    kind: species
+    id: pet_aludiba
+  icon: pet-icon-314
+  portrait: pet-portrait-314
+  cry: pet-cry-314
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-314
+    fallback: pet-portrait-314
+- id: pet_sajia
+  target:
+    kind: species
+    id: pet_sajia
+  icon: pet-icon-315
+  portrait: pet-portrait-315
+  cry: pet-cry-315
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-315
+    fallback: pet-portrait-315
+- id: pet_manigete
+  target:
+    kind: species
+    id: pet_manigete
+  icon: pet-icon-316
+  portrait: pet-portrait-316
+  cry: pet-cry-316
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-316
+    fallback: pet-portrait-316
+- id: pet_yiliyasi
+  target:
+    kind: species
+    id: pet_yiliyasi
+  icon: pet-icon-317
+  portrait: pet-portrait-317
+  cry: pet-cry-317
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-317
+    fallback: pet-portrait-317
+- id: pet_ashimita
+  target:
+    kind: species
+    id: pet_ashimita
+  icon: pet-icon-318
+  portrait: pet-portrait-318
+  cry: pet-cry-318
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-318
+    fallback: pet-portrait-318
+- id: pet_tonghu
+  target:
+    kind: species
+    id: pet_tonghu
+  icon: pet-icon-319
+  portrait: pet-portrait-319
+  cry: pet-cry-319
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-319
+    fallback: pet-portrait-319

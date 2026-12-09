@@ -1,0 +1,385 @@
+import {
+  attributeModifierPoints, conditions, contexts, defineEffectState, effect, on, ops, targets,
+  EffectTrigger as T, type EffectModuleContext, type NativeEffectContext as Frame,
+  type UseSkillContext,
+} from '@arcadia-eternity/content-sdk'
+import { isStarField } from './field'
+
+function prototype(content: EffectModuleContext, id: string) {
+  const mark = content.marks.get(id)
+  if (!mark) throw new Error('Missing mark ' + id)
+  return mark
+}
+
+const points = targets.sourceMark.first().capture({ key: 'source', scope: 'binding' })
+  .attribute('stack').follow({ key: 'stack' })
+
+@effect({ id: 'gain-quarter-healing-increase', sourceKind: 'skill' })
+export class GainQuarterHealingIncrease {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.pet
+    if (target) ops.addMark(prototype(content, content.id('mark_linqi')))(ctx, [target])
+  }
+}
+
+@effect({ id: 'recover-quarter-strike-hp-loss', sourceKind: 'skill' })
+export class RecoverQuarterStrikeHpLoss {
+  @on(T.OnDamage)
+  static onDamage(ctx: Frame<T.OnDamage>) {
+    if (!conditions.selfUsesSkill(ctx) || ctx.parent.origin.trigger === 'effect') return
+    const hpLoss = ctx.parent.result?.hpLoss ?? 0
+    if (hpLoss >= 4) targets.ownerPet.apply(ops.heal(Math.floor(hpLoss / 4)))(ctx)
+  }
+}
+
+@effect({ id: 'drain-fifty-target-hp', sourceKind: 'skill' })
+export class DrainFiftyTargetHp {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>) {
+    const target = ctx.parent.actualTarget
+    if (!target || !conditions.selfUsesSkill(ctx)) return
+    const amount = 50
+    if (amount > 0) ops.dealDamage(amount)(ctx, [target])
+  }
+  @on(T.OnDamage)
+  static onDamage(ctx: Frame<T.OnDamage>) {
+    const amount = ctx.parent.result?.hpLoss ?? 0
+    if (amount > 0 && conditions.thisEffectCausedDamage(ctx)) targets.ownerPet.apply(ops.heal(amount))(ctx)
+  }
+}
+
+const hpGap = defineEffectState({ id: 'golden-zodiac-community:pre-hit-positive-hp-difference', type: 'number', default: 0 })
+
+@effect({ id: 'drain-positive-current-hp-difference', sourceKind: 'skill' })
+export class DrainPositiveCurrentHpDifference {
+  @on(T.BeforeHit)
+  static beforeHit(ctx: Frame<T.BeforeHit>) {
+    if (conditions.selfUsesSkill(ctx) && ctx.parent.actualTarget)
+      ctx.ops.setEffectState(hpGap, Math.max(0, ctx.parent.pet.currentHp - ctx.parent.actualTarget.currentHp))
+  }
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>) {
+    const target = ctx.parent.actualTarget
+    if (!target || !conditions.selfUsesSkill(ctx)) return
+    const amount = ctx.getEffectState(hpGap)
+    if (amount > 0) ops.dealDamage(amount)(ctx, [target])
+  }
+  @on(T.OnDamage)
+  static onDamage(ctx: Frame<T.OnDamage>) {
+    const amount = ctx.parent.result?.hpLoss ?? 0
+    if (amount > 0 && conditions.thisEffectCausedDamage(ctx)) targets.ownerPet.apply(ops.heal(amount))(ctx)
+  }
+}
+
+@effect({ id: 'drain-fifteen-on-pincer-sting', sourceKind: 'petMark' })
+export class DrainFifteenOnPincerSting {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    const target = ctx.parent.actualTarget
+    if (!target || !conditions.ownerUsesSkill(ctx) || ctx.parent.skill.baseId !== content.id('skill_qianci')) return
+    const amount = 15
+    if (amount > 0) ops.dealDamage(amount)(ctx, [target])
+  }
+  @on(T.OnDamage)
+  static onDamage(ctx: Frame<T.OnDamage>) {
+    const amount = ctx.parent.result?.hpLoss ?? 0
+    if (amount > 0 && conditions.thisEffectCausedDamage(ctx)) targets.ownerPet.apply(ops.heal(amount))(ctx)
+  }
+}
+
+@effect({ id: 'raise-attack-or-lower-defense', sourceKind: 'skill' })
+export class RaiseAttackOrLowerDefense {
+  @on(T.BeforeHit)
+  static beforeHit(ctx: Frame<T.BeforeHit>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.actualTarget
+    if (conditions.chance(50)(ctx)) ops.changeStatStage('atk', 1)(ctx, [ctx.parent.pet])
+    else if (target) ops.changeStatStage('def', -1)(ctx, [target])
+  }
+}
+
+@effect({ id: 'raise-special-attack-or-lower-special-defense', sourceKind: 'skill' })
+export class RaiseSpecialAttackOrLowerSpecialDefense {
+  @on(T.BeforeHit)
+  static beforeHit(ctx: Frame<T.BeforeHit>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.actualTarget
+    if (conditions.chance(50)(ctx)) ops.changeStatStage('spa', 1)(ctx, [ctx.parent.pet])
+    else if (target) ops.changeStatStage('spd', -1)(ctx, [target])
+  }
+}
+
+@effect({ id: 'disable-next-round-attacks-twenty-percent', sourceKind: 'skill' })
+export class DisableNextRoundAttacksTwentyPercent {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (!conditions.chance(20)(ctx)) return
+    const target = ctx.parent.actualTarget
+    if (target) ops.addMark(prototype(content, content.id('mark_mingjiebo')))(ctx, [target])
+  }
+}
+
+@effect({ id: 'deal-fifty-to-both-combatants', sourceKind: 'skill' })
+export class DealFiftyToBothCombatants {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.actualTarget
+    if (target) ops.dealDamage(50)(ctx, [target])
+    ops.dealDamage(50)(ctx, [ctx.parent.pet])
+  }
+}
+
+@effect({ id: 'increase-strike-damage-thirty-five-percent', sourceKind: 'skill' })
+export class IncreaseStrikeDamageThirtyFivePercent {
+  @on(T.OnBeforeCalculateDamage)
+  static onBeforeCalculateDamage(ctx: Frame<T.OnBeforeCalculateDamage>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (ctx.parent.origin.trigger !== 'effect') ops.modifyDamage({ percent: 35, delta: 0 })(ctx, [ctx.parent])
+  }
+}
+
+@effect({ id: 'gain-attack-and-field-special-defense', sourceKind: 'skill' })
+export class GainAttackAndFieldSpecialDefense {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const pet = ctx.parent.pet
+    ops.addMark(prototype(content, content.id('mark_wugongtisheng_cancer')), { stack: 35 })(ctx, [pet])
+    if (isStarField(ctx)) ops.addMark(prototype(content, content.id('mark_tefangtisheng_cancer')), { stack: 35 })(ctx, [pet])
+  }
+}
+
+@effect({ id: 'gain-speed-thirty-five-on-hit', sourceKind: 'skill' })
+export class GainSpeedThirtyFiveOnHit {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.pet
+    if (target) ops.addMark(prototype(content, content.id('mark_tisu_35')))(ctx, [target])
+  }
+}
+
+@effect({ id: 'raise-attack-and-special-defense-after-drain', sourceKind: 'petMark' })
+export class RaiseAttackAndSpecialDefenseAfterDrain {
+  @on(T.OnHeal)
+  static onHeal(ctx: Frame<T.OnHeal>, content: EffectModuleContext) {
+    if (!conditions.selfBeHealed(ctx) || ctx.parent.healResult <= 0) return
+    const drainSources = ['skill_juxiejiaosha', 'skill_shiguihunfan', 'mark_emblem_qianci', 'skill_juxieqiansha']
+    if (!drainSources.some(id => content.id(id) === ctx.parent.source.baseId)) return
+    for (const stat of ['mark_wugongtisheng_cancer', 'mark_tefangtisheng_cancer'])
+      ops.addMark(prototype(content, content.id(stat)), { stack: 10 })(ctx, [ctx.parent.target])
+  }
+}
+
+@effect({ id: 'gain-counterattack-after-lower-round-damage', sourceKind: 'skill' })
+export class GainCounterattackAfterLowerRoundDamage {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.pet
+    if (target) ops.addMark(prototype(content, content.id('mark_fanpu')))(ctx, [target])
+  }
+}
+
+@effect({ id: 'burn-on-multiple-hits', sourceKind: 'skill' })
+export class BurnOnMultipleHits {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (ctx.parent.multihitResult > 1 && ctx.parent.actualTarget)
+      ops.addMark(prototype(content, 'mark_shaoshang'))(ctx, [ctx.parent.actualTarget])
+  }
+}
+
+@effect({ id: 'lower-speed-thirty-percent', sourceKind: 'skill' })
+export class LowerSpeedThirtyPercent {
+  @on(T.BeforeHit)
+  static beforeHit(ctx: Frame<T.BeforeHit>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (ctx.parent.actualTarget && conditions.chance(30)(ctx))
+      ops.changeStatStage('spe', -1)(ctx, [ctx.parent.actualTarget])
+  }
+}
+
+@effect({ id: 'lower-defense-on-multiple-hits', sourceKind: 'skill' })
+export class LowerDefenseOnMultipleHits {
+  @on(T.BeforeHit)
+  static beforeHit(ctx: Frame<T.BeforeHit>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (ctx.parent.actualTarget && ctx.parent.multihitResult > 1)
+      ops.changeStatStage('def', -1)(ctx, [ctx.parent.actualTarget])
+  }
+}
+
+@effect({ id: 'ignore-positive-defenses-on-multiple-hits', sourceKind: 'skill' })
+export class IgnorePositiveDefensesOnMultipleHits {
+  @on(T.BeforeHit)
+  static beforeHit(ctx: Frame<T.BeforeHit>) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (ctx.parent.multihitResult > 1) ops.setIgnoreStageStrategy('positive')(ctx, [ctx.parent])
+  }
+}
+
+@effect({ id: 'mark-target-as-prey', sourceKind: 'skill' })
+export class MarkTargetAsPrey {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.actualTarget
+    if (target) ops.addMark(prototype(content, content.id('mark_ruorouqiangshi')))(ctx, [target])
+  }
+}
+
+@effect({ id: 'inflict-strong-bleeding-ten-percent', sourceKind: 'skill' })
+export class InflictStrongBleedingTenPercent {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    if (ctx.parent.actualTarget && conditions.chance(10)(ctx))
+      ops.addMark(prototype(content, 'mark_qiangliliuxie'))(ctx, [ctx.parent.actualTarget])
+  }
+}
+
+@effect({ id: 'gain-opposing-speed-penalty-doubled-in-field', sourceKind: 'skill' })
+export class GainOpposingSpeedPenaltyDoubledInField {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.pet
+    if (target) ops.addMark(prototype(content, content.id('mark_yaoxing')), { stack: isStarField(ctx) ? 2 : 1 })(ctx, [target])
+  }
+}
+
+@effect({ id: 'gain-fifty-attack-on-hit-or-miss', sourceKind: 'skill' })
+export class GainFiftyAttackOnHitOrMiss {
+  @on(T.OnHit)
+  static onHit(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.pet
+    if (target) ops.addMark(prototype(content, content.id('mark_mangxing')))(ctx, [target])
+  }
+  @on(T.OnMiss)
+  static onMiss(ctx: Frame<T.OnMiss>, content: EffectModuleContext) {
+    if (!conditions.selfUsesSkill(ctx)) return
+    const target = ctx.parent.pet
+    if (target) ops.addMark(prototype(content, content.id('mark_mangxing')))(ctx, [target])
+  }
+}
+
+@effect({ id: 'heal-twenty-five-against-strong-bleeding', sourceKind: 'petMark' })
+export class HealTwentyFiveAgainstStrongBleeding {
+  @on(T.TurnEnd)
+  static turnEnd(ctx: Frame<T.TurnEnd>) {
+    if (conditions.ownerIsActive(ctx) && ctx.read(targets.opponentActive.first())?.marks.some(
+      mark => mark.baseId === 'mark_qiangliliuxie' && mark.isActive && !mark.isSuppressed,
+    )) targets.ownerPet.apply(ops.heal(25))(ctx)
+  }
+}
+
+@effect({ id: 'add-fifteen-damage-to-predation', sourceKind: 'petMark' })
+export class AddFifteenDamageToPredation {
+  @on(T.OnBeforeCalculateDamage)
+  static onBeforeCalculateDamage(ctx: Frame<T.OnBeforeCalculateDamage>, content: EffectModuleContext) {
+    if (ctx.parent.origin.trigger !== 'effect' && ctx.parent.origin.skillId === content.id('skill_bushi') &&
+        ctx.read(targets.damageOriginPet.first()) === ctx.read(targets.ownerPet.first()))
+      ops.modifyDamage({ percent: 0, delta: 15 })(ctx, [ctx.parent])
+  }
+}
+
+@effect({ id: 'block-offensive-skills-next-round', sourceKind: 'petMark' })
+export class BlockOffensiveSkillsNextRound {
+  @on(T.BeforeUseSkillCheck)
+  static beforeUseSkillCheck(ctx: Frame<T.BeforeUseSkillCheck>) {
+    if (conditions.markInCountingRound(ctx) && conditions.ownerUsesSkill(ctx) && ctx.parent.category !== 'Status')
+      ops.disableContext()(ctx, [ctx.parent])
+  }
+}
+
+@effect({ id: 'raise-attack-by-mark-points', sourceKind: 'petMark' })
+export class RaiseAttackByMarkPoints {
+  @on(T.OnMarkCreated)
+  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
+    targets.ownerPet.apply(ops.bindAttribute({
+      key: 'mark-attack-points', attribute: 'atk', operation: 'delta', value: points.map(attributeModifierPoints),
+      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+    }))(ctx)
+  }
+}
+
+@effect({ id: 'raise-special-defense-by-mark-points', sourceKind: 'petMark' })
+export class RaiseSpecialDefenseByMarkPoints {
+  @on(T.OnMarkCreated)
+  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
+    targets.ownerPet.apply(ops.bindAttribute({
+      key: 'mark-special-defense-points', attribute: 'spd', operation: 'delta', value: points.map(attributeModifierPoints),
+      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+    }))(ctx)
+  }
+}
+
+const counterRound = defineEffectState({ id: 'golden-zodiac-community:counterattack-round', type: 'number', default: -1 })
+
+@effect({ id: 'add-hit-after-dealing-less-round-damage', sourceKind: 'petMark' })
+export class AddHitAfterDealingLessRoundDamage {
+  @on(T.TurnEnd)
+  static turnEnd(ctx: Frame<T.TurnEnd>) {
+    if (!conditions.ownerIsActive(ctx)) return
+    const pet = ctx.read(targets.ownerPet.first())
+    let ownLoss = 0
+    let rivalLoss = 0
+    for (const action of ctx.parent.contexts) {
+      const use = action as UseSkillContext
+      if (use.type !== 'use-skill' || !use.damageSummary) continue
+      if (use.pet === pet) ownLoss += use.damageSummary.totalHpLoss
+      else rivalLoss += use.damageSummary.totalHpLoss
+    }
+    if (ownLoss < rivalLoss) ctx.ops.setEffectState(counterRound, ctx.parent.battle.currentTurn + 1)
+  }
+  @on(T.BeforeMultiHit)
+  static beforeMultiHit(ctx: Frame<T.BeforeMultiHit>) {
+    if (conditions.ownerUsesSkill(ctx) && ctx.getEffectState(counterRound) === ctx.parent.battle.currentTurn) {
+      ops.addMultihitResult(1)(ctx, [ctx.parent])
+      ctx.ops.setEffectState(counterRound, -1)
+    }
+  }
+}
+
+@effect({ id: 'increase-damage-and-heal-opponent-above-hp-threshold', sourceKind: 'petMark' })
+export class IncreaseDamageAndHealOpponentAboveHpThreshold {
+  @on(T.OnBeforeCalculateDamage)
+  static onBeforeCalculateDamage(ctx: Frame<T.OnBeforeCalculateDamage>) {
+    if (conditions.selfBeDamaged(ctx)) ops.modifyDamage({ percent: 20, delta: 0 })(ctx, [ctx.parent])
+  }
+  @on(T.OnDamage)
+  static onDamage(ctx: Frame<T.OnDamage>) {
+    const rival = ctx.read(targets.opponentActive.first())
+    if (conditions.selfBeDamaged(ctx) && rival && (ctx.parent.result?.dealtDamage ?? 0) > rival.currentHp)
+      ops.heal(Math.floor(rival.stat.maxHp / 4))(ctx, [rival])
+  }
+}
+
+@effect({ id: 'reduce-opponent-speed-per-stack', sourceKind: 'petMark' })
+export class ReduceOpponentSpeedPerStack {
+  @on(T.OnMarkCreated)
+  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
+    const opponent = ctx.read(targets.opponentPlayer.first())
+    if (opponent) ops.bindAttribute({
+      key: 'opposing-speed-penalty', attribute: 'spe', operation: 'delta',
+      value: points.map(count => attributeModifierPoints(-35 * count)),
+      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+    })(ctx, opponent.team)
+  }
+}
+
+@effect({ id: 'raise-attack-fifty', sourceKind: 'petMark' })
+export class RaiseAttackFifty {
+  @on(T.OnMarkCreated)
+  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
+    targets.ownerPet.apply(ops.addAttributeModifier('atk', 'delta', 50))(ctx)
+  }
+}
+

@@ -1,0 +1,154 @@
+schemaVersion: 1
+id: orange
+name: 黄金十二宫·下
+team:
+- name: 阿鲁迪巴
+  species: golden-zodiac-community:pet_aludiba
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_taitanxinxing
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_zhuixing
+  - golden-zodiac-community:skill_manxi
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_rennai
+  emblem: golden-zodiac-community:mark_emblem_manxi
+- name: 撒加
+  species: golden-zodiac-community:pet_sajia
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_yinhexingbao
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_shuoxing
+  - golden-zodiac-community:skill_shunquan
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_lingxi
+  emblem: golden-zodiac-community:mark_emblem_shunquan
+- name: 马尼戈特
+  species: golden-zodiac-community:pet_manigete
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_shiqihunzangpo
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_hengxing
+  - golden-zodiac-community:skill_qianci
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_shiqi
+  emblem: golden-zodiac-community:mark_emblem_qianci
+- name: 伊利亚斯
+  species: golden-zodiac-community:pet_yiliyasi
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_shandianguangsuquan
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_yaoxing
+  - golden-zodiac-community:skill_bushi
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_liexue
+  emblem: golden-zodiac-community:mark_emblem_bushi
+- name: 阿释米塔
+  species: golden-zodiac-community:pet_ashimita
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_liudaolunhui
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_canxing
+  - golden-zodiac-community:skill_zhushan
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_shaluo
+  emblem: golden-zodiac-community:mark_emblem_zhushan
+- name: 童虎
+  species: golden-zodiac-community:pet_tonghu
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_lushanbailongba
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_longxing
+  - golden-zodiac-community:skill_shunshan
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_longhun
+  emblem: golden-zodiac-community:mark_emblem_shunshan

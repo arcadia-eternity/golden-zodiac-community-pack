@@ -1,0 +1,950 @@
+- id: mark_ability_cisha
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: add-physical-power-against-strong-bleeding
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-physical-power-against-strong-bleeding
+- id: mark_emblem_shunci
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: boost-flash-sting-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: boost-flash-sting-damage
+- id: mark_emblem_xingci_baoshi
+  config: &id001
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id002
+  - emblem
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xingci_baoshi_lv2
+  config: *id001
+  tags: *id002
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xingci_baoshi_lv3
+  config: *id001
+  tags: *id002
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xingci_baoshi_lv4
+  config: *id001
+  tags: *id002
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xingci_baoshi_lv5
+  config: *id001
+  tags: *id002
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_ability_baoji
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: remove-positive-defenses-on-critical-hit
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: remove-positive-defenses-on-critical-hit
+- id: mark_emblem_feixing
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: boost-flying-star-critical-rate
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: boost-flying-star-critical-rate
+- id: mark_emblem_tianxing_baoshi
+  config: &id003
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id004
+  - emblem
+  behaviors:
+  - useId: star-gem-accuracy
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-accuracy
+- id: mark_emblem_tianxing_baoshi_lv2
+  config: *id003
+  tags: *id004
+  behaviors:
+  - useId: star-gem-accuracy
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-accuracy
+- id: mark_emblem_tianxing_baoshi_lv3
+  config: *id003
+  tags: *id004
+  behaviors:
+  - useId: star-gem-accuracy
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-accuracy
+- id: mark_emblem_tianxing_baoshi_lv4
+  config: *id003
+  tags: *id004
+  behaviors:
+  - useId: star-gem-accuracy
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-accuracy
+- id: mark_emblem_tianxing_baoshi_lv5
+  config: *id003
+  tags: *id004
+  behaviors:
+  - useId: star-gem-accuracy
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-accuracy
+- id: mark_ability_fengmang
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: physical-hits-add-thirty-five-percent-of-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: physical-hits-add-thirty-five-percent-of-power
+- id: mark_emblem_yuexi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: add-twenty-accuracy-to-leaping-strike
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-twenty-accuracy-to-leaping-strike
+- id: mark_emblem_xuanxing_baoshi
+  config: &id005
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id006
+  - emblem
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_xuanxing_baoshi_lv2
+  config: *id005
+  tags: *id006
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_xuanxing_baoshi_lv3
+  config: *id005
+  tags: *id006
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_xuanxing_baoshi_lv4
+  config: *id005
+  tags: *id006
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_xuanxing_baoshi_lv5
+  config: *id005
+  tags: *id006
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_ability_binghuan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: gain-ten-special-attack-per-ice-ring
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: gain-ten-special-attack-per-ice-ring
+- id: mark_emblem_xingzuan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: add-fifteen-damage-to-star-drill
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-fifteen-damage-to-star-drill
+- id: mark_emblem_fanxing_baoshi
+  config: &id007
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id008
+  - emblem
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_fanxing_baoshi_lv2
+  config: *id007
+  tags: *id008
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_fanxing_baoshi_lv3
+  config: *id007
+  tags: *id008
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_fanxing_baoshi_lv4
+  config: *id007
+  tags: *id008
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_fanxing_baoshi_lv5
+  config: *id007
+  tags: *id008
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_ability_dayi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: reduce-damage-with-opponent-above-half
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: reduce-damage-with-opponent-above-half
+- id: mark_emblem_shuici
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: increase-water-spike-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-water-spike-power
+- id: mark_emblem_shuixing_baoshi
+  config: &id009
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id010
+  - emblem
+  behaviors: []
+- id: mark_emblem_shuixing_baoshi_lv2
+  config: *id009
+  tags: *id010
+- id: mark_emblem_shuixing_baoshi_lv3
+  config: *id009
+  tags: *id010
+- id: mark_emblem_shuixing_baoshi_lv4
+  config: *id009
+  tags: *id010
+- id: mark_emblem_shuixing_baoshi_lv5
+  config: *id009
+  tags: *id010
+- id: mark_ability_baicao
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: heal-thirty-on-grass-hit-while-flourishing
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-thirty-on-grass-hit-while-flourishing
+- id: mark_emblem_xuanci
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: add-fifteen-damage-to-mystic-grass
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-fifteen-damage-to-mystic-grass
+- id: mark_emblem_chenxing_baoshi
+  config: &id011
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id012
+  - emblem
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_chenxing_baoshi_lv2
+  config: *id011
+  tags: *id012
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_chenxing_baoshi_lv3
+  config: *id011
+  tags: *id012
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_chenxing_baoshi_lv4
+  config: *id011
+  tags: *id012
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_chenxing_baoshi_lv5
+  config: *id011
+  tags: *id012
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_ability_rennai
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: reduce-damage-per-two-percent-missing-hp
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: reduce-damage-per-two-percent-missing-hp
+- id: mark_emblem_manxi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: add-fifteen-damage-to-savage-raid
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-fifteen-damage-to-savage-raid
+- id: mark_emblem_jinxing_baoshi
+  config: &id013
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id014
+  - emblem
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_jinxing_baoshi_lv2
+  config: *id013
+  tags: *id014
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_jinxing_baoshi_lv3
+  config: *id013
+  tags: *id014
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_jinxing_baoshi_lv4
+  config: *id013
+  tags: *id014
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_emblem_jinxing_baoshi_lv5
+  config: *id013
+  tags: *id014
+  behaviors:
+  - useId: star-gem-defense-mark
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-defense-mark
+- id: mark_ability_lingxi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: heal-thirteen-percent-on-even-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-thirteen-percent-on-even-damage
+- id: mark_emblem_shunquan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: add-fifteen-damage-to-flash-fist
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-fifteen-damage-to-flash-fist
+- id: mark_emblem_shuangxing_baoshi
+  config: &id015
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id016
+  - emblem
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_shuangxing_baoshi_lv2
+  config: *id015
+  tags: *id016
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_shuangxing_baoshi_lv3
+  config: *id015
+  tags: *id016
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_shuangxing_baoshi_lv4
+  config: *id015
+  tags: *id016
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_shuangxing_baoshi_lv5
+  config: *id015
+  tags: *id016
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_ability_shiqi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: raise-attack-and-special-defense-after-drain
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: raise-attack-and-special-defense-after-drain
+- id: mark_emblem_qianci
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: drain-fifteen-on-pincer-sting
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: drain-fifteen-on-pincer-sting
+- id: mark_emblem_qianxing_baoshi
+  config: &id017
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id018
+  - emblem
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_qianxing_baoshi_lv2
+  config: *id017
+  tags: *id018
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_qianxing_baoshi_lv3
+  config: *id017
+  tags: *id018
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_qianxing_baoshi_lv4
+  config: *id017
+  tags: *id018
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_qianxing_baoshi_lv5
+  config: *id017
+  tags: *id018
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_ability_liexue
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: heal-twenty-five-against-strong-bleeding
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-twenty-five-against-strong-bleeding
+- id: mark_emblem_bushi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: add-fifteen-damage-to-predation
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: add-fifteen-damage-to-predation
+- id: mark_emblem_mangxing_baoshi
+  config: &id019
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id020
+  - emblem
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_mangxing_baoshi_lv2
+  config: *id019
+  tags: *id020
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_mangxing_baoshi_lv3
+  config: *id019
+  tags: *id020
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_mangxing_baoshi_lv4
+  config: *id019
+  tags: *id020
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_mangxing_baoshi_lv5
+  config: *id019
+  tags: *id020
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_ability_shaluo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: increase-healing-below-quarter
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-healing-below-quarter
+- id: mark_emblem_zhushan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: increase-zhushan-power-ten
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-zhushan-power-ten
+- id: mark_emblem_xianxing_baoshi
+  config: &id021
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id022
+  - emblem
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xianxing_baoshi_lv2
+  config: *id021
+  tags: *id022
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xianxing_baoshi_lv3
+  config: *id021
+  tags: *id022
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xianxing_baoshi_lv4
+  config: *id021
+  tags: *id022
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_emblem_xianxing_baoshi_lv5
+  config: *id021
+  tags: *id022
+  behaviors:
+  - useId: star-gem-power
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-power
+- id: mark_ability_longhun
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: heal-thirty-on-critical-hit
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: heal-thirty-on-critical-hit
+- id: mark_emblem_shunshan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: increase-shunshan-power-ten
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: increase-shunshan-power-ten
+- id: mark_emblem_baxing_baoshi
+  config: &id023
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: &id024
+  - emblem
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_baxing_baoshi_lv2
+  config: *id023
+  tags: *id024
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_baxing_baoshi_lv3
+  config: *id023
+  tags: *id024
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_baxing_baoshi_lv4
+  config: *id023
+  tags: *id024
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage
+- id: mark_emblem_baxing_baoshi_lv5
+  config: *id023
+  tags: *id024
+  behaviors:
+  - useId: star-gem-extra-damage
+    definitionId:
+      $ref:
+        projectId: golden-zodiac-community
+        kind: behavior
+        id: star-gem-extra-damage

@@ -1,0 +1,20 @@
+- id: mark_chenxingqianghua
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 50
+    stackStrategy: replace
+  behaviors:
+    - useId: special-defense-per-point
+      definitionId:
+        $ref: { projectId: golden-zodiac-community, kind: behavior, id: special-defense-per-point }
+- id: mark_wufangtisheng
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 50
+    stackStrategy: replace
+  behaviors:
+    - useId: defense-per-point
+      definitionId:
+        $ref: { projectId: golden-zodiac-community, kind: behavior, id: defense-per-point }

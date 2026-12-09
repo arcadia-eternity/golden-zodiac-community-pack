@@ -1,0 +1,38 @@
+- id: mark_linqi
+  config: {"persistent": true}
+  effect: [effect_mark_increase_healing_received_25_percent]
+- id: mark_mingjiebo
+  config: {"persistent": false, "duration": 1, "durationClock": {"kind": "globalRound", "start": "nextRound"}}
+  behaviors:
+    - useId: block-offensive-skills-next-round
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: block-offensive-skills-next-round } }
+- id: mark_wugongtisheng_cancer
+  config: {"persistent": true, "stackable": true, "maxStacks": 105, "stackStrategy": "stack"}
+  behaviors:
+    - useId: raise-attack-by-mark-points
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: raise-attack-by-mark-points } }
+- id: mark_tefangtisheng_cancer
+  config: {"persistent": true, "stackable": true, "maxStacks": 105, "stackStrategy": "stack"}
+  behaviors:
+    - useId: raise-special-defense-by-mark-points
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: raise-special-defense-by-mark-points } }
+- id: mark_fanpu
+  config: {"persistent": true}
+  behaviors:
+    - useId: add-hit-after-dealing-less-round-damage
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: add-hit-after-dealing-less-round-damage } }
+- id: mark_ruorouqiangshi
+  config: {"persistent": true, "keepOnSwitchOut": true}
+  behaviors:
+    - useId: increase-damage-and-heal-opponent-above-hp-threshold
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: increase-damage-and-heal-opponent-above-hp-threshold } }
+- id: mark_yaoxing
+  config: {"persistent": true, "stackable": true, "stackStrategy": "stack", "maxStacks": 3}
+  behaviors:
+    - useId: reduce-opponent-speed-per-stack
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: reduce-opponent-speed-per-stack } }
+- id: mark_mangxing
+  config: {"persistent": true}
+  behaviors:
+    - useId: raise-attack-fifty
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: raise-attack-fifty } }

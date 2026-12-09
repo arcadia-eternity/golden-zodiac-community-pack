@@ -1,0 +1,27 @@
+- id: mark_shuangxinglianji
+  config:
+    persistent: true
+  behaviors:
+    - useId: extra-hit-below-hundred-power
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: extra-hit-below-hundred-power } }
+- id: mark_mingxiangkuilei
+  config:
+    persistent: false
+    duration: 5
+  behaviors:
+    - useId: reflect-quarter-attack-damage
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: reflect-quarter-attack-damage } }
+- id: mark_qianghuafanbei
+  config:
+    persistent: false
+    duration: 1
+    durationClock: { kind: globalRound, start: nextRound }
+  behaviors:
+    - useId: double-positive-stages-next-round
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: double-positive-stages-next-round } }
+- id: mark_yiyuankongjian
+  config:
+    persistent: true
+  behaviors:
+    - useId: lower-speed-fifty
+      definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: lower-speed-fifty } }

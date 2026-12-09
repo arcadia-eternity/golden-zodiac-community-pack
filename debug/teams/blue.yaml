@@ -1,0 +1,154 @@
+schemaVersion: 1
+id: blue
+name: 黄金十二宫·上
+team:
+- name: 卡鲁迪亚
+  species: golden-zodiac-community:pet_kaludiya
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_yedieshuangshan
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_liuxing
+  - golden-zodiac-community:skill_shunci
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_cisha
+  emblem: golden-zodiac-community:mark_emblem_shunci
+- name: 艾厄洛斯
+  species: golden-zodiac-community:pet_aieluosi
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_jianmangshanyao
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_huixing
+  - golden-zodiac-community:skill_feixing
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_baoji
+  emblem: golden-zodiac-community:mark_emblem_feixing
+- name: 伊奥尼亚
+  species: golden-zodiac-community:pet_yiaoniya
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_aisikaliba
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_yunxing
+  - golden-zodiac-community:skill_yuexi
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_fengmang
+  emblem: golden-zodiac-community:mark_emblem_yuexi
+- name: 加缪奥斯
+  species: golden-zodiac-community:pet_jiamouaosi
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_jiguangchengjie
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_jixing
+  - golden-zodiac-community:skill_xingzuan
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_binghuan
+  emblem: golden-zodiac-community:mark_emblem_xingzuan
+- name: 雅柏菲卡
+  species: golden-zodiac-community:pet_yabaifeika
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_mogongshengyan
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_xingxing
+  - golden-zodiac-community:skill_shuici
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_dayi
+  emblem: golden-zodiac-community:mark_emblem_shuici
+- name: 史昂
+  species: golden-zodiac-community:pet_shiang
+  level: 100
+  nature: Hardy
+  skills:
+  - golden-zodiac-community:skill_xingchenxuanzhuangong
+  - golden-zodiac-community:skill_xingxiu
+  - golden-zodiac-community:skill_chenxing
+  - golden-zodiac-community:skill_xuanci
+  evs:
+    hp: 0
+    atk: 0
+    def: 0
+    spa: 0
+    spd: 0
+    spe: 0
+  ivs:
+    hp: 31
+    atk: 31
+    def: 31
+    spa: 31
+    spd: 31
+    spe: 31
+  ability: golden-zodiac-community:mark_ability_baicao
+  emblem: golden-zodiac-community:mark_emblem_xuanci

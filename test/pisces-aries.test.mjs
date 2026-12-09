@@ -1,0 +1,121 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { scenario, skill, mark } from './scenario.mjs'
+
+function findMark(pet, id) {
+  return pet.marks.find(m => m.isActive && m.baseId === id)
+}
+
+function guaranteeHits(player) {
+  for (const move of player.activePet.skills) move.sureHit = true
+}
+
+test('血毒按当前体力扣除13% 低于半血停跳并可在回复后恢复', async t => {
+  const poison = skill('xuedu')
+  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [poison], rightMoves: ['skill_zhuangji'] })
+  guaranteeHits(a)
+  await round(poison)
+  const target = b.activePet
+  assert.ok(findMark(target, mark('xuedu')))
+  const high = Math.floor(target.stat.maxHp * 0.8)
+  target.currentHp = high
+  await round()
+  assert.equal(target.currentHp, high - Math.floor(high * 13 / 100))
+  const low = Math.floor((target.stat.maxHp - 1) / 2)
+  target.currentHp = low
+  await round()
+  assert.equal(target.currentHp, low)
+  target.currentHp = high
+  await round()
+  assert.equal(target.currentHp, high - Math.floor(high * 13 / 100))
+})
+
+test('尘星叠在对手身上 ★辰星第一次使用即给自己加50点特防', async t => {
+  const dust = skill('chenxing'), star = skill('chenxing_star')
+  const { a, b, round } = await scenario(t, { left: 313, right: 312, leftMoves: [dust, star], rightMoves: ['skill_paida'] })
+  guaranteeHits(a)
+  const attacker = a.activePet, target = b.activePet
+  const ownDefense = attacker.stat.spd, foeDefense = target.stat.spd
+  for (let use = 1; use <= 4; use++) {
+    target.currentHp = target.stat.maxHp
+    a.currentRage = a.maxRage
+    await round(dust)
+    assert.equal(findMark(target, mark('chenxing')).stack, Math.min(use, 3))
+    assert.equal(target.stat.spd, foeDefense + 35 * Math.min(use, 3))
+    assert.equal(attacker.stat.spd, ownDefense)
+  }
+  target.currentHp = target.stat.maxHp
+  a.currentRage = a.maxRage
+  await round(star)
+  assert.equal(attacker.stat.spd, ownDefense + 50)
+})
+
+test('水星首次使用即提升50点特攻 再次使用保留同一印记', async t => {
+  const star = skill('shuixing')
+  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [star], rightMoves: ['skill_zhuangji'] })
+  const pet = a.activePet, initial = pet.stat.spa
+  pet.skills.find(move => move.baseId === star).accuracy = 0
+  for (let i = 0; i < 2; i++) {
+    b.activePet.currentHp = b.activePet.stat.maxHp
+    a.currentRage = a.maxRage
+    await round(star)
+    assert.equal(b.activePet.currentHp, b.activePet.stat.maxHp)
+    assert.ok(findMark(pet, mark('shuixing')))
+    assert.equal(pet.stat.spa, initial + 50)
+  }
+})
+
+test('百草丰茂激活林之锢的特攻弱化及百草特性回复', async t => {
+  const flourish = skill('baicaofengmao'), weaken = skill('linzhigu')
+  const { a, b, round } = await scenario(t, { left: 313, right: 312, leftMoves: [flourish, weaken], rightMoves: ['skill_paida'] })
+  guaranteeHits(a)
+  a.currentRage = a.maxRage
+  a.activePet.currentHp = 100
+  await round(weaken)
+  assert.ok(findMark(b.activePet, 'stat_stage_atk_down'))
+  assert.equal(findMark(b.activePet, 'stat_stage_spa_down'), undefined)
+  assert.equal(a.activePet.currentHp, 100)
+  await round(flourish)
+  assert.ok(findMark(a.activePet, mark('baicaofengmao')))
+  const before = a.activePet.currentHp
+  await round(weaken)
+  assert.ok(findMark(b.activePet, 'stat_stage_spa_down'))
+  assert.equal(a.activePet.currentHp, before + 30)
+})
+
+test('水晶墙以特防的一半生成护盾 可吸收普通攻击', async t => {
+  const wall = skill('shuijingqiang')
+  const { a, b, round } = await scenario(t, { left: 313, right: 312, leftMoves: [wall], rightMoves: ['skill_paida'] })
+  guaranteeHits(b)
+  a.currentRage = a.maxRage
+  const pet = a.activePet
+  await round(wall)
+  const shield = findMark(pet, mark('shuijingqiang'))
+  const durability = Math.floor(pet.stat.spd / 2)
+  assert.equal(shield?.stack, durability)
+  const hp = pet.currentHp
+  await round(undefined, 'skill_paida')
+  assert.ok((findMark(pet, mark('shuijingqiang'))?.stack ?? 0) < durability)
+  assert.equal(pet.currentHp, hp)
+})
+
+test('旋刺纹章给玄草附加15点伤害 旋刺本身没有该加成', async t => {
+  const mysticGrass = skill('xuancao'), spinSpike = skill('xuanci')
+  const { a, b, battle, round } = await scenario(t, {
+    left: 313, right: 313, leftMoves: [mysticGrass, spinSpike], rightMoves: ['skill_zhuangji'],
+  })
+  guaranteeHits(a)
+  const dealt = []
+  battle.registerListener(event => {
+    if (event.type === 'DAMAGE' && event.data.target === b.activePet.id) dealt.push(event.data.result)
+  })
+  for (const move of [mysticGrass, spinSpike]) {
+    a.currentRage = a.maxRage
+    b.activePet.currentHp = b.activePet.stat.maxHp
+    await round(move)
+  }
+  assert.equal(dealt.length, 2)
+  const bonuses = dealt.map(result => result.trace.filter(step => step.kind === 'modifier' && step.after - step.before === 15))
+  assert.equal(bonuses[0].length, 1)
+  assert.equal(bonuses[1].length, 0)
+})
