@@ -696,10 +696,10 @@
     kind: marks
     id: mark_chenxing
   icon: mark-icon-3523
-- id: mark_shuangxinglianji
+- id: mark_shuangzilianji
   target:
     kind: marks
-    id: mark_shuangxinglianji
+    id: mark_shuangzilianji
   icon: mark-icon-3601
 - id: mark_mingxiangkuilei
   target:
@@ -711,10 +711,10 @@
     kind: marks
     id: mark_qianghuafanbei
   icon: mark-icon-3603
-- id: mark_yiyuankongjian
+- id: mark_yiciyuankongjian
   target:
     kind: marks
-    id: mark_yiyuankongjian
+    id: mark_yiciyuankongjian
   icon: mark-icon-3604
 - id: mark_linqi
   target:

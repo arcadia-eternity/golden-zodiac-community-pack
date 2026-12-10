@@ -73,7 +73,7 @@ for (const spec of gems) {
   })
 }
 
-test('双星威力达到100后无法触发双星连击，印记仍可用于其他低威力攻击', async t => {
+test('双星威力达到100后无法触发双子连击，印记仍可用于其他低威力攻击', async t => {
   const combo = skill('shuangzilianji'), star = skill('shuangxing')
   const { battle, a, b, round } = await scenario(t, {
     left: 315, right: 309, leftMoves: [combo, star, skill('zhuangji')],
@@ -83,7 +83,7 @@ test('双星威力达到100后无法触发双星连击，印记仍可用于其�
   battle.randomInt = (min, max) => min === 1 && max === 2 ? 1 : n(min, max)
   battle.random = () => 0.3
   await round(combo)
-  const activeCombo = () => a.activePet.marks.find(m => m.isActive && m.baseId === mark('shuangxinglianji'))
+  const activeCombo = () => a.activePet.marks.find(m => m.isActive && m.baseId === mark('shuangzilianji'))
   assert.ok(activeCombo())
   const hitCounts = new Map()
   battle.registerListener(event => {

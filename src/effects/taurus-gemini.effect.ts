@@ -137,7 +137,7 @@ export class GrantExtraHit {
   @on(T.AfterSkillHits)
   static apply(ctx: Frame<T.AfterSkillHits>, content: EffectModuleContext) {
     if (conditions.selfUsesSkill(ctx) && ctx.parent.multihitResult === 1)
-      ops.addMark(mark(content, content.id('mark_shuangxinglianji')))(ctx, [ctx.parent.pet])
+      ops.addMark(mark(content, content.id('mark_shuangzilianji')))(ctx, [ctx.parent.pet])
   }
 }
 
@@ -167,7 +167,7 @@ export class DimensionOrSlow {
     const target = ctx.parent.actualTarget
     if (!conditions.selfUsesSkill(ctx) || !target) return
     if (conditions.chance(50)(ctx)) ops.changeStatStage('spe', -1)(ctx, [target])
-    else ops.addMark(mark(content, content.id('mark_yiyuankongjian')))(ctx, [target])
+    else ops.addMark(mark(content, content.id('mark_yiciyuankongjian')))(ctx, [target])
   }
 }
 
@@ -196,7 +196,7 @@ export class ConsumeDimension {
   static apply(ctx: Frame<T.OnBeforeCalculateDamage>, content: EffectModuleContext) {
     if (!directSkill(ctx)) return
     const dimension = ctx.parent.target.marks.find(instance =>
-      instance.isActive && !instance.isSuppressed && instance.baseId === content.id('mark_yiyuankongjian'))
+      instance.isActive && !instance.isSuppressed && instance.baseId === content.id('mark_yiciyuankongjian'))
     if (!dimension) return
     ops.payDamageStacks('all', undefined, { percent: 0, delta: 200 })(ctx, [dimension])
   }

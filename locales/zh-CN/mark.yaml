@@ -153,19 +153,19 @@ mark_emblem_shunquan:
   description: 使瞬拳附加15点伤害
 mark_emblem_shuangxing_baoshi:
   name: 双星魔能宝石 1级
-  description: 增加★双星10点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+  description: 增加★双星10点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效
 mark_emblem_shuangxing_baoshi_lv2:
   name: 双星魔能宝石 2级
-  description: 增加★双星20点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+  description: 增加★双星20点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效
 mark_emblem_shuangxing_baoshi_lv3:
   name: 双星魔能宝石 3级
-  description: 增加★双星30点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+  description: 增加★双星30点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效
 mark_emblem_shuangxing_baoshi_lv4:
   name: 双星魔能宝石 4级
-  description: 增加★双星40点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+  description: 增加★双星40点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效
 mark_emblem_shuangxing_baoshi_lv5:
   name: 双星魔能宝石 5级
-  description: 增加★双星50点威力 使<mark>golden-zodiac-community:mark_shuangxinglianji</mark>无效
+  description: 增加★双星50点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效
 mark_ability_shiqi:
   name: 尸气
   description: 吸收体力时使自身获得10点<mark>golden-zodiac-community:mark_wugongtisheng_cancer</mark> 10点<mark>golden-zodiac-community:mark_tefangtisheng_cancer</mark>
@@ -298,8 +298,8 @@ mark_tefangtisheng_50:
 mark_chenxing:
   name: 尘星
   description: 每层增加35点特防值 最多3层
-mark_shuangxinglianji:
-  name: 双星连击
+mark_shuangzilianji:
+  name: 双子连击
   description: 威力＜100点的攻击技能连击数+1
 mark_mingxiangkuilei:
   name: 冥想傀儡
@@ -307,8 +307,8 @@ mark_mingxiangkuilei:
 mark_qianghuafanbei:
   name: 强化翻倍
   description: 获得强化翻倍
-mark_yiyuankongjian:
-  name: 异元空间
+mark_yiciyuankongjian:
+  name: 异次元空间
   description: 降低50点速度值
 mark_linqi:
   name: 磷气

@@ -33,7 +33,7 @@ test('野牛之心读取当前物防，金星的特防提升重复施放不会�
   assert.equal(pet.stat.spd, spd + 50)
 })
 
-test('双子连击落空仍可获得双星连击，属性技能保留印记，双生暗影用掉印记并获得额外怒气', async t => {
+test('双子连击落空仍可获得双子连击，属性技能保留印记，双生暗影用掉印记并获得额外怒气', async t => {
   const { a, b, battle, round } = await scenario(t, {
     left: 315, right: 314, leftMoves: ['shuangzilianji', 'guangzhinian', 'shuangshenganying'].map(skill),
   })
@@ -43,10 +43,10 @@ test('双子连击落空仍可获得双星连击，属性技能保留印记，�
   battle.random = () => 0.999
   await round(skill('shuangzilianji'))
   assert.equal(strikes.length, 0)
-  assert.ok(active(a.activePet, mark('shuangxinglianji')))
+  assert.ok(active(a.activePet, mark('shuangzilianji')))
   battle.random = () => 0.4
   await round(skill('guangzhinian'))
-  assert.ok(active(a.activePet, mark('shuangxinglianji')))
+  assert.ok(active(a.activePet, mark('shuangzilianji')))
   a.currentRage = 45
   const gains = []
   battle.registerListener(event => {
@@ -55,11 +55,11 @@ test('双子连击落空仍可获得双星连击，属性技能保留印记，�
   })
   await round(skill('shuangshenganying'))
   assert.deepEqual(gains, [15])
-  assert.equal(active(a.activePet, mark('shuangxinglianji'))?.baseId, undefined)
+  assert.equal(active(a.activePet, mark('shuangzilianji'))?.baseId, undefined)
   assert.ok(strikes.length > 0)
 })
 
-test('毁灭次元消耗对手的异元空间且只结算一次200点伤害加成', async t => {
+test('毁灭次元消耗对手的异次元空间且只结算一次200点伤害加成', async t => {
   const { b, battle, round } = await scenario(t, {
     left: 315, right: 309, leftMoves: ['yiciyuankongjian', 'huimieciyuan'].map(skill),
   })
@@ -70,7 +70,7 @@ test('毁灭次元消耗对手的异元空间且只结算一次200点伤害加�
   assert.equal(target.stat.spe, speed - 50)
   const damage = damageEvents(battle, target)
   await round(skill('huimieciyuan'))
-  assert.equal(active(target, mark('yiyuankongjian'))?.baseId, undefined)
+  assert.equal(active(target, mark('yiciyuankongjian'))?.baseId, undefined)
   assert.equal(target.stat.spe, speed)
   assert.equal(damage.length, 1)
   assert.ok(damage[0].damage >= 200)

@@ -304,7 +304,7 @@ skill_guangzhinian:
   description: 强化自身速度1级
 skill_shuangzilianji:
   name: 双子连击
-  description: 连击1~2次 连击1次时无视Miss使自身获得<mark>golden-zodiac-community:mark_shuangxinglianji</mark>
+  description: 连击1~2次 连击1次时无视Miss使自身获得<mark>golden-zodiac-community:mark_shuangzilianji</mark>
 skill_shuangshenganying:
   name: 双生暗影
   description: 连击时恢复15点怒气
@@ -322,7 +322,7 @@ skill_yingzhinian:
   description: 强化自身特攻1级
 skill_huimieciyuan:
   name: 毁灭次元
-  description: 消耗<mark>golden-zodiac-community:mark_yiyuankongjian</mark>附加200点固伤
+  description: 消耗<mark>golden-zodiac-community:mark_yiciyuankongjian</mark>附加200点固伤
 skill_mingxiangkuilei:
   name: 冥想傀儡
   description: 使自身获得<mark>golden-zodiac-community:mark_mingxiangkuilei</mark>

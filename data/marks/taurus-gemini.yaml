@@ -1,4 +1,4 @@
-- id: mark_shuangxinglianji
+- id: mark_shuangzilianji
   config:
     persistent: true
   behaviors:
@@ -19,7 +19,7 @@
   behaviors:
     - useId: double-positive-stages-next-round
       definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: double-positive-stages-next-round } }
-- id: mark_yiyuankongjian
+- id: mark_yiciyuankongjian
   config:
     persistent: true
   behaviors:
