@@ -251,10 +251,10 @@ mark_emblem_baxing_baoshi_lv5:
   name: 天秤魔能宝石 5级
   description: 使★霸星附加75点伤害
 mark_yijiyecha:
-  name: 1级夜叉
+  name: 夜叉效果
   description: 物攻伤害提升35%
 mark_yijihudie:
-  name: 1级蝴蝶
+  name: 蝴蝶效果
   description: 特攻50%使对手<mark>mark_qiangliliuxie</mark>
 mark_boduo:
   name: 剥夺
@@ -263,10 +263,10 @@ mark_xieshihuifu:
   name: 蝎噬恢复
   description: 每回合恢复50点体力
 mark_erjiyecha:
-  name: 2级夜叉
+  name: 2级夜叉效果
   description: 物攻伤害提升45%
 mark_erjihudie:
-  name: 2级蝴蝶
+  name: 2级蝴蝶效果
   description: 特攻70%使对手<mark>mark_qiangliliuxie</mark>
 mark_sheshoubiaoji:
   name: 射手标记
@@ -314,7 +314,7 @@ mark_linqi:
   name: 磷气
   description: 恢复量增加<heal>25%</heal>
 mark_mingjiebo:
-  name: 冥界波
+  name: 尸气冥界波
   description: 下回合攻击技能无效
 mark_wugongtisheng_cancer:
   name: 物攻提升
@@ -368,5 +368,5 @@ mark_tisu_35:
   name: 提速
   description: 速度值增加35点1回合
 mark_xingxiulingyu:
-  name: 星宿领域
+  name: 星宿领域效果
   description: 免疫星移且全能力值增加15点
