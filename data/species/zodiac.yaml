@@ -50,7 +50,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -388,7 +388,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -557,7 +557,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -895,7 +895,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -1064,7 +1064,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -1233,7 +1233,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -1402,7 +1402,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -1571,7 +1571,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -1740,7 +1740,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1
@@ -1909,7 +1909,7 @@
   learnable_skills:
   - skill_id:
       $ref:
-        projectId: base
+        projectId: golden-zodiac-community
         kind: skill
         id: skill_zhuangji
     level: 1

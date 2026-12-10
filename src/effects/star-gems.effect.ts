@@ -1,5 +1,5 @@
 import {
-  attributeModifierPoints, conditions, effect, on, ops, targets, EffectTrigger as T,
+  attributeModifierPoints, conditions, defineCodeEffect, effect, on, ops, targets, EffectTrigger as T,
   type EffectModuleContext, type NativeEffectContext as Frame, type baseMarkId,
 } from '@arcadia-eternity/content-sdk'
 
@@ -67,27 +67,30 @@ export class StarGemDefenseMark {
   }
 }
 
-function defenseFromStacks(ctx: Frame<T.OnMarkCreated>, attribute: 'def' | 'spd') {
-  targets.ownerPet.apply(ops.bindAttribute({
-    key: 'star-gem-' + attribute, attribute, operation: 'delta',
-    value: targets.sourceMark.first().capture({ key: 'source', scope: 'binding' })
-      .attribute('stack').follow({ key: 'points' }).map(points => attributeModifierPoints(points)),
-    stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
-  }))(ctx)
+function defenseFromStacks(id: string, attribute: 'def' | 'spd') {
+  return defineCodeEffect({
+    id,
+    sourceKind: 'petMark',
+    triggers: [T.OnMarkCreated],
+    apply: targets.ownerPet.apply(ops.bindAttribute({
+      key: 'star-gem-' + attribute, attribute, operation: 'delta',
+      value: targets.sourceMark.first().capture({ key: 'source', scope: 'binding' })
+        .attribute('stack').follow({ key: 'points' }).map(points => attributeModifierPoints(points)),
+      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+    })),
+  })
 }
 
 @effect({ id: 'defense-per-point', sourceKind: 'petMark' })
 export class DefensePerPoint {
-  @on(T.OnMarkCreated)
-  static boost(ctx: Frame<T.OnMarkCreated>) {
-    defenseFromStacks(ctx, 'def')
+  static create({ id }: EffectModuleContext) {
+    return defenseFromStacks(id('defense-per-point'), 'def')
   }
 }
 
 @effect({ id: 'special-defense-per-point', sourceKind: 'petMark' })
 export class SpecialDefensePerPoint {
-  @on(T.OnMarkCreated)
-  static boost(ctx: Frame<T.OnMarkCreated>) {
-    defenseFromStacks(ctx, 'spd')
+  static create({ id }: EffectModuleContext) {
+    return defenseFromStacks(id('special-defense-per-point'), 'spd')
   }
 }

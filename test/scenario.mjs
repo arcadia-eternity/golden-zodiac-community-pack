@@ -78,9 +78,11 @@ export async function scenario(t, {
     ]) {
       const action = select(player, name)
       assert.equal(battle.setSelection(action), true, JSON.stringify(action))
-      if (name === undefined) player.setDisabledSelections([])
     }
     await next
+    for (const [player, name] of [[a, left], [b, right]]) {
+      if (name === undefined) player.setDisabledSelections([])
+    }
   }
   return { a, b, battle, round }
 }

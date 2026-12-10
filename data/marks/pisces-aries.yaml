@@ -56,6 +56,7 @@
   config:
     persistent: true
     stackable: true
+    defaultStacks: 1
     maxStacks: 3
     stackStrategy: stack
   behaviors:

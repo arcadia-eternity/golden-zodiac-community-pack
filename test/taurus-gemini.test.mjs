@@ -55,7 +55,7 @@ test('双子连击落空仍可获得双星连击，属性技能保留印记，�
   })
   await round(skill('shuangshenganying'))
   assert.deepEqual(gains, [15])
-  assert.equal(active(a.activePet, mark('shuangxinglianji')), undefined)
+  assert.equal(active(a.activePet, mark('shuangxinglianji'))?.baseId, undefined)
   assert.ok(strikes.length > 0)
 })
 
@@ -70,7 +70,7 @@ test('毁灭次元消耗对手的异元空间且只结算一次200点伤害加�
   assert.equal(target.stat.spe, speed - 50)
   const damage = damageEvents(battle, target)
   await round(skill('huimieciyuan'))
-  assert.equal(active(target, mark('yiyuankongjian')), undefined)
+  assert.equal(active(target, mark('yiyuankongjian'))?.baseId, undefined)
   assert.equal(target.stat.spe, speed)
   assert.equal(damage.length, 1)
   assert.ok(damage[0].damage >= 200)

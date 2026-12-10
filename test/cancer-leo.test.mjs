@@ -77,14 +77,24 @@ test('耀星随星宿领域与层数降低对手速度', async t => {
 })
 
 test('反扑在攻击伤害较低的回合后让烈火斩连击并烧伤', async t => {
-  const { a, b, round } = await scenario(t, {
+  const fireSlash = skill('liehuozhan')
+  const { a, b, battle, round } = await scenario(t, {
     left: 317, right: 316,
-    leftMoves: [skill('xiongshifanpu'), skill('haodangqishi'), skill('liehuozhan')],
+    leftMoves: [skill('xiongshifanpu'), skill('haodangqishi'), fireSlash],
     rightMoves: [skill('hengxingbadao')],
+  })
+  for (const move of a.activePet.skills) move.sureHit = true
+  const hits = []
+  battle.registerListener(event => {
+    if (event.type === 'DAMAGE' && event.data.result?.origin.skillId === fireSlash) {
+      hits.push(event.data.result.origin.hitCount)
+    }
   })
   await round(skill('xiongshifanpu'))
   await round(skill('haodangqishi'), skill('hengxingbadao'))
+  b.activePet.currentHp = b.activePet.stat.maxHp
   a.currentRage = 100
-  await round(skill('liehuozhan'))
+  await round(fireSlash)
+  assert.equal(hits.length, 2)
   assert.ok(active(b.activePet, 'mark_shaoshang'))
 })

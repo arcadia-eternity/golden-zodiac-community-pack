@@ -8,7 +8,7 @@ test('沙罗之果 requires 神之惩戒 and receives 沙罗 healing below one q
   const fruit = skill('shaluozhiguo')
   const punishment = skill('shenzhichengjie')
   const { a, round } = await scenario(t, {
-    left: 318, right: 319, leftMoves: [fruit, punishment], rightMoves: ['skill_zhuangji'],
+    left: 318, right: 319, leftMoves: [fruit, punishment], rightMoves: [skill('zhuangji')],
   })
   const pet = a.activePet
   pet.currentHp = 1
@@ -33,18 +33,18 @@ test('神佑护盾 absorbs 120 and returns 50 only on depletion', async t => {
     assert.equal(b.activePet.currentHp, hp)
     await round(undefined, skill('tianwubaolun'))
   }
-  assert.equal(getShield(), undefined)
+  assert.equal(getShield()?.baseId, undefined)
   assert.equal(b.activePet.currentHp, hp - 50)
 })
 
 test('破碎 compares the preceding round and clears its total after an idle round', async t => {
   const shatter = skill('posui')
   const { b, round } = await scenario(t, {
-    left: 319, right: 318, leftMoves: [shatter, 'skill_zhuangji'], rightMoves: ['skill_zhuangji'],
+    left: 319, right: 318, leftMoves: [shatter, skill('zhuangji')], rightMoves: [skill('zhuangji')],
   })
   await round(shatter)
   assert.equal(has(b.activePet, 'mark_liuxie'), false)
-  await round('skill_zhuangji')
+  await round(skill('zhuangji'))
   await round(shatter)
   assert.equal(b.activePet.marks.find(m => m.baseId === 'mark_liuxie')?.stack, 30)
   await round()
@@ -57,7 +57,7 @@ test('沙罗双树 provides an immediate heal with protection plus recurring hea
   const shelter = skill('shenzhibihu')
   const trees = skill('shaluoshuangshu')
   const { a, round } = await scenario(t, {
-    left: 318, right: 319, leftMoves: [shelter, trees], rightMoves: ['skill_zhuangji'],
+    left: 318, right: 319, leftMoves: [shelter, trees], rightMoves: [skill('zhuangji')],
   })
   await round(shelter)
   const pet = a.activePet
@@ -74,15 +74,16 @@ test('沙罗双树 provides an immediate heal with protection plus recurring hea
 test('庐山亢龙霸 charges the positive pre-hit HP difference to both pets', async t => {
   const move = skill('lushankanglongba')
   const { a, b, battle, round } = await scenario(t, {
-    left: 319, right: 318, leftMoves: [move], rightMoves: ['skill_zhuangji'],
+    left: 319, right: 318, leftMoves: [move], rightMoves: [skill('zhuangji')],
   })
-  a.activePet.currentHp = 400
-  b.activePet.currentHp = 300
+  battle.random = () => 0.5
+  a.activePet.currentHp = 500
+  b.activePet.currentHp = 400
   const changes = []
   battle.registerListener(event => {
     if (event.type === 'DAMAGE') changes.push([event.data.target, event.data.result.hpLoss])
   })
   await round(move)
   assert.deepEqual(changes.slice(0, 2), [[a.activePet.id, 100], [b.activePet.id, 100]])
-  assert.ok(b.activePet.currentHp < 200)
+  assert.ok(b.activePet.currentHp < 300)
 })

@@ -1,5 +1,5 @@
 import {
-  attributeModifierPoints, conditions, contexts, defineEffectState, effect, on, ops, targets,
+  attributeModifierPoints, conditions, defineCodeEffect, defineEffectState, effect, on, ops, targets,
   EffectTrigger as T, type EffectModuleContext, type NativeEffectContext as Frame,
   type UseSkillContext,
 } from '@arcadia-eternity/content-sdk'
@@ -13,6 +13,7 @@ function prototype(content: EffectModuleContext, id: string) {
 
 const points = targets.sourceMark.first().capture({ key: 'source', scope: 'binding' })
   .attribute('stack').follow({ key: 'stack' })
+  .map(stack => attributeModifierPoints(stack))
 
 @effect({ id: 'gain-quarter-healing-increase', sourceKind: 'skill' })
 export class GainQuarterHealingIncrease {
@@ -168,8 +169,9 @@ export class RaiseAttackAndSpecialDefenseAfterDrain {
   @on(T.OnHeal)
   static onHeal(ctx: Frame<T.OnHeal>, content: EffectModuleContext) {
     if (!conditions.selfBeHealed(ctx) || ctx.parent.healResult <= 0) return
-    const drainSources = ['skill_juxiejiaosha', 'skill_shiguihunfan', 'mark_emblem_qianci', 'skill_juxieqiansha']
-    if (!drainSources.some(id => content.id(id) === ctx.parent.source.baseId)) return
+    const isDrain = ['skill_juxiejiaosha', 'skill_shiguihunfan', 'mark_emblem_qianci', 'skill_juxieqiansha']
+      .some(id => content.id(id) === ctx.parent.source.baseId)
+    if (!isDrain) return
     for (const stat of ['mark_wugongtisheng_cancer', 'mark_tefangtisheng_cancer'])
       ops.addMark(prototype(content, content.id(stat)), { stack: 10 })(ctx, [ctx.parent.target])
   }
@@ -301,23 +303,31 @@ export class BlockOffensiveSkillsNextRound {
 
 @effect({ id: 'raise-attack-by-mark-points', sourceKind: 'petMark' })
 export class RaiseAttackByMarkPoints {
-  @on(T.OnMarkCreated)
-  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
-    targets.ownerPet.apply(ops.bindAttribute({
-      key: 'mark-attack-points', attribute: 'atk', operation: 'delta', value: points.map(attributeModifierPoints),
-      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
-    }))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('raise-attack-by-mark-points'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      apply: targets.ownerPet.apply(ops.bindAttribute({
+        key: 'mark-attack-points', attribute: 'atk', operation: 'delta', value: points,
+        stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+      })),
+    })
   }
 }
 
 @effect({ id: 'raise-special-defense-by-mark-points', sourceKind: 'petMark' })
 export class RaiseSpecialDefenseByMarkPoints {
-  @on(T.OnMarkCreated)
-  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
-    targets.ownerPet.apply(ops.bindAttribute({
-      key: 'mark-special-defense-points', attribute: 'spd', operation: 'delta', value: points.map(attributeModifierPoints),
-      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
-    }))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('raise-special-defense-by-mark-points'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      apply: targets.ownerPet.apply(ops.bindAttribute({
+        key: 'mark-special-defense-points', attribute: 'spd', operation: 'delta', value: points,
+        stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+      })),
+    })
   }
 }
 
@@ -364,14 +374,23 @@ export class IncreaseDamageAndHealOpponentAboveHpThreshold {
 
 @effect({ id: 'reduce-opponent-speed-per-stack', sourceKind: 'petMark' })
 export class ReduceOpponentSpeedPerStack {
-  @on(T.OnMarkCreated)
-  static onMarkCreated(ctx: Frame<T.OnMarkCreated>) {
-    const opponent = ctx.read(targets.opponentPlayer.first())
-    if (opponent) ops.bindAttribute({
+  static create(content: EffectModuleContext) {
+    const penalty = points.map(count => attributeModifierPoints(-35 * count))
+    const reduceSpeed = ops.bindAttribute({
       key: 'opposing-speed-penalty', attribute: 'spe', operation: 'delta',
-      value: points.map(count => attributeModifierPoints(-35 * count)),
+      value: penalty,
       stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
-    })(ctx, opponent.team)
+    })
+    return defineCodeEffect({
+      id: content.id('reduce-opponent-speed-per-stack'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      bindings: { 'opposing-speed-penalty': penalty },
+      apply(ctx) {
+        const opponent = ctx.read(targets.opponentPlayer.first())
+        if (opponent) reduceSpeed(ctx, opponent.team)
+      },
+    })
   }
 }
 

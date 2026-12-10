@@ -1,5 +1,5 @@
 import {
-  attributeModifierPoints, conditions, contexts, effect, on, ops, targets, EffectTrigger as T,
+  attributeModifierPoints, conditions, contexts, defineCodeEffect, effect, on, ops, targets, EffectTrigger as T,
   type EffectModuleContext, type NativeEffectContext as Frame, type Pet, type baseMarkId,
 } from '@arcadia-eternity/content-sdk'
 import { isStarField } from './field'
@@ -197,14 +197,18 @@ export class GrantOpponentDustStar {
 
 @effect({ id: 'increase-special-defense-by-dust-stacks', sourceKind: 'petMark' })
 export class DustStarDefense {
-  @on(T.OnMarkCreated)
-  static apply(ctx: Frame<T.OnMarkCreated>) {
-    targets.ownerPet.apply(ops.bindAttribute({
-      key: 'dust-star-special-defense', attribute: 'spd', operation: 'delta',
-      value: targets.sourceMark.first().capture({ key: 'source', scope: 'binding' })
-        .attribute('stack').follow({ key: 'stack' }).map(n => attributeModifierPoints(n * 35)),
-      stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
-    }))(ctx)
+  static create({ id }: EffectModuleContext) {
+    return defineCodeEffect({
+      id: id('increase-special-defense-by-dust-stacks'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      apply: targets.ownerPet.apply(ops.bindAttribute({
+        key: 'dust-star-special-defense', attribute: 'spd', operation: 'delta',
+        value: targets.sourceMark.first().capture({ key: 'source', scope: 'binding' })
+          .attribute('stack').follow({ key: 'stack' }).map(n => attributeModifierPoints(n * 35)),
+        stacking: 'append', lifetime: 'sourceMark', missing: 'detach',
+      })),
+    })
   }
 }
 

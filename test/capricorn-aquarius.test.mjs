@@ -20,7 +20,7 @@ test('冰结环逐回合增长，消费量决定特攻收益，冰灵柩需要�
     left: 311,
     leftMoves: [apply, freeze, spend],
     right: 310,
-    rightMoves: ['skill_zhuangji'],
+    rightMoves: [skill('zhuangji')],
   })
   guaranteeHits(a)
   const initialSpa = a.activePet.stat.spa
@@ -29,7 +29,7 @@ test('冰结环逐回合增长，消费量决定特攻收益，冰灵柩需要�
   await round(freeze)
   assert.equal(rings(b.activePet), 2)
   assert.equal(a.activePet.stat.spa, initialSpa)
-  assert.equal(findMark(b.activePet, 'mark_bingdong'), undefined)
+  assert.equal(findMark(b.activePet, 'mark_bingdong')?.baseId, undefined)
   refill(a)
   await round(freeze)
   assert.equal(rings(b.activePet), 0)
@@ -50,7 +50,7 @@ test('冻结冰星在两个环时打一次，三个环时打四次并消费一�
     left: 311,
     leftMoves: [apply, combo],
     right: 310,
-    rightMoves: ['skill_zhuangji'],
+    rightMoves: [skill('zhuangji')],
   })
   const hits = []
   battle.registerListener(message => {
@@ -80,7 +80,7 @@ test('★旋星未命中也给下一回合增加35点速度', async t => {
     left: 310,
     leftMoves: [star],
     right: 311,
-    rightMoves: ['skill_zhuangji'],
+    rightMoves: [skill('zhuangji')],
   })
   const initialSpeed = a.activePet.stat.spe
   const initialHp = b.activePet.currentHp
@@ -99,7 +99,7 @@ test('先手旋尾反弹本回合实际损失体力的四分之一', async t => 
     left: 310,
     leftMoves: [tail],
     right: 311,
-    rightMoves: ['skill_zhuangji'],
+    rightMoves: [skill('zhuangji')],
   })
   a.activePet.skills.find(move => move.baseId === tail).priority = 1
   guaranteeHits(a)
@@ -108,13 +108,13 @@ test('先手旋尾反弹本回合实际损失体力的四分之一', async t => 
   battle.registerListener(message => {
     if (message.type === 'DAMAGE') damage.push(message.data)
   })
-  await round(tail, 'skill_zhuangji')
+  await round(tail, skill('zhuangji'))
   const incoming = damage.find(hit => hit.target === a.activePet.id)
   const reflected = damage.find(hit => hit.target === b.activePet.id && hit.result.origin.trigger === 'effect')
   assert.ok(incoming)
   assert.ok(reflected)
   assert.equal(reflected.result.hpLoss, Math.floor(incoming.result.hpLoss / 4))
-  assert.equal(findMark(a.activePet, mark('xuanwei')), undefined)
+  assert.equal(findMark(a.activePet, mark('xuanwei'))?.baseId, undefined)
 })
 
 test('极星命中恢复35点体力，星宿领域使恢复量翻倍', async t => {
@@ -124,7 +124,7 @@ test('极星命中恢复35点体力，星宿领域使恢复量翻倍', async t =
     left: 311,
     leftMoves: [heal, field],
     right: 310,
-    rightMoves: ['skill_zhuangji'],
+    rightMoves: [skill('zhuangji')],
   })
   guaranteeHits(a)
   a.activePet.currentHp = 100
@@ -145,7 +145,7 @@ test('冰结环每回合增长，达到六层后再次命中也不超上限', as
     left: 311,
     leftMoves: [apply],
     right: 310,
-    rightMoves: ['skill_zhuangji'],
+    rightMoves: [skill('zhuangji')],
   })
   guaranteeHits(a)
   await round(apply)

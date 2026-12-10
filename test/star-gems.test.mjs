@@ -24,12 +24,12 @@ function gemstone(name, rank) {
 for (const spec of gems) {
   test('五级魔能宝石对应专属★技能 ' + spec.pet, async t => {
     const star = skill(spec.move ?? spec.star)
-    const other = spec.pet === 312 ? 'skill_paida' : 'skill_zhuangji'
+    const other = spec.pet === 312 ? 'skill_paida' : skill('zhuangji')
     for (let rank = 1; rank <= 5; rank++) {
       await t.test(rank + '级', async t => {
         const { battle, a, b, round } = await scenario(t, {
           left: spec.pet, right: 309, leftMoves: [star, other],
-          rightMoves: ['skill_zhuangji'], leftEmblem: gemstone(spec.star, rank),
+          rightMoves: [skill('zhuangji')], leftEmblem: gemstone(spec.star, rank),
         })
         const pet = a.activePet
         const base = pet.skills.find(move => move.baseId === star)
@@ -52,7 +52,12 @@ for (const spec of gems) {
         assert.equal(casts.get(star)?.power, base.power + (spec.power ?? 0) * rank)
         assert.equal(casts.get(star)?.accuracy, spec.accuracy?.[rank - 1] ?? base.accuracy)
         assert.equal(hits.length, 1)
-        assert.equal(hits[0].modifiedDamage - hits[0].originalDamage, (spec.damage ?? 0) * rank)
+        const emblem = pet.marks.find(m => m.baseId === gemstone(spec.star, rank))
+        assert.ok(emblem)
+        const gemModifiers = hits[0].trace.filter(step =>
+          step.kind === 'modifier' && JSON.parse(step.id)[0] === emblem.id
+        )
+        assert.deepEqual(gemModifiers.map(step => step.after - step.before), spec.damage ? [spec.damage * rank] : [])
         if (spec.stat) {
           assert.equal(pet.stat[spec.stat], baseStat + spec.baseline + 10 * rank)
           assert.equal(pet.marks.find(m => m.baseId === mark(spec.buff))?.stack, 10 * rank)
@@ -71,7 +76,7 @@ for (const spec of gems) {
 test('双星威力达到100后无法触发双星连击，印记仍可用于其他低威力攻击', async t => {
   const combo = skill('shuangzilianji'), star = skill('shuangxing')
   const { battle, a, b, round } = await scenario(t, {
-    left: 315, right: 309, leftMoves: [combo, star, 'skill_zhuangji'],
+    left: 315, right: 309, leftMoves: [combo, star, skill('zhuangji')],
     leftEmblem: gemstone('shuangxing', 1),
   })
   const n = battle.randomInt.bind(battle)
@@ -90,7 +95,7 @@ test('双星威力达到100后无法触发双星连击，印记仍可用于其�
   assert.ok(activeCombo())
   assert.equal(hitCounts.get(star), 1)
   b.activePet.currentHp = b.activePet.stat.maxHp
-  await round('skill_zhuangji')
-  assert.equal(hitCounts.get('skill_zhuangji'), 2)
-  assert.equal(activeCombo(), undefined)
+  await round(skill('zhuangji'))
+  assert.equal(hitCounts.get(skill('zhuangji')), 2)
+  assert.equal(activeCombo()?.baseId, undefined)
 })

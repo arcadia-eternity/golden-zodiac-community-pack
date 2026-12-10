@@ -12,7 +12,7 @@ function guaranteeHits(player) {
 
 test('血毒按当前体力扣除13% 低于半血停跳并可在回复后恢复', async t => {
   const poison = skill('xuedu')
-  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [poison], rightMoves: ['skill_zhuangji'] })
+  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [poison], rightMoves: [skill('zhuangji')] })
   guaranteeHits(a)
   await round(poison)
   const target = b.activePet
@@ -52,7 +52,7 @@ test('尘星叠在对手身上 ★辰星第一次使用即给自己加50点特�
 
 test('水星首次使用即提升50点特攻 再次使用保留同一印记', async t => {
   const star = skill('shuixing')
-  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [star], rightMoves: ['skill_zhuangji'] })
+  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [star], rightMoves: [skill('zhuangji')] })
   const pet = a.activePet, initial = pet.stat.spa
   pet.skills.find(move => move.baseId === star).accuracy = 0
   for (let i = 0; i < 2; i++) {
@@ -73,7 +73,7 @@ test('百草丰茂激活林之锢的特攻弱化及百草特性回复', async t 
   a.activePet.currentHp = 100
   await round(weaken)
   assert.ok(findMark(b.activePet, 'stat_stage_atk_down'))
-  assert.equal(findMark(b.activePet, 'stat_stage_spa_down'), undefined)
+  assert.equal(findMark(b.activePet, 'stat_stage_spa_down')?.baseId, undefined)
   assert.equal(a.activePet.currentHp, 100)
   await round(flourish)
   assert.ok(findMark(a.activePet, mark('baicaofengmao')))
@@ -102,7 +102,7 @@ test('水晶墙以特防的一半生成护盾 可吸收普通攻击', async t =>
 test('旋刺纹章给玄草附加15点伤害 旋刺本身没有该加成', async t => {
   const mysticGrass = skill('xuancao'), spinSpike = skill('xuanci')
   const { a, b, battle, round } = await scenario(t, {
-    left: 313, right: 313, leftMoves: [mysticGrass, spinSpike], rightMoves: ['skill_zhuangji'],
+    left: 313, right: 313, leftMoves: [mysticGrass, spinSpike], rightMoves: [skill('zhuangji')],
   })
   guaranteeHits(a)
   const dealt = []
