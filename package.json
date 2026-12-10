@@ -23,6 +23,13 @@
     "fflate": "0.8.3",
     "typescript": "6.0.3"
   },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "黄金十二宫",
+      "en": "Golden Zodiac"
+    }
+  },
   "arcadia": {
     "formatVersion": 1,
     "projectId": "golden-zodiac-community",
