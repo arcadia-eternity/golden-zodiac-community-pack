@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/golden-zodiac-community",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "黄金十二宫社区复刻包",
   "license": "MIT",
   "type": "module",
@@ -16,6 +16,13 @@
     "sdkApi": 6,
     "presentation": "dist/presentation.json",
     "effectArtifact": "dist/arcadia-effects.json"
+  },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "黄金十二宫",
+      "en": "Golden Zodiac"
+    }
   },
   "dependencies": {
     "@arcadia-eternity/data-pack-base": "^6.2.0"
