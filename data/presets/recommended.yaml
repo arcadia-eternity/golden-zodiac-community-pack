@@ -1,0 +1,492 @@
+- id: preset_yiaoniya_atk_def_jijiaozhili_qijiaoshuanglian_yuexi_manjiaoji
+  format: arcadia.pet-preset
+  version: 1
+  name: 物攻物防
+  species: golden-zodiac-community:pet_yiaoniya
+  role: yiaoniya_atk_def_jijiaozhili_qijiaoshuanglian_yuexi_manjiaoji
+  fields:
+    nature: Adamant
+    evs:
+      hp: 4
+      atk: 252
+      def: 252
+      spa: 0
+      spd: 0
+      spe: 0
+    skills:
+      - golden-zodiac-community:skill_jijiaozhili
+      - golden-zodiac-community:skill_qijiaoshuanglian
+      - golden-zodiac-community:skill_yuexi
+      - golden-zodiac-community:skill_manjiaoji
+      - golden-zodiac-community:skill_aisikaliba
+    ability: golden-zodiac-community:mark_ability_fengmang
+    emblem: null
+    inheritedSkill: null
+- id: preset_yabaifeika_hp_def_xuedu_shufushuizao_shenyuanqianghua_mozuanyingci
+  format: arcadia.pet-preset
+  version: 1
+  name: 盾流 · 魔钻硬刺
+  species: golden-zodiac-community:pet_yabaifeika
+  role: yabaifeika_hp_def_xuedu_shufushuizao_shenyuanqianghua
+  fields:
+    nature: Bold
+    evs: &id001
+      hp: 252
+      atk: 0
+      def: 252
+      spa: 0
+      spd: 4
+      spe: 0
+    skills:
+      - golden-zodiac-community:skill_xuedu
+      - golden-zodiac-community:skill_shufushuizao
+      - golden-zodiac-community:skill_shenyuanqianghua
+      - golden-zodiac-community:skill_mozuanyingci
+      - golden-zodiac-community:skill_mogongshengyan
+    ability: golden-zodiac-community:mark_ability_dayi
+    emblem: null
+    inheritedSkill: null
+- id: preset_yabaifeika_hp_def_xuedu_shufushuizao_shenyuanqianghua_zuanshishuixing
+  format: arcadia.pet-preset
+  version: 1
+  name: 盾流 · 钻石水星
+  species: golden-zodiac-community:pet_yabaifeika
+  role: yabaifeika_hp_def_xuedu_shufushuizao_shenyuanqianghua
+  fields:
+    nature: Bold
+    evs: *id001
+    skills:
+      - golden-zodiac-community:skill_xuedu
+      - golden-zodiac-community:skill_shufushuizao
+      - golden-zodiac-community:skill_shenyuanqianghua
+      - golden-zodiac-community:skill_zuanshishuixing
+      - golden-zodiac-community:skill_mogongshengyan
+    ability: golden-zodiac-community:mark_ability_dayi
+    emblem: null
+    inheritedSkill: null
+- id: preset_yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci_shuixing
+  format: arcadia.pet-preset
+  version: 1
+  name: 输出流 · 水星
+  species: golden-zodiac-community:pet_yabaifeika
+  role: yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci
+  fields:
+    nature: Timid
+    evs: &id002
+      hp: 4
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 0
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_xuedu
+      - golden-zodiac-community:skill_shuilian
+      - golden-zodiac-community:skill_mozuanyingci
+      - golden-zodiac-community:skill_shuixing
+      - golden-zodiac-community:skill_mogongshengyan
+    ability: golden-zodiac-community:mark_ability_dayi
+    emblem: null
+    inheritedSkill: null
+- id: preset_yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci_shufushuizao
+  format: arcadia.pet-preset
+  version: 1
+  name: 输出流 · 束缚水藻
+  species: golden-zodiac-community:pet_yabaifeika
+  role: yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci
+  fields:
+    nature: Timid
+    evs: *id002
+    skills:
+      - golden-zodiac-community:skill_xuedu
+      - golden-zodiac-community:skill_shuilian
+      - golden-zodiac-community:skill_mozuanyingci
+      - golden-zodiac-community:skill_shufushuizao
+      - golden-zodiac-community:skill_mogongshengyan
+    ability: golden-zodiac-community:mark_ability_dayi
+    emblem: null
+    inheritedSkill: null
+- id: preset_yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci_zuanshishuixing
+  format: arcadia.pet-preset
+  version: 1
+  name: 输出流 · 钻石水星
+  species: golden-zodiac-community:pet_yabaifeika
+  role: yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci
+  fields:
+    nature: Timid
+    evs: *id002
+    skills:
+      - golden-zodiac-community:skill_xuedu
+      - golden-zodiac-community:skill_shuilian
+      - golden-zodiac-community:skill_mozuanyingci
+      - golden-zodiac-community:skill_zuanshishuixing
+      - golden-zodiac-community:skill_mogongshengyan
+    ability: golden-zodiac-community:mark_ability_dayi
+    emblem: null
+    inheritedSkill: null
+- id: preset_aieluosi_spa_spe_juqi_sheshoubiaoji_luanshe_lianshe
+  format: arcadia.pet-preset
+  version: 1
+  name: 特攻高速 · 乱射 · 连射
+  species: golden-zodiac-community:pet_aieluosi
+  role: aieluosi_spa_spe_juqi_sheshoubiaoji
+  fields:
+    nature: Timid
+    evs: &id003
+      hp: 4
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 0
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_juqi
+      - golden-zodiac-community:skill_sheshoubiaoji
+      - golden-zodiac-community:skill_luanshe
+      - golden-zodiac-community:skill_lianshe
+      - golden-zodiac-community:skill_jianmangshanyao
+    ability: golden-zodiac-community:mark_ability_baoji
+    emblem: golden-zodiac-community:mark_emblem_feixing
+    inheritedSkill: null
+- id: preset_aieluosi_spa_spe_juqi_sheshoubiaoji_luanshe_feixing
+  format: arcadia.pet-preset
+  version: 1
+  name: 特攻高速 · 乱射 · 飞星
+  species: golden-zodiac-community:pet_aieluosi
+  role: aieluosi_spa_spe_juqi_sheshoubiaoji
+  fields:
+    nature: Timid
+    evs: *id003
+    skills:
+      - golden-zodiac-community:skill_juqi
+      - golden-zodiac-community:skill_sheshoubiaoji
+      - golden-zodiac-community:skill_luanshe
+      - golden-zodiac-community:skill_feixing
+      - golden-zodiac-community:skill_jianmangshanyao
+    ability: golden-zodiac-community:mark_ability_baoji
+    emblem: golden-zodiac-community:mark_emblem_feixing
+    inheritedSkill: null
+- id: preset_aieluosi_spa_spe_juqi_sheshoubiaoji_juji_lianshe
+  format: arcadia.pet-preset
+  version: 1
+  name: 特攻高速 · 狙击 · 连射
+  species: golden-zodiac-community:pet_aieluosi
+  role: aieluosi_spa_spe_juqi_sheshoubiaoji
+  fields:
+    nature: Timid
+    evs: *id003
+    skills:
+      - golden-zodiac-community:skill_juqi
+      - golden-zodiac-community:skill_sheshoubiaoji
+      - golden-zodiac-community:skill_juji
+      - golden-zodiac-community:skill_lianshe
+      - golden-zodiac-community:skill_jianmangshanyao
+    ability: golden-zodiac-community:mark_ability_baoji
+    emblem: golden-zodiac-community:mark_emblem_feixing
+    inheritedSkill: null
+- id: preset_aieluosi_spa_spe_juqi_sheshoubiaoji_juji_feixing
+  format: arcadia.pet-preset
+  version: 1
+  name: 特攻高速 · 狙击 · 飞星
+  species: golden-zodiac-community:pet_aieluosi
+  role: aieluosi_spa_spe_juqi_sheshoubiaoji
+  fields:
+    nature: Timid
+    evs: *id003
+    skills:
+      - golden-zodiac-community:skill_juqi
+      - golden-zodiac-community:skill_sheshoubiaoji
+      - golden-zodiac-community:skill_juji
+      - golden-zodiac-community:skill_feixing
+      - golden-zodiac-community:skill_jianmangshanyao
+    ability: golden-zodiac-community:mark_ability_baoji
+    emblem: golden-zodiac-community:mark_emblem_feixing
+    inheritedSkill: null
+- id: preset_aludiba_hp_atk_juhezhili_mengniuzhijiao_yeniuzhixin_juxinghaojiao
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久物攻
+  species: golden-zodiac-community:pet_aludiba
+  role: aludiba_hp_atk_juhezhili_mengniuzhijiao_yeniuzhixin_juxinghaojiao
+  fields:
+    nature: Adamant
+    evs:
+      hp: 252
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 4
+      spe: 0
+    skills:
+      - golden-zodiac-community:skill_juhezhili
+      - golden-zodiac-community:skill_mengniuzhijiao
+      - golden-zodiac-community:skill_yeniuzhixin
+      - golden-zodiac-community:skill_juxinghaojiao
+      - golden-zodiac-community:skill_taitanxinxing
+    ability: golden-zodiac-community:mark_ability_rennai
+    emblem: null
+    inheritedSkill: null
+- id: preset_aludiba_hp_def_spe_juhezhili_mengniuzhijiao_yeniuzhixin_juxinghaojiao
+  format: arcadia.pet-preset
+  version: 1
+  name: 高速耐久物防
+  species: golden-zodiac-community:pet_aludiba
+  role: aludiba_hp_def_spe_juhezhili_mengniuzhijiao_yeniuzhixin_juxinghaojiao
+  fields:
+    nature: Jolly
+    evs:
+      hp: 128
+      atk: 0
+      def: 128
+      spa: 0
+      spd: 0
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_juhezhili
+      - golden-zodiac-community:skill_mengniuzhijiao
+      - golden-zodiac-community:skill_yeniuzhixin
+      - golden-zodiac-community:skill_juxinghaojiao
+      - golden-zodiac-community:skill_taitanxinxing
+    ability: golden-zodiac-community:mark_ability_rennai
+    emblem: null
+    inheritedSkill: null
+- id: preset_ashimita_hp_spa_shaluoshuangshu_xianxing_ningshen_tianwubaolun
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久特攻 · 天舞宝轮
+  species: golden-zodiac-community:pet_ashimita
+  role: ashimita_hp_spa_shaluoshuangshu_xianxing_ningshen
+  fields:
+    nature: Modest
+    evs: &id004
+      hp: 252
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 4
+      spe: 0
+    skills:
+      - golden-zodiac-community:skill_shaluoshuangshu
+      - golden-zodiac-community:skill_xianxing
+      - golden-zodiac-community:skill_ningshen
+      - golden-zodiac-community:skill_tianwubaolun
+      - golden-zodiac-community:skill_liudaolunhui
+    ability: golden-zodiac-community:mark_ability_shaluo
+    emblem: null
+    inheritedSkill: null
+- id: preset_ashimita_hp_spa_shaluoshuangshu_xianxing_ningshen_xinyan
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久特攻 · 心眼
+  species: golden-zodiac-community:pet_ashimita
+  role: ashimita_hp_spa_shaluoshuangshu_xianxing_ningshen
+  fields:
+    nature: Modest
+    evs: *id004
+    skills:
+      - golden-zodiac-community:skill_shaluoshuangshu
+      - golden-zodiac-community:skill_xianxing
+      - golden-zodiac-community:skill_ningshen
+      - golden-zodiac-community:skill_xinyan
+      - golden-zodiac-community:skill_liudaolunhui
+    ability: golden-zodiac-community:mark_ability_shaluo
+    emblem: null
+    inheritedSkill: null
+- id: preset_jiamouaosi_spa_spe_bingshuang_bingjieshenyuan_bingjiehuan_bingjieshu
+  format: arcadia.pet-preset
+  version: 1
+  name: 特攻高速 · 冰结术
+  species: golden-zodiac-community:pet_jiamouaosi
+  role: jiamouaosi_spa_spe_bingshuang_bingjieshenyuan_bingjiehuan
+  fields:
+    nature: Timid
+    evs: &id005
+      hp: 4
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 0
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_bingshuang
+      - golden-zodiac-community:skill_bingjieshenyuan
+      - golden-zodiac-community:skill_bingjiehuan
+      - golden-zodiac-community:skill_bingjieshu
+      - golden-zodiac-community:skill_jiguangchengjie
+    ability: golden-zodiac-community:mark_ability_binghuan
+    emblem: null
+    inheritedSkill: null
+- id: preset_jiamouaosi_spa_spe_bingshuang_bingjieshenyuan_bingjiehuan_dongjiebingxing
+  format: arcadia.pet-preset
+  version: 1
+  name: 特攻高速 · 冻结冰星
+  species: golden-zodiac-community:pet_jiamouaosi
+  role: jiamouaosi_spa_spe_bingshuang_bingjieshenyuan_bingjiehuan
+  fields:
+    nature: Timid
+    evs: *id005
+    skills:
+      - golden-zodiac-community:skill_bingshuang
+      - golden-zodiac-community:skill_bingjieshenyuan
+      - golden-zodiac-community:skill_bingjiehuan
+      - golden-zodiac-community:skill_dongjiebingxing
+      - golden-zodiac-community:skill_jiguangchengjie
+    ability: golden-zodiac-community:mark_ability_binghuan
+    emblem: null
+    inheritedSkill: null
+- id: preset_tonghu_spa_spe_qianrenyanwu_lushankanglongba_shunshan_xingxiu
+  format: arcadia.pet-preset
+  version: 1
+  name: 高速特攻 · 星宿
+  species: golden-zodiac-community:pet_tonghu
+  role: tonghu_spa_spe_qianrenyanwu_lushankanglongba_shunshan
+  fields:
+    nature: Naive
+    evs: &id006
+      hp: 32
+      atk: 0
+      def: 0
+      spa: 224
+      spd: 0
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_qianrenyanwu
+      - golden-zodiac-community:skill_lushankanglongba
+      - golden-zodiac-community:skill_shunshan
+      - golden-zodiac-community:skill_xingxiu
+      - golden-zodiac-community:skill_lushanbailongba
+    ability: golden-zodiac-community:mark_ability_longhun
+    emblem: golden-zodiac-community:mark_emblem_shunshan
+    inheritedSkill: null
+- id: preset_tonghu_spa_spe_qianrenyanwu_lushankanglongba_shunshan_lushanshenglongba
+  format: arcadia.pet-preset
+  version: 1
+  name: 高速特攻 · 庐山升龙霸
+  species: golden-zodiac-community:pet_tonghu
+  role: tonghu_spa_spe_qianrenyanwu_lushankanglongba_shunshan
+  fields:
+    nature: Naive
+    evs: *id006
+    skills:
+      - golden-zodiac-community:skill_qianrenyanwu
+      - golden-zodiac-community:skill_lushankanglongba
+      - golden-zodiac-community:skill_shunshan
+      - golden-zodiac-community:skill_lushanshenglongba
+      - golden-zodiac-community:skill_lushanbailongba
+    ability: golden-zodiac-community:mark_ability_longhun
+    emblem: golden-zodiac-community:mark_emblem_shunshan
+    inheritedSkill: null
+- id: preset_shiang_hp_atk_baicaofengmao_lvying_bilincixi_linzhigu
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久物攻
+  species: golden-zodiac-community:pet_shiang
+  role: shiang_hp_atk_baicaofengmao_lvying_bilincixi_linzhigu
+  fields:
+    nature: Adamant
+    evs:
+      hp: 252
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 4
+      spe: 0
+    skills:
+      - golden-zodiac-community:skill_baicaofengmao
+      - golden-zodiac-community:skill_lvying
+      - golden-zodiac-community:skill_bilincixi
+      - golden-zodiac-community:skill_linzhigu
+      - golden-zodiac-community:skill_xingchenxuanzhuangong
+    ability: golden-zodiac-community:mark_ability_baicao
+    emblem: null
+    inheritedSkill: null
+- id: preset_sajia_hp_spa_yingzhinian_huanmoquan_shuangxing_guangzhinian
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久特攻
+  species: golden-zodiac-community:pet_sajia
+  role: sajia_hp_spa_yingzhinian_huanmoquan_shuangxing_guangzhinian
+  fields:
+    nature: Modest
+    evs:
+      hp: 252
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 4
+      spe: 0
+    skills:
+      - golden-zodiac-community:skill_yingzhinian
+      - golden-zodiac-community:skill_huanmoquan
+      - golden-zodiac-community:skill_shuangxing
+      - golden-zodiac-community:skill_guangzhinian
+      - golden-zodiac-community:skill_yinhexingbao
+    ability: golden-zodiac-community:mark_ability_lingxi
+    emblem: null
+    inheritedSkill: null
+- id: preset_manigete_hp_spe_shiguihunfan_jiaoli_hengxingbadao_shiguichanrao
+  format: arcadia.pet-preset
+  version: 1
+  name: 耐久高速
+  species: golden-zodiac-community:pet_manigete
+  role: manigete_hp_spe_shiguihunfan_jiaoli_hengxingbadao_shiguichanrao
+  fields:
+    nature: Jolly
+    evs:
+      hp: 252
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 4
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_shiguihunfan
+      - golden-zodiac-community:skill_jiaoli
+      - golden-zodiac-community:skill_hengxingbadao
+      - golden-zodiac-community:skill_shiguichanrao
+      - golden-zodiac-community:skill_shiqihunzangpo
+    ability: golden-zodiac-community:mark_ability_shiqi
+    emblem: null
+    inheritedSkill: null
+- id: preset_kaludiya_atk_spe_xiewu_hudie_yecha_lveduo
+  format: arcadia.pet-preset
+  version: 1
+  name: 物攻高速 · 掠夺
+  species: golden-zodiac-community:pet_kaludiya
+  role: kaludiya_atk_spe_xiewu_hudie_yecha
+  fields:
+    nature: Jolly
+    evs: &id007
+      hp: 4
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 252
+    skills:
+      - golden-zodiac-community:skill_xiewu
+      - golden-zodiac-community:skill_hudie
+      - golden-zodiac-community:skill_yecha
+      - golden-zodiac-community:skill_lveduo
+      - golden-zodiac-community:skill_yedieshuangshan
+    ability: golden-zodiac-community:mark_ability_cisha
+    emblem: null
+    inheritedSkill: null
+- id: preset_kaludiya_atk_spe_xiewu_hudie_yecha_shunci
+  format: arcadia.pet-preset
+  version: 1
+  name: 物攻高速 · 瞬刺
+  species: golden-zodiac-community:pet_kaludiya
+  role: kaludiya_atk_spe_xiewu_hudie_yecha
+  fields:
+    nature: Jolly
+    evs: *id007
+    skills:
+      - golden-zodiac-community:skill_xiewu
+      - golden-zodiac-community:skill_hudie
+      - golden-zodiac-community:skill_yecha
+      - golden-zodiac-community:skill_shunci
+      - golden-zodiac-community:skill_yedieshuangshan
+    ability: golden-zodiac-community:mark_ability_cisha
+    emblem: golden-zodiac-community:mark_emblem_shunci
+    inheritedSkill: null
