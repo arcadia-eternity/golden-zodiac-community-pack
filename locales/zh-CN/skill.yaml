@@ -403,7 +403,7 @@ skill_yanjinliren:
   description: 连击时弱化对手物防1级
 skill_paoxiaocangqiong:
   name: 咆哮苍穹
-  description: ''
+  description: 弱化对手特攻和物防各1级
 skill_xiongxionglieyan:
   name: 熊熊烈焰
   description: 连击时无视对手双防强化
