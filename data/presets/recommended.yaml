@@ -20,7 +20,7 @@
       - golden-zodiac-community:skill_manjiaoji
       - golden-zodiac-community:skill_aisikaliba
     ability: golden-zodiac-community:mark_ability_fengmang
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_yuexi
     inheritedSkill: null
 - id: preset_yabaifeika_hp_def_xuedu_shufushuizao_shenyuanqianghua_mozuanyingci
   format: arcadia.pet-preset
@@ -44,7 +44,7 @@
       - golden-zodiac-community:skill_mozuanyingci
       - golden-zodiac-community:skill_mogongshengyan
     ability: golden-zodiac-community:mark_ability_dayi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shuici
     inheritedSkill: null
 - id: preset_yabaifeika_hp_def_xuedu_shufushuizao_shenyuanqianghua_zuanshishuixing
   format: arcadia.pet-preset
@@ -62,7 +62,7 @@
       - golden-zodiac-community:skill_zuanshishuixing
       - golden-zodiac-community:skill_mogongshengyan
     ability: golden-zodiac-community:mark_ability_dayi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shuici
     inheritedSkill: null
 - id: preset_yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci_shuixing
   format: arcadia.pet-preset
@@ -86,7 +86,7 @@
       - golden-zodiac-community:skill_shuixing
       - golden-zodiac-community:skill_mogongshengyan
     ability: golden-zodiac-community:mark_ability_dayi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shuici
     inheritedSkill: null
 - id: preset_yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci_shufushuizao
   format: arcadia.pet-preset
@@ -104,7 +104,7 @@
       - golden-zodiac-community:skill_shufushuizao
       - golden-zodiac-community:skill_mogongshengyan
     ability: golden-zodiac-community:mark_ability_dayi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shuici
     inheritedSkill: null
 - id: preset_yabaifeika_spa_spe_xuedu_shuilian_mozuanyingci_zuanshishuixing
   format: arcadia.pet-preset
@@ -122,7 +122,7 @@
       - golden-zodiac-community:skill_zuanshishuixing
       - golden-zodiac-community:skill_mogongshengyan
     ability: golden-zodiac-community:mark_ability_dayi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shuici
     inheritedSkill: null
 - id: preset_aieluosi_spa_spe_juqi_sheshoubiaoji_luanshe_lianshe
   format: arcadia.pet-preset
@@ -224,7 +224,7 @@
       - golden-zodiac-community:skill_juxinghaojiao
       - golden-zodiac-community:skill_taitanxinxing
     ability: golden-zodiac-community:mark_ability_rennai
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_manxi
     inheritedSkill: null
 - id: preset_aludiba_hp_def_spe_juhezhili_mengniuzhijiao_yeniuzhixin_juxinghaojiao
   format: arcadia.pet-preset
@@ -248,7 +248,7 @@
       - golden-zodiac-community:skill_juxinghaojiao
       - golden-zodiac-community:skill_taitanxinxing
     ability: golden-zodiac-community:mark_ability_rennai
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_manxi
     inheritedSkill: null
 - id: preset_ashimita_hp_spa_shaluoshuangshu_xianxing_ningshen_tianwubaolun
   format: arcadia.pet-preset
@@ -272,7 +272,7 @@
       - golden-zodiac-community:skill_tianwubaolun
       - golden-zodiac-community:skill_liudaolunhui
     ability: golden-zodiac-community:mark_ability_shaluo
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_zhushan
     inheritedSkill: null
 - id: preset_ashimita_hp_spa_shaluoshuangshu_xianxing_ningshen_xinyan
   format: arcadia.pet-preset
@@ -290,7 +290,7 @@
       - golden-zodiac-community:skill_xinyan
       - golden-zodiac-community:skill_liudaolunhui
     ability: golden-zodiac-community:mark_ability_shaluo
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_zhushan
     inheritedSkill: null
 - id: preset_jiamouaosi_spa_spe_bingshuang_bingjieshenyuan_bingjiehuan_bingjieshu
   format: arcadia.pet-preset
@@ -314,7 +314,7 @@
       - golden-zodiac-community:skill_bingjieshu
       - golden-zodiac-community:skill_jiguangchengjie
     ability: golden-zodiac-community:mark_ability_binghuan
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_xingzuan
     inheritedSkill: null
 - id: preset_jiamouaosi_spa_spe_bingshuang_bingjieshenyuan_bingjiehuan_dongjiebingxing
   format: arcadia.pet-preset
@@ -332,7 +332,7 @@
       - golden-zodiac-community:skill_dongjiebingxing
       - golden-zodiac-community:skill_jiguangchengjie
     ability: golden-zodiac-community:mark_ability_binghuan
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_xingzuan
     inheritedSkill: null
 - id: preset_tonghu_spa_spe_qianrenyanwu_lushankanglongba_shunshan_xingxiu
   format: arcadia.pet-preset
@@ -398,7 +398,7 @@
       - golden-zodiac-community:skill_linzhigu
       - golden-zodiac-community:skill_xingchenxuanzhuangong
     ability: golden-zodiac-community:mark_ability_baicao
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_xuanci
     inheritedSkill: null
 - id: preset_sajia_hp_spa_yingzhinian_huanmoquan_shuangxing_guangzhinian
   format: arcadia.pet-preset
@@ -422,7 +422,7 @@
       - golden-zodiac-community:skill_guangzhinian
       - golden-zodiac-community:skill_yinhexingbao
     ability: golden-zodiac-community:mark_ability_lingxi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shunquan
     inheritedSkill: null
 - id: preset_manigete_hp_spe_shiguihunfan_jiaoli_hengxingbadao_shiguichanrao
   format: arcadia.pet-preset
@@ -446,7 +446,7 @@
       - golden-zodiac-community:skill_shiguichanrao
       - golden-zodiac-community:skill_shiqihunzangpo
     ability: golden-zodiac-community:mark_ability_shiqi
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_qianci
     inheritedSkill: null
 - id: preset_kaludiya_atk_spe_xiewu_hudie_yecha_lveduo
   format: arcadia.pet-preset
@@ -470,7 +470,7 @@
       - golden-zodiac-community:skill_lveduo
       - golden-zodiac-community:skill_yedieshuangshan
     ability: golden-zodiac-community:mark_ability_cisha
-    emblem: null
+    emblem: golden-zodiac-community:mark_emblem_shunci
     inheritedSkill: null
 - id: preset_kaludiya_atk_spe_xiewu_hudie_yecha_shunci
   format: arcadia.pet-preset
