@@ -8982,7 +8982,7 @@
             "golden-zodiac-community:skill_taitanxinxing"
           ],
           "ability": "golden-zodiac-community:mark_ability_rennai",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_manxi",
           "inheritedSkill": null
         }
       },
@@ -9011,7 +9011,7 @@
             "golden-zodiac-community:skill_taitanxinxing"
           ],
           "ability": "golden-zodiac-community:mark_ability_rennai",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_manxi",
           "inheritedSkill": null
         }
       },
@@ -9040,7 +9040,7 @@
             "golden-zodiac-community:skill_liudaolunhui"
           ],
           "ability": "golden-zodiac-community:mark_ability_shaluo",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_zhushan",
           "inheritedSkill": null
         }
       },
@@ -9069,7 +9069,7 @@
             "golden-zodiac-community:skill_liudaolunhui"
           ],
           "ability": "golden-zodiac-community:mark_ability_shaluo",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_zhushan",
           "inheritedSkill": null
         }
       },
@@ -9098,7 +9098,7 @@
             "golden-zodiac-community:skill_jiguangchengjie"
           ],
           "ability": "golden-zodiac-community:mark_ability_binghuan",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_xingzuan",
           "inheritedSkill": null
         }
       },
@@ -9127,7 +9127,7 @@
             "golden-zodiac-community:skill_jiguangchengjie"
           ],
           "ability": "golden-zodiac-community:mark_ability_binghuan",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_xingzuan",
           "inheritedSkill": null
         }
       },
@@ -9156,7 +9156,7 @@
             "golden-zodiac-community:skill_yedieshuangshan"
           ],
           "ability": "golden-zodiac-community:mark_ability_cisha",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shunci",
           "inheritedSkill": null
         }
       },
@@ -9214,7 +9214,7 @@
             "golden-zodiac-community:skill_shiqihunzangpo"
           ],
           "ability": "golden-zodiac-community:mark_ability_shiqi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_qianci",
           "inheritedSkill": null
         }
       },
@@ -9243,7 +9243,7 @@
             "golden-zodiac-community:skill_yinhexingbao"
           ],
           "ability": "golden-zodiac-community:mark_ability_lingxi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shunquan",
           "inheritedSkill": null
         }
       },
@@ -9272,7 +9272,7 @@
             "golden-zodiac-community:skill_xingchenxuanzhuangong"
           ],
           "ability": "golden-zodiac-community:mark_ability_baicao",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_xuanci",
           "inheritedSkill": null
         }
       },
@@ -9359,7 +9359,7 @@
             "golden-zodiac-community:skill_mogongshengyan"
           ],
           "ability": "golden-zodiac-community:mark_ability_dayi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shuici",
           "inheritedSkill": null
         }
       },
@@ -9388,7 +9388,7 @@
             "golden-zodiac-community:skill_mogongshengyan"
           ],
           "ability": "golden-zodiac-community:mark_ability_dayi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shuici",
           "inheritedSkill": null
         }
       },
@@ -9417,7 +9417,7 @@
             "golden-zodiac-community:skill_mogongshengyan"
           ],
           "ability": "golden-zodiac-community:mark_ability_dayi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shuici",
           "inheritedSkill": null
         }
       },
@@ -9446,7 +9446,7 @@
             "golden-zodiac-community:skill_mogongshengyan"
           ],
           "ability": "golden-zodiac-community:mark_ability_dayi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shuici",
           "inheritedSkill": null
         }
       },
@@ -9475,7 +9475,7 @@
             "golden-zodiac-community:skill_mogongshengyan"
           ],
           "ability": "golden-zodiac-community:mark_ability_dayi",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_shuici",
           "inheritedSkill": null
         }
       },
@@ -9504,7 +9504,7 @@
             "golden-zodiac-community:skill_aisikaliba"
           ],
           "ability": "golden-zodiac-community:mark_ability_fengmang",
-          "emblem": null,
+          "emblem": "golden-zodiac-community:mark_emblem_yuexi",
           "inheritedSkill": null
         }
       }
