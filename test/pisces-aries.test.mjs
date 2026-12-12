@@ -65,6 +65,26 @@ test('水星首次使用即提升50点特攻 再次使用保留同一印记', as
   }
 })
 
+test('深源漩涡按双方特攻差附伤，保留水星加成并忽略对方特攻强化', async t => {
+  const { a, b, battle, round } = await scenario(t, {
+    left: 312, right: 315, leftMoves: ['shuixing', 'shenyuanxuanwo'].map(skill), rightMoves: [skill('yingzhinian')],
+  })
+  const actor = a.activePet, target = b.activePet
+  actor.attributeSystem.updateBaseValue('spa', 360)
+  target.attributeSystem.updateBaseValue('spa', 300)
+  guaranteeHits(a)
+  await round(skill('shuixing'), skill('yingzhinian'))
+  assert.equal(actor.stat.spa, 410)
+  assert.ok(target.stat.spa > 300)
+  target.currentHp = target.stat.maxHp
+  const hits = []
+  battle.registerListener(event => {
+    if (event.type === 'DAMAGE' && event.data.target === target.id) hits.push(event.data.result)
+  })
+  await round(skill('shenyuanxuanwo'))
+  assert.ok(hits[0].trace.some(step => step.kind === 'modifier' && step.after - step.before === 110))
+})
+
 test('百草丰茂激活林之锢的特攻弱化及百草特性回复', async t => {
   const flourish = skill('baicaofengmao'), weaken = skill('linzhigu')
   const { a, b, round } = await scenario(t, { left: 313, right: 312, leftMoves: [flourish, weaken], rightMoves: ['skill_paida'] })
@@ -85,18 +105,35 @@ test('百草丰茂激活林之锢的特攻弱化及百草特性回复', async t 
 
 test('水晶墙以特防的一半生成护盾 可吸收普通攻击', async t => {
   const wall = skill('shuijingqiang')
-  const { a, b, round } = await scenario(t, { left: 313, right: 312, leftMoves: [wall], rightMoves: ['skill_paida'] })
+  const { a, b, round } = await scenario(t, { left: 313, right: 312, leftMoves: [wall, skill('chenxing_star')], rightMoves: ['skill_paida'] })
   guaranteeHits(b)
   a.currentRage = a.maxRage
   const pet = a.activePet
+  const initial = pet.stat.spd
+  await round(skill('chenxing_star'))
+  assert.equal(pet.stat.spd, initial + 50)
   await round(wall)
   const shield = findMark(pet, mark('shuijingqiang'))
-  const durability = Math.floor(pet.stat.spd / 2)
+  const durability = Math.floor((initial + 50) / 2)
   assert.equal(shield?.stack, durability)
   const hp = pet.currentHp
   await round(undefined, 'skill_paida')
   assert.ok((findMark(pet, mark('shuijingqiang'))?.stack ?? 0) < durability)
   assert.equal(pet.currentHp, hp)
+})
+
+test('星辰旋转功按物防值的17%附伤', async t => {
+  const move = skill('xingchenxuanzhuangong')
+  const { a, b, battle, round } = await scenario(t, { left: 313, right: 312, leftMoves: [move], rightMoves: ['skill_paida'] })
+  a.activePet.attributeSystem.updateBaseValue('def', 400)
+  b.activePet.attributeSystem.updateBaseValue('maxHp', 5000)
+  b.activePet.currentHp = 5000
+  const hits = []
+  battle.registerListener(event => {
+    if (event.type === 'DAMAGE' && event.data.target === b.activePet.id) hits.push(event.data.result)
+  })
+  await round(move)
+  assert.ok(hits[0].trace.some(step => step.kind === 'modifier' && step.after - step.before === 68))
 })
 
 test('旋刺纹章给玄草附加15点伤害 旋刺本身没有该加成', async t => {

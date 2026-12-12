@@ -3,6 +3,7 @@ import {
   type EffectModuleContext, type NativeEffectContext as Frame, type Pet, type baseMarkId,
 } from '@arcadia-eternity/content-sdk'
 import { isStarField } from './field'
+import { defense, specialAttackDifference, specialDefense } from './stat-scaling'
 
 function has(pet: Pet | undefined, id: string) {
   return pet?.marks.some(mark => mark.baseId === id && mark.isActive && !mark.isSuppressed)
@@ -57,7 +58,7 @@ export class AddSpecialAttackDifference {
   static apply(ctx: Frame<T.OnBeforeCalculateDamage>) {
     const cast = contexts.nearestSkillUse(ctx)
     if (cast && conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger === 'skill')
-      ops.modifyDamage({ percent: 0, delta: Math.abs(cast.pet.stat.spa - ctx.parent.target.stat.spa) })(ctx, [ctx.parent])
+      ops.modifyDamage({ percent: 0, delta: specialAttackDifference })(ctx, [ctx.parent])
   }
 }
 
@@ -172,7 +173,7 @@ export class ShieldHalfSpecialDefense {
   @on(T.OnHit)
   static apply(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
     if (conditions.selfUsesSkill(ctx))
-      ops.addMark(prototype(content, 'mark_shuijingqiang'), { stack: Math.floor(ctx.parent.pet.stat.spd / 2) })(ctx, [ctx.parent.pet])
+      ops.addMark(prototype(content, 'mark_shuijingqiang'), { stack: specialDefense.map(amount => Math.floor(amount / 2)) })(ctx, [ctx.parent.pet])
   }
 }
 
@@ -182,7 +183,7 @@ export class AddDefenseToDamage {
   static apply(ctx: Frame<T.OnBeforeCalculateDamage>) {
     const owner = ctx.read(targets.ownerPet.first())
     if (conditions.selfUsesSkill(ctx) && owner && ctx.parent.origin.trigger === 'skill')
-      ops.modifyDamage({ percent: 0, delta: Math.floor(owner.stat.def * 17 / 100) })(ctx, [ctx.parent])
+      ops.modifyDamage({ percent: 0, delta: defense.map(amount => Math.floor(amount * 17 / 100)) })(ctx, [ctx.parent])
   }
 }
 

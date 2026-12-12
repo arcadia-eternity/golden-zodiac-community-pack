@@ -12,17 +12,19 @@ function damageEvents(battle, pet) {
   return events
 }
 
-test('野牛之心读取当前物防，金星的特防提升重复施放不会叠加', async t => {
+test('野牛之心忽略物防等级，金星的特防提升重复施放不会叠加', async t => {
   const { a, b, battle, round } = await scenario(t, {
     left: 314, right: 315, leftMoves: ['juhezhili', 'yeniuzhixin', 'jinxing'].map(skill),
   })
   battle.random = () => 0.4
   const pet = a.activePet
+  const defense = pet.stat.def
   await round(skill('juhezhili'))
   assert.equal(active(pet, 'stat_stage_def_up')?.stack, 1)
   assert.equal(active(pet, 'stat_stage_atk_up')?.stack, 1)
   pet.currentHp = 100
-  const amount = Math.floor(pet.stat.def / 4)
+  assert.ok(pet.stat.def > defense)
+  const amount = Math.floor(defense / 4)
   await round(skill('yeniuzhixin'))
   assert.equal(pet.currentHp, 100 + amount)
   const spd = pet.stat.spd
@@ -31,6 +33,27 @@ test('野牛之心读取当前物防，金星的特防提升重复施放不会�
   b.activePet.currentHp = b.activePet.stat.maxHp
   await round(skill('jinxing'))
   assert.equal(pet.stat.spd, spd + 50)
+})
+
+test('巨型号角和泰坦新星的物防附伤忽略聚合之力的等级', async t => {
+  const { a, b, battle, round } = await scenario(t, {
+    left: 314, right: 315, leftMoves: ['juhezhili', 'juxinghaojiao', 'taitanxinxing'].map(skill),
+  })
+  const actor = a.activePet, target = b.activePet
+  actor.attributeSystem.updateBaseValue('def', 400)
+  target.attributeSystem.updateBaseValue('maxHp', 5000)
+  actor.attributeSystem.updateBaseValue('maxHp', target.stat.maxHp + 100)
+  actor.currentHp = actor.stat.maxHp
+  battle.random = () => 0.4
+  await round(skill('juhezhili'))
+  assert.ok(actor.stat.def > 400)
+  const hits = damageEvents(battle, target)
+  for (const [move, bonus] of [['juxinghaojiao', 36], ['taitanxinxing', 48]]) {
+    target.currentHp = target.stat.maxHp
+    a.currentRage = a.maxRage
+    await round(skill(move))
+    assert.ok(hits.at(-1).result.trace.some(step => step.kind === 'modifier' && step.after - step.before === bonus))
+  }
 })
 
 test('双子连击落空仍可获得双子连击，属性技能保留印记，双生暗影用掉印记并获得额外怒气', async t => {

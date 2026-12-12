@@ -3,6 +3,7 @@ import {
   type EffectModuleContext, type NativeEffectContext as Frame, type baseMarkId,
 } from '@arcadia-eternity/content-sdk'
 import { isStarField } from './field'
+import { defense } from './stat-scaling'
 
 function mark(content: EffectModuleContext, id: string) {
   const prototype = content.marks.get(id as baseMarkId)
@@ -39,7 +40,7 @@ export class HealQuarterDefense {
   @on(T.OnHit)
   static apply(ctx: Frame<T.OnHit>) {
     const { pet } = ctx.parent
-    if (conditions.selfUsesSkill(ctx)) ops.heal(Math.floor(pet.stat.def / 4))(ctx, [pet])
+    if (conditions.selfUsesSkill(ctx)) ops.heal(defense.map(amount => Math.floor(amount / 4)))(ctx, [pet])
   }
 }
 
@@ -69,7 +70,7 @@ export class HigherMaxHpDefenseDamage {
   static apply(ctx: Frame<T.OnBeforeCalculateDamage>) {
     const actor = ctx.read(targets.ownerPet.first())
     if (directSkill(ctx) && actor && actor.stat.maxHp > ctx.parent.target.stat.maxHp)
-      ops.modifyDamage({ percent: 0, delta: Math.floor(actor.stat.def * 9 / 100) })(ctx, [ctx.parent])
+      ops.modifyDamage({ percent: 0, delta: defense.map(amount => Math.floor(amount * 9 / 100)) })(ctx, [ctx.parent])
   }
 }
 
@@ -79,7 +80,7 @@ export class DefenseDamage {
   static apply(ctx: Frame<T.OnBeforeCalculateDamage>) {
     const actor = ctx.read(targets.ownerPet.first())
     if (directSkill(ctx) && actor)
-      ops.modifyDamage({ percent: 0, delta: Math.floor(actor.stat.def * 12 / 100) })(ctx, [ctx.parent])
+      ops.modifyDamage({ percent: 0, delta: defense.map(amount => Math.floor(amount * 12 / 100)) })(ctx, [ctx.parent])
   }
 }
 

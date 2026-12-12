@@ -4,6 +4,7 @@ import {
   type BaseMark, type baseMarkId, type EffectModuleContext, type NativeEffectContext as Frame, type Pet,
 } from '@arcadia-eternity/content-sdk'
 import { isStarField } from './field'
+import { specialDefense } from './stat-scaling'
 
 function prototype(content: EffectModuleContext, id: string, shared = false): BaseMark {
   const mark = content.marks.get((shared ? id : content.id(id)) as baseMarkId)
@@ -128,7 +129,7 @@ export class AddSeventeenPercentSpecialDefense {
     if (!conditions.selfUsesSkill(ctx)) return
     const pet = ctx.read(targets.ownerPet.first())
     if (pet && ctx.parent.origin.trigger !== 'effect')
-      ops.modifyDamage({ percent: 0, delta: Math.floor(pet.stat.spd * 17 / 100) })(ctx, [ctx.parent])
+      ops.modifyDamage({ percent: 0, delta: specialDefense.map(amount => Math.floor(amount * 17 / 100)) })(ctx, [ctx.parent])
   }
 }
 

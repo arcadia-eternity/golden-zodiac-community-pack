@@ -20,6 +20,28 @@ test('沙罗之果 requires 神之惩戒 and receives 沙罗 healing below one q
   assert.equal(pet.currentHp, 1 + Math.floor(Math.floor(pet.stat.maxHp / 4) * 135 / 100))
 })
 
+test('六道轮回按特防附伤，保留星宿的15点加成并忽略灿星的等级', async t => {
+  const { a, b, battle, round } = await scenario(t, {
+    left: 318, right: 319, leftMoves: ['xingxiu', 'canxing', 'liudaolunhui'].map(skill),
+  })
+  const actor = a.activePet
+  actor.attributeSystem.updateBaseValue('spd', 385)
+  b.activePet.attributeSystem.updateBaseValue('maxHp', 5000)
+  b.activePet.currentHp = 5000
+  battle.random = () => 0.4
+  await round(skill('xingxiu'))
+  assert.equal(actor.stat.spd, 400)
+  await round(skill('canxing'))
+  assert.ok(actor.stat.spd > 400)
+  const hits = []
+  battle.registerListener(event => {
+    if (event.type === 'DAMAGE' && event.data.target === b.activePet.id) hits.push(event.data.result)
+  })
+  a.currentRage = a.maxRage
+  await round(skill('liudaolunhui'))
+  assert.ok(hits[0].trace.some(step => step.kind === 'modifier' && step.after - step.before === 68))
+})
+
 test('神佑护盾 absorbs 120 and returns 50 only on depletion', async t => {
   const shield = skill('shenyouhudun')
   const { a, b, round } = await scenario(t, {
