@@ -76,6 +76,18 @@ test('耀星随星宿领域与层数降低对手速度', async t => {
   assert.equal(active(a.activePet, mark('yaoxing')).stack, 3)
 })
 
+for (const [draw, expected] of [[0.1633, 2], [0.1634, 0]]) {
+  test(`双刃交叉斩将30%降速概率分摊到两击 ${draw}`, async t => {
+    const move = skill('shuangrenjiaochazhan')
+    const { b, battle, round } = await scenario(t, {
+      left: 317, right: 316, leftMoves: [move], rightMoves: [skill('jiaoli')],
+    })
+    battle.random = () => draw
+    await round(move)
+    assert.equal(active(b.activePet, 'stat_stage_spe_down')?.stack ?? 0, expected)
+  })
+}
+
 test('反扑在攻击伤害较低的回合后让烈火斩连击并烧伤', async t => {
   const fireSlash = skill('liehuozhan')
   const { a, b, battle, round } = await scenario(t, {

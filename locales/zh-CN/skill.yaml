@@ -127,7 +127,7 @@ skill_yunxing:
   description: 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时附加65点固伤
 skill_yuexi:
   name: 跃袭
-  description: ''
+  description: 先制+1
 skill_xuanxing:
   name: ★旋星
   description: 无视Miss使自身获得35点<mark>golden-zodiac-community:mark_tisu_35</mark>
@@ -151,13 +151,13 @@ skill_dongjiezhichu:
   description: 对手每个<mark>golden-zodiac-community:mark_bingjiehuan</mark>附加10点伤害
 skill_bingjieshenyuan:
   name: 冰结深渊
-  description: ''
+  description: 弱化对手速度1级
 skill_binglingcaijue:
   name: 冰灵裁决
   description: <guaranteedHit>必中</guaranteedHit>
 skill_binglingjiu:
   name: 冰灵柩
-  description: ''
+  description: 消耗对手3个<mark>golden-zodiac-community:mark_bingjiehuan</mark>使其<mark>mark_bingdong</mark>
 skill_bingjieshu:
   name: 冰结术
   description: <mark>golden-zodiac-community:mark_bingjiehuan</mark>＞2个时使对手<mark>mark_dongshang</mark>并消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark>
@@ -193,7 +193,7 @@ skill_xuehongxili:
   description: 对手具有<mark>golden-zodiac-community:mark_xuedu</mark>时恢复造成伤害50%的体力
 skill_shufushuizao:
   name: 束缚水藻
-  description: ''
+  description: 弱化对手速度1级
 skill_shenyuanqianghua:
   name: 深源强化
   description: 强化自身双防1级
@@ -202,7 +202,7 @@ skill_xuexingyuci:
   description: 无视对手护盾
 skill_shenyuanxuanwo:
   name: 深源漩涡
-  description: ''
+  description: 附加等于双方特攻差值的伤害，计算差值时忽略能力等级变化
 skill_mogongshengyan:
   name: 魔宫盛宴
   description: <guaranteedHit>必中</guaranteedHit> 20%弱化对手速度1级
@@ -310,10 +310,10 @@ skill_shuangshenganying:
   description: 连击时恢复15点怒气
 skill_yiciyuankongjian:
   name: 异次元空间
-  description: ''
+  description: 50%弱化对手速度1级，否则使对手获得<mark>golden-zodiac-community:mark_yiciyuankongjian</mark>
 skill_shuangzimigong:
   name: 双子迷宫
-  description: ''
+  description: 70%弱化对手物攻1级，否则使对手<mark>mark_meihuo</mark>
 skill_huanmoquan:
   name: 幻魔拳
   description: <guaranteedHit>必中</guaranteedHit>
@@ -340,7 +340,7 @@ skill_shunquan:
   description: 先制+1
 skill_shuangxing:
   name: ★双星
-  description: 无效果
+  description: 装备双星魔能宝石时，每级增加10点威力，无法触发<mark>golden-zodiac-community:mark_shuangzilianji</mark>
 skill_jiaoli:
   name: 脚力
   description: 强化自身速度1级
@@ -397,7 +397,7 @@ skill_jinshipo:
   description: 使对手<mark>mark_qiangliliuxie</mark>
 skill_shuangrenjiaochazhan:
   name: 双刃交叉斩
-  description: 连击2次 30%弱化对手速度1级
+  description: 连击2次 {combineMultihitPower, select, true {30%} other {每次命中约16.33%}}弱化对手速度1级
 skill_yanjinliren:
   name: 炎金利刃
   description: 连击时弱化对手物防1级
@@ -469,7 +469,7 @@ skill_zhushan:
   description: 先制+1
 skill_xianxing:
   name: ★仙星
-  description: 无效果
+  description: 装备处女魔能宝石时，每级增加10点威力
 skill_longquan:
   name: 龙拳
   description: 5%弱化对手速度1级
@@ -514,4 +514,4 @@ skill_shunshan:
   description: 先制+1
 skill_baxing:
   name: ★霸星
-  description: 无效果
+  description: 装备天秤魔能宝石时，每级附加15点伤害

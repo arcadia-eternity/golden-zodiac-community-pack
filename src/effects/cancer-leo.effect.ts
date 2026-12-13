@@ -201,9 +201,10 @@ export class BurnOnMultipleHits {
 export class LowerSpeedThirtyPercent {
   @on(T.BeforeHit)
   static beforeHit(ctx: Frame<T.BeforeHit>) {
-    if (!conditions.selfUsesSkill(ctx)) return
-    if (ctx.parent.actualTarget && conditions.chance(30)(ctx))
-      ops.changeStatStage('spe', -1)(ctx, [ctx.parent.actualTarget])
+    const { actualTarget, battle, multihitResult } = ctx.parent
+    if (!conditions.selfUsesSkill(ctx) || !actualTarget) return
+    const perHit = battle.combineMultihitPower || multihitResult <= 1 ? 30 : 100 * (1 - 0.7 ** (1 / multihitResult))
+    if (conditions.chance(perHit)(ctx)) ops.changeStatStage('spe', -1)(ctx, [actualTarget])
   }
 }
 
