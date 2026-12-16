@@ -16,6 +16,7 @@
 - id: mark_baicaofengmao
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: increase-grass-accuracy
       definitionId:

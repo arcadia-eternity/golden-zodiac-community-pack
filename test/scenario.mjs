@@ -60,7 +60,11 @@ export async function scenario(t, {
       player.setDisabledSelections(player.getAvailableSkills())
       return { type: 'do-nothing', player: player.id }
     }
-    if (name === 'switch') return { type: 'switch-pet', player: player.id, pet: player.team[1].id }
+    if (name === 'switch') {
+      const replacement = player.team.find(pet => pet !== player.activePet && pet.isAlive)
+      assert.ok(replacement)
+      return { type: 'switch-pet', player: player.id, pet: replacement.id }
+    }
     const move = player.activePet.skills.find(s => s.baseId === name)
     assert.ok(move, name)
     return {

@@ -1,11 +1,13 @@
 - id: mark_yijiyecha
   config:
     persistent: true
+    keepOnSwitchOut: true
   effect:
   - effect_mark_increase_outgoing_physical_damage_35_percent
 - id: mark_yijihudie
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
   - useId: apply-strong-bleeding-on-special-hit-50
     definitionId:
@@ -44,6 +46,7 @@
 - id: mark_erjiyecha
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
   - useId: boost-physical-damage-forty-five-percent
     definitionId:
@@ -54,6 +57,7 @@
 - id: mark_erjihudie
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
   - useId: apply-strong-bleeding-on-special-hit-70
     definitionId:

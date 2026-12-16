@@ -10,6 +10,7 @@
 - id: mark_bingjiehuan
   config:
     persistent: true
+    keepOnSwitchOut: true
     stackable: true
     defaultStacks: 1
     maxStacks: 6

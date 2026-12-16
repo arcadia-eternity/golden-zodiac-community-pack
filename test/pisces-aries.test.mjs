@@ -12,7 +12,7 @@ function guaranteeHits(player) {
 
 test('血毒按当前体力扣除13% 低于半血停跳并可在回复后恢复', async t => {
   const poison = skill('xuedu')
-  const { a, b, round } = await scenario(t, { left: 312, right: 313, leftMoves: [poison], rightMoves: [skill('zhuangji')] })
+  const { a, b, round } = await scenario(t, { left: 312, right: 313, rightReserve: 310, leftMoves: [poison], rightMoves: [skill('zhuangji')] })
   guaranteeHits(a)
   await round(poison)
   const target = b.activePet
@@ -28,6 +28,11 @@ test('血毒按当前体力扣除13% 低于半血停跳并可在回复后恢复'
   target.currentHp = high
   await round()
   assert.equal(target.currentHp, high - Math.floor(high * 13 / 100))
+  const remaining = target.currentHp
+  await round(undefined, 'switch')
+  assert.equal(findMark(target, mark('xuedu')), undefined)
+  assert.equal(findMark(b.activePet, mark('xuedu')), undefined)
+  assert.equal(target.currentHp, remaining)
 })
 
 test('尘星叠在对手身上 ★辰星第一次使用即给自己加50点特防', async t => {

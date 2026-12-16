@@ -157,3 +157,24 @@ test('冰结环每回合增长，达到六层后再次命中也不超上限', as
   await round(apply)
   assert.equal(rings(b.activePet), 6)
 })
+
+test('冰结环随原目标换下，后排暂停增长，重新上场后继续叠加', async t => {
+  const apply = skill('bingjiehuan')
+  const { a, b, round } = await scenario(t, {
+    left: 311, leftMoves: [apply], right: 310, rightReserve: 313,
+  })
+  guaranteeHits(a)
+  const target = b.activePet
+  await round(apply)
+  assert.equal(rings(target), 1)
+  await round(undefined, 'switch')
+  const saved = rings(target)
+  assert.ok(saved > 0)
+  assert.equal(rings(b.activePet), 0)
+  await round()
+  assert.equal(rings(target), saved)
+  await round(undefined, 'switch')
+  assert.equal(b.activePet, target)
+  await round()
+  assert.equal(rings(target), saved + 1)
+})

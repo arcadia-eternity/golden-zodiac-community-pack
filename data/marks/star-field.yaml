@@ -3,6 +3,7 @@
     - immune_star_shift
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: add-fifteen-to-combat-stats
       definitionId:
