@@ -8,7 +8,7 @@ const stats = ['atk', 'def', 'spa', 'spd', 'spe']
 const combatStats = pet => stats.map(stat => pet.stat[stat])
 const fields = pet => pet.marks.filter(item => item.isActive && item.baseId === field)
 
-test('星宿只给使用者五项能力值各加15，重复使用不会叠加', async t => {
+test('星宿只给使用者五项能力值各加15，重复使用不会叠加，换场后保留', async t => {
   const { a, b, round } = await scenario(t, {
     left: 308, leftMoves: [cast], leftReserve: 309,
     right: 310, rightMoves: [cast],
@@ -32,6 +32,9 @@ test('星宿只给使用者五项能力值各加15，重复使用不会叠加', 
 
   await round('switch')
   assert.equal(fields(a.activePet).length, 0)
-  assert.equal(fields(pet).length, 0)
-  assert.deepEqual(combatStats(pet), initial)
+  assert.equal(fields(pet).length, 1)
+  await round('switch')
+  assert.equal(a.activePet, pet)
+  assert.equal(fields(pet).length, 1)
+  assert.deepEqual(combatStats(pet), boosted)
 })

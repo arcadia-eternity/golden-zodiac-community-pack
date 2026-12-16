@@ -47,6 +47,7 @@ export async function scenario(t, {
   await battle.waitForInputReady()
   t.after(async () => {
     await battle.cleanup()
+    pack.untrack(battle)
     await running
     assert.deepEqual(failures, [])
   })

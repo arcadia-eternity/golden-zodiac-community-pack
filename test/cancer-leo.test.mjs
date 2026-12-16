@@ -98,7 +98,7 @@ test('反扑在攻击伤害较低的回合后让烈火斩连击并烧伤', async
   for (const move of a.activePet.skills) move.sureHit = true
   const hits = []
   battle.registerListener(event => {
-    if (event.type === 'DAMAGE' && event.data.result?.origin.skillId === fireSlash) {
+    if (event.type === 'DAMAGE' && event.data.result?.origin.skillId === fireSlash && event.data.result.origin.trigger === 'skill') {
       hits.push(event.data.result.origin.hitCount)
     }
   })
@@ -107,6 +107,6 @@ test('反扑在攻击伤害较低的回合后让烈火斩连击并烧伤', async
   b.activePet.currentHp = b.activePet.stat.maxHp
   a.currentRage = 100
   await round(fireSlash)
-  assert.equal(hits.length, 2)
+  assert.deepEqual(hits, [2, 2])
   assert.ok(active(b.activePet, 'mark_shaoshang'))
 })
