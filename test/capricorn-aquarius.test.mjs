@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { scenario, skill, mark } from './scenario.mjs'
+import { testStarGem } from './star-gem.mjs'
+
+testStarGem({ pet: 310, star: 'xuanxing', damage: 10 })
+testStarGem({ pet: 311, star: 'fanxing', damage: 10 })
 
 const findMark = (pet, id) => pet.marks.find(m => m.isActive && m.baseId === id)
 const rings = pet => findMark(pet, mark('bingjiehuan'))?.stack ?? 0

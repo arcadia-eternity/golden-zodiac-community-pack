@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { mark, scenario, skill } from './scenario.mjs'
+import { testStarGem } from './star-gem.mjs'
+
+testStarGem({ pet: 318, star: 'xianxing', power: 10 })
+testStarGem({ pet: 319, star: 'baxing', damage: 15 })
 
 const has = (pet, id) => pet.marks.some(m => m.isActive && m.baseId === id)
 

@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { scenario, mark, skill } from './scenario.mjs'
+import { testStarGem } from './star-gem.mjs'
+
+testStarGem({ pet: 316, star: 'qianxing', power: 10 })
+testStarGem({ pet: 317, star: 'mangxing', power: 10 })
 
 function active(pet, id) {
   return pet.marks.find(instance => instance.baseId === id && instance.isActive && !instance.isSuppressed)
