@@ -6484,7 +6484,8 @@
       {
         "id": "mark_baicaofengmao",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -6503,6 +6504,7 @@
         "id": "mark_bingjiehuan",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "defaultStacks": 1,
           "maxStacks": 6,
@@ -8216,7 +8218,8 @@
       {
         "id": "mark_erjihudie",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8234,7 +8237,8 @@
       {
         "id": "mark_erjiyecha",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8717,7 +8721,8 @@
           "immune_star_shift"
         ],
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8796,7 +8801,8 @@
       {
         "id": "mark_yiciyuankongjian",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8814,7 +8820,8 @@
       {
         "id": "mark_yijihudie",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8832,7 +8839,8 @@
       {
         "id": "mark_yijiyecha",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "effect": [
           "effect_mark_increase_outgoing_physical_damage_35_percent"
