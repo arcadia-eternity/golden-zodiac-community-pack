@@ -5616,7 +5616,7 @@
         },
         "skill_jianmangshanyao": {
           "name": "箭芒闪耀",
-          "description": "使自身获得<mark>golden-zodiac-community:mark_jianmangshanyao</mark>"
+          "description": "<guaranteedHit>必中</guaranteedHit> 使自身获得<mark>golden-zodiac-community:mark_jianmangshanyao</mark>"
         },
         "skill_huixing": {
           "name": "彗星",
@@ -5668,7 +5668,7 @@
         },
         "skill_aisikaliba": {
           "name": "艾斯卡里巴",
-          "description": "物攻＞对手时附加50点固伤"
+          "description": "<guaranteedHit>必中</guaranteedHit> 物攻＞对手时附加50点固伤"
         },
         "skill_yunxing": {
           "name": "陨星",
@@ -6120,7 +6120,7 @@
         },
         "skill_liudaolunhui": {
           "name": "六道轮回",
-          "description": "附加自身特防值17%的固伤"
+          "description": "<guaranteedHit>必中</guaranteedHit> 附加自身特防值17%的固伤"
         },
         "skill_canxing": {
           "name": "灿星",
@@ -6180,7 +6180,7 @@
         },
         "skill_lushanbailongba": {
           "name": "庐山百龙霸",
-          "description": "5%使对手<mark>mark_shihua</mark>"
+          "description": "<guaranteedHit>必中</guaranteedHit> 5%使对手<mark>mark_shihua</mark>"
         },
         "skill_longxing": {
           "name": "龙星",
