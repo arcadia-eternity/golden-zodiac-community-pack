@@ -2,590 +2,422 @@
   target:
     kind: marks
     id: mark_ability_cisha
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1154
 - id: mark_ability_baoji
   target:
     kind: marks
     id: mark_ability_baoji
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1155
 - id: mark_ability_fengmang
   target:
     kind: marks
     id: mark_ability_fengmang
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1156
 - id: mark_ability_binghuan
   target:
     kind: marks
     id: mark_ability_binghuan
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1157
 - id: mark_ability_dayi
   target:
     kind: marks
     id: mark_ability_dayi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1158
 - id: mark_ability_baicao
   target:
     kind: marks
     id: mark_ability_baicao
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1159
 - id: mark_ability_rennai
   target:
     kind: marks
     id: mark_ability_rennai
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1160
 - id: mark_ability_lingxi
   target:
     kind: marks
     id: mark_ability_lingxi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1161
 - id: mark_ability_shiqi
   target:
     kind: marks
     id: mark_ability_shiqi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1162
 - id: mark_ability_liexue
   target:
     kind: marks
     id: mark_ability_liexue
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1163
 - id: mark_ability_shaluo
   target:
     kind: marks
     id: mark_ability_shaluo
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1164
 - id: mark_ability_longhun
   target:
     kind: marks
     id: mark_ability_longhun
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1165
 - id: mark_emblem_shunci
   target:
     kind: marks
     id: mark_emblem_shunci
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300154
 - id: mark_emblem_feixing
   target:
     kind: marks
     id: mark_emblem_feixing
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300155
 - id: mark_emblem_yuexi
   target:
     kind: marks
     id: mark_emblem_yuexi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300156
 - id: mark_emblem_xingzuan
   target:
     kind: marks
     id: mark_emblem_xingzuan
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300157
 - id: mark_emblem_shuici
   target:
     kind: marks
     id: mark_emblem_shuici
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300158
 - id: mark_emblem_xuanci
   target:
     kind: marks
     id: mark_emblem_xuanci
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300159
 - id: mark_emblem_manxi
   target:
     kind: marks
     id: mark_emblem_manxi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300160
 - id: mark_emblem_shunquan
   target:
     kind: marks
     id: mark_emblem_shunquan
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300161
 - id: mark_emblem_qianci
   target:
     kind: marks
     id: mark_emblem_qianci
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300162
 - id: mark_emblem_bushi
   target:
     kind: marks
     id: mark_emblem_bushi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300163
 - id: mark_emblem_zhushan
   target:
     kind: marks
     id: mark_emblem_zhushan
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300164
 - id: mark_emblem_shunshan
   target:
     kind: marks
     id: mark_emblem_shunshan
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300165
 - id: mark_emblem_xingci_baoshi
   target:
     kind: marks
     id: mark_emblem_xingci_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700001
 - id: mark_emblem_xingci_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_xingci_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700002
 - id: mark_emblem_xingci_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_xingci_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700003
 - id: mark_emblem_xingci_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_xingci_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700004
 - id: mark_emblem_xingci_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_xingci_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700005
 - id: mark_emblem_tianxing_baoshi
   target:
     kind: marks
     id: mark_emblem_tianxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700006
 - id: mark_emblem_tianxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_tianxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700007
 - id: mark_emblem_tianxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_tianxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700008
 - id: mark_emblem_tianxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_tianxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700009
 - id: mark_emblem_tianxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_tianxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700010
 - id: mark_emblem_xuanxing_baoshi
   target:
     kind: marks
     id: mark_emblem_xuanxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700011
 - id: mark_emblem_xuanxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_xuanxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700012
 - id: mark_emblem_xuanxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_xuanxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700013
 - id: mark_emblem_xuanxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_xuanxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700014
 - id: mark_emblem_xuanxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_xuanxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700015
 - id: mark_emblem_fanxing_baoshi
   target:
     kind: marks
     id: mark_emblem_fanxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700016
 - id: mark_emblem_fanxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_fanxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700017
 - id: mark_emblem_fanxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_fanxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700018
 - id: mark_emblem_fanxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_fanxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700019
 - id: mark_emblem_fanxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_fanxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700020
 - id: mark_emblem_shuixing_baoshi
   target:
     kind: marks
     id: mark_emblem_shuixing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700021
 - id: mark_emblem_shuixing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_shuixing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700022
 - id: mark_emblem_shuixing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_shuixing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700023
 - id: mark_emblem_shuixing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_shuixing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700024
 - id: mark_emblem_shuixing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_shuixing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700025
 - id: mark_emblem_chenxing_baoshi
   target:
     kind: marks
     id: mark_emblem_chenxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700026
 - id: mark_emblem_chenxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_chenxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700027
 - id: mark_emblem_chenxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_chenxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700028
 - id: mark_emblem_chenxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_chenxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700029
 - id: mark_emblem_chenxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_chenxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700030
 - id: mark_emblem_jinxing_baoshi
   target:
     kind: marks
     id: mark_emblem_jinxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700031
 - id: mark_emblem_jinxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_jinxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700032
 - id: mark_emblem_jinxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_jinxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700033
 - id: mark_emblem_jinxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_jinxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700034
 - id: mark_emblem_jinxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_jinxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700035
 - id: mark_emblem_shuangxing_baoshi
   target:
     kind: marks
     id: mark_emblem_shuangxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700036
 - id: mark_emblem_shuangxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_shuangxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700037
 - id: mark_emblem_shuangxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_shuangxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700038
 - id: mark_emblem_shuangxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_shuangxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700039
 - id: mark_emblem_shuangxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_shuangxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700040
 - id: mark_emblem_qianxing_baoshi
   target:
     kind: marks
     id: mark_emblem_qianxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700041
 - id: mark_emblem_qianxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_qianxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700042
 - id: mark_emblem_qianxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_qianxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700043
 - id: mark_emblem_qianxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_qianxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700044
 - id: mark_emblem_qianxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_qianxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700045
 - id: mark_emblem_mangxing_baoshi
   target:
     kind: marks
     id: mark_emblem_mangxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700046
 - id: mark_emblem_mangxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_mangxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700047
 - id: mark_emblem_mangxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_mangxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700048
 - id: mark_emblem_mangxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_mangxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700049
 - id: mark_emblem_mangxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_mangxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700050
 - id: mark_emblem_xianxing_baoshi
   target:
     kind: marks
     id: mark_emblem_xianxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700051
 - id: mark_emblem_xianxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_xianxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700052
 - id: mark_emblem_xianxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_xianxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700053
 - id: mark_emblem_xianxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_xianxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700054
 - id: mark_emblem_xianxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_xianxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700055
 - id: mark_emblem_baxing_baoshi
   target:
     kind: marks
     id: mark_emblem_baxing_baoshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700056
 - id: mark_emblem_baxing_baoshi_lv2
   target:
     kind: marks
     id: mark_emblem_baxing_baoshi_lv2
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700057
 - id: mark_emblem_baxing_baoshi_lv3
   target:
     kind: marks
     id: mark_emblem_baxing_baoshi_lv3
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700058
 - id: mark_emblem_baxing_baoshi_lv4
   target:
     kind: marks
     id: mark_emblem_baxing_baoshi_lv4
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700059
 - id: mark_emblem_baxing_baoshi_lv5
   target:
     kind: marks
     id: mark_emblem_baxing_baoshi_lv5
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-700060
 - id: mark_xingxiulingyu
   target:
     kind: marks
