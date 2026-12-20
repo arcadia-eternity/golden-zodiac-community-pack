@@ -82,7 +82,7 @@ skill_juji:
   description: 对手具有<mark>golden-zodiac-community:mark_sheshoubiaoji</mark>时<guaranteedHit>必中</guaranteedHit>
 skill_jianmangshanyao:
   name: 箭芒闪耀
-  description: 使自身获得<mark>golden-zodiac-community:mark_jianmangshanyao</mark>
+  description: <guaranteedHit>必中</guaranteedHit> 使自身获得<mark>golden-zodiac-community:mark_jianmangshanyao</mark>
 skill_huixing:
   name: 彗星
   description: 暴击率增加10% 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时效果4倍
@@ -121,7 +121,7 @@ skill_qijiaoshuanglian:
   description: 物攻物防＞对手时伤害增加50%
 skill_aisikaliba:
   name: 艾斯卡里巴
-  description: 物攻＞对手时附加50点固伤
+  description: <guaranteedHit>必中</guaranteedHit> 物攻＞对手时附加50点固伤
 skill_yunxing:
   name: 陨星
   description: 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时附加65点固伤
@@ -460,7 +460,7 @@ skill_tianwubaolun:
   description: <guaranteedHit>必中</guaranteedHit>
 skill_liudaolunhui:
   name: 六道轮回
-  description: 附加自身特防值17%的固伤
+  description: <guaranteedHit>必中</guaranteedHit> 附加自身特防值17%的固伤
 skill_canxing:
   name: 灿星
   description: 强化自身特防1级 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时额外强化物防1级
@@ -505,7 +505,7 @@ skill_qianrenyanwu:
   description: 连击3~9次
 skill_lushanbailongba:
   name: 庐山百龙霸
-  description: 5%使对手<mark>mark_shihua</mark>
+  description: <guaranteedHit>必中</guaranteedHit> 5%使对手<mark>mark_shihua</mark>
 skill_longxing:
   name: 龙星
   description: 强化自身物攻1级 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时额外强化物防1级
