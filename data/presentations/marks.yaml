@@ -512,6 +512,7 @@
   target:
     kind: marks
     id: mark_shuijingqiang
+  shieldColor: '#BAA2FF'
   icon: mark-icon-3501
 - id: mark_milinzhibi
   target:
@@ -609,6 +610,7 @@
   target:
     kind: marks
     id: mark_shenyouhudun
+  shieldColor: '#FFD975'
   icon: mark-icon-4040
 - id: mark_qianchuibailian
   target:
