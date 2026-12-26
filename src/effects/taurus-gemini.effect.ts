@@ -265,7 +265,7 @@ export class MultipleHitRage {
       sourceKind: 'skill',
       triggers: [T.AfterSkillHits],
       when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.hitResult && ctx.parent.multihitResult > 1,
-      apply: targets.selfPlayer.apply(ops.addRage(15)),
+      apply: targets.ownerPet.apply(ops.addRage(15)),
     })
   }
 }
