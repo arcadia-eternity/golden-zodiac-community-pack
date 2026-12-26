@@ -5012,151 +5012,151 @@
       "mark": {
         "mark_ability_cisha": {
           "name": "刺杀",
-          "description": "对手<mark>mark_qiangliliuxie</mark>时自身物攻增加10点威力"
+          "description": "对手<mark>mark_qiangliliuxie</mark>时自身物攻<damage>增加10点威力</damage>"
         },
         "mark_emblem_shunci": {
           "name": "瞬刺",
-          "description": "使瞬刺造成伤害增加20%"
+          "description": "使瞬刺<damage>造成伤害增加20%</damage>"
         },
         "mark_emblem_xingci_baoshi": {
           "name": "星刺魔能宝石 1级",
-          "description": "增加★星刺10点威力"
+          "description": "增加★星刺<damage>10点威力</damage>"
         },
         "mark_emblem_xingci_baoshi_lv2": {
           "name": "星刺魔能宝石 2级",
-          "description": "增加★星刺20点威力"
+          "description": "增加★星刺<damage>20点威力</damage>"
         },
         "mark_emblem_xingci_baoshi_lv3": {
           "name": "星刺魔能宝石 3级",
-          "description": "增加★星刺30点威力"
+          "description": "增加★星刺<damage>30点威力</damage>"
         },
         "mark_emblem_xingci_baoshi_lv4": {
           "name": "星刺魔能宝石 4级",
-          "description": "增加★星刺40点威力"
+          "description": "增加★星刺<damage>40点威力</damage>"
         },
         "mark_emblem_xingci_baoshi_lv5": {
           "name": "星刺魔能宝石 5级",
-          "description": "增加★星刺50点威力"
+          "description": "增加★星刺<damage>50点威力</damage>"
         },
         "mark_ability_baoji": {
           "name": "爆击",
-          "description": "暴击时清除对手双防强化1级"
+          "description": "暴击时<buff>清除对手双防强化1级</buff>"
         },
         "mark_emblem_feixing": {
           "name": "飞星",
-          "description": "使飞星暴击率增加20%"
+          "description": "使飞星<buff>暴击率增加20%</buff>"
         },
         "mark_emblem_tianxing_baoshi": {
           "name": "天星魔能宝石 1级",
-          "description": "★天星命中率增至49%"
+          "description": "★天星<buff>命中率增至49%</buff>"
         },
         "mark_emblem_tianxing_baoshi_lv2": {
           "name": "天星魔能宝石 2级",
-          "description": "★天星命中率增至54%"
+          "description": "★天星<buff>命中率增至54%</buff>"
         },
         "mark_emblem_tianxing_baoshi_lv3": {
           "name": "天星魔能宝石 3级",
-          "description": "★天星命中率增至58%"
+          "description": "★天星<buff>命中率增至58%</buff>"
         },
         "mark_emblem_tianxing_baoshi_lv4": {
           "name": "天星魔能宝石 4级",
-          "description": "★天星命中率增至63%"
+          "description": "★天星<buff>命中率增至63%</buff>"
         },
         "mark_emblem_tianxing_baoshi_lv5": {
           "name": "天星魔能宝石 5级",
-          "description": "★天星命中率增至67%"
+          "description": "★天星<buff>命中率增至67%</buff>"
         },
         "mark_ability_fengmang": {
           "name": "锋芒",
-          "description": "物攻附加威力35%的固伤"
+          "description": "物攻<damage>附加威力35%的固伤</damage>"
         },
         "mark_emblem_yuexi": {
           "name": "跃袭",
-          "description": "使跃袭命中率增加20%"
+          "description": "使跃袭<buff>命中率增加20%</buff>"
         },
         "mark_emblem_xuanxing_baoshi": {
           "name": "旋星魔能宝石 1级",
-          "description": "使★旋星附加10点伤害"
+          "description": "使★旋星<damage>附加10点伤害</damage>"
         },
         "mark_emblem_xuanxing_baoshi_lv2": {
           "name": "旋星魔能宝石 2级",
-          "description": "使★旋星附加20点伤害"
+          "description": "使★旋星<damage>附加20点伤害</damage>"
         },
         "mark_emblem_xuanxing_baoshi_lv3": {
           "name": "旋星魔能宝石 3级",
-          "description": "使★旋星附加30点伤害"
+          "description": "使★旋星<damage>附加30点伤害</damage>"
         },
         "mark_emblem_xuanxing_baoshi_lv4": {
           "name": "旋星魔能宝石 4级",
-          "description": "使★旋星附加40点伤害"
+          "description": "使★旋星<damage>附加40点伤害</damage>"
         },
         "mark_emblem_xuanxing_baoshi_lv5": {
           "name": "旋星魔能宝石 5级",
-          "description": "使★旋星附加50点伤害"
+          "description": "使★旋星<damage>附加50点伤害</damage>"
         },
         "mark_ability_binghuan": {
           "name": "冰环",
-          "description": "每消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark>增加自身10点特攻值 最大60点"
+          "description": "每消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark><buff>增加自身10点特攻值</buff> 最大60点"
         },
         "mark_emblem_xingzuan": {
           "name": "星钻",
-          "description": "使星钻附加15点伤害"
+          "description": "使星钻<damage>附加15点伤害</damage>"
         },
         "mark_emblem_fanxing_baoshi": {
           "name": "繁星魔能宝石 1级",
-          "description": "使★繁星附加10点伤害"
+          "description": "使★繁星<damage>附加10点伤害</damage>"
         },
         "mark_emblem_fanxing_baoshi_lv2": {
           "name": "繁星魔能宝石 2级",
-          "description": "使★繁星附加20点伤害"
+          "description": "使★繁星<damage>附加20点伤害</damage>"
         },
         "mark_emblem_fanxing_baoshi_lv3": {
           "name": "繁星魔能宝石 3级",
-          "description": "使★繁星附加30点伤害"
+          "description": "使★繁星<damage>附加30点伤害</damage>"
         },
         "mark_emblem_fanxing_baoshi_lv4": {
           "name": "繁星魔能宝石 4级",
-          "description": "使★繁星附加40点伤害"
+          "description": "使★繁星<damage>附加40点伤害</damage>"
         },
         "mark_emblem_fanxing_baoshi_lv5": {
           "name": "繁星魔能宝石 5级",
-          "description": "使★繁星附加50点伤害"
+          "description": "使★繁星<damage>附加50点伤害</damage>"
         },
         "mark_ability_dayi": {
           "name": "大义",
-          "description": "对手体力＞50%时自身受到伤害减少20%"
+          "description": "对手体力＞50%时自身<damage>受到伤害减少20%</damage>"
         },
         "mark_emblem_shuici": {
           "name": "水刺",
-          "description": "使水刺增加10点威力"
+          "description": "使水刺<damage>增加10点威力</damage>"
         },
         "mark_emblem_shuixing_baoshi": {
           "name": "水星魔能宝石 1级",
-          "description": "魔能宝石无效"
+          "description": "<debuff>魔能宝石无效</debuff>"
         },
         "mark_emblem_shuixing_baoshi_lv2": {
           "name": "水星魔能宝石 2级",
-          "description": "魔能宝石无效"
+          "description": "<debuff>魔能宝石无效</debuff>"
         },
         "mark_emblem_shuixing_baoshi_lv3": {
           "name": "水星魔能宝石 3级",
-          "description": "魔能宝石无效"
+          "description": "<debuff>魔能宝石无效</debuff>"
         },
         "mark_emblem_shuixing_baoshi_lv4": {
           "name": "水星魔能宝石 4级",
-          "description": "魔能宝石无效"
+          "description": "<debuff>魔能宝石无效</debuff>"
         },
         "mark_emblem_shuixing_baoshi_lv5": {
           "name": "水星魔能宝石 5级",
-          "description": "魔能宝石无效"
+          "description": "<debuff>魔能宝石无效</debuff>"
         },
         "mark_ability_baicao": {
           "name": "百草",
-          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时草系技能恢复自身30点体力"
+          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时草系技能<heal>恢复自身30点体力</heal>"
         },
         "mark_emblem_xuanci": {
           "name": "旋刺",
-          "description": "使玄草附加15点伤害"
+          "description": "使玄草<damage>附加15点伤害</damage>"
         },
         "mark_emblem_chenxing_baoshi": {
           "name": "辰星魔能宝石 1级",
@@ -5180,11 +5180,11 @@
         },
         "mark_ability_rennai": {
           "name": "忍耐",
-          "description": "自身每减少2%的体力 受到的伤害则减少1%"
+          "description": "自身每损失2%体力，<damage>受到伤害减少1%</damage>"
         },
         "mark_emblem_manxi": {
           "name": "蛮袭",
-          "description": "使蛮袭附加15点伤害"
+          "description": "使蛮袭<damage>附加15点伤害</damage>"
         },
         "mark_emblem_jinxing_baoshi": {
           "name": "金星魔能宝石 1级",
@@ -5208,31 +5208,31 @@
         },
         "mark_ability_lingxi": {
           "name": "灵犀",
-          "description": "受到偶数伤害时恢复自身最大体力的13%"
+          "description": "受到偶数伤害时<heal>恢复自身最大体力的13%</heal>"
         },
         "mark_emblem_shunquan": {
           "name": "瞬拳",
-          "description": "使瞬拳附加15点伤害"
+          "description": "使瞬拳<damage>附加15点伤害</damage>"
         },
         "mark_emblem_shuangxing_baoshi": {
           "name": "双星魔能宝石 1级",
-          "description": "增加★双星10点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
+          "description": "增加★双星<damage>10点威力</damage> 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
         },
         "mark_emblem_shuangxing_baoshi_lv2": {
           "name": "双星魔能宝石 2级",
-          "description": "增加★双星20点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
+          "description": "增加★双星<damage>20点威力</damage> 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
         },
         "mark_emblem_shuangxing_baoshi_lv3": {
           "name": "双星魔能宝石 3级",
-          "description": "增加★双星30点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
+          "description": "增加★双星<damage>30点威力</damage> 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
         },
         "mark_emblem_shuangxing_baoshi_lv4": {
           "name": "双星魔能宝石 4级",
-          "description": "增加★双星40点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
+          "description": "增加★双星<damage>40点威力</damage> 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
         },
         "mark_emblem_shuangxing_baoshi_lv5": {
           "name": "双星魔能宝石 5级",
-          "description": "增加★双星50点威力 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
+          "description": "增加★双星<damage>50点威力</damage> 使<mark>golden-zodiac-community:mark_shuangzilianji</mark>无效"
         },
         "mark_ability_shiqi": {
           "name": "尸气",
@@ -5240,115 +5240,115 @@
         },
         "mark_emblem_qianci": {
           "name": "钳刺",
-          "description": "使钳刺吸收对手15点体力"
+          "description": "使钳刺<heal>吸收对手15点体力</heal>"
         },
         "mark_emblem_qianxing_baoshi": {
           "name": "巨蟹魔能宝石 1级",
-          "description": "增加★钳星10点威力"
+          "description": "增加★钳星<damage>10点威力</damage>"
         },
         "mark_emblem_qianxing_baoshi_lv2": {
           "name": "巨蟹魔能宝石 2级",
-          "description": "增加★钳星20点威力"
+          "description": "增加★钳星<damage>20点威力</damage>"
         },
         "mark_emblem_qianxing_baoshi_lv3": {
           "name": "巨蟹魔能宝石 3级",
-          "description": "增加★钳星30点威力"
+          "description": "增加★钳星<damage>30点威力</damage>"
         },
         "mark_emblem_qianxing_baoshi_lv4": {
           "name": "巨蟹魔能宝石 4级",
-          "description": "增加★钳星40点威力"
+          "description": "增加★钳星<damage>40点威力</damage>"
         },
         "mark_emblem_qianxing_baoshi_lv5": {
           "name": "巨蟹魔能宝石 5级",
-          "description": "增加★钳星50点威力"
+          "description": "增加★钳星<damage>50点威力</damage>"
         },
         "mark_ability_liexue": {
           "name": "猎血",
-          "description": "对手<mark>mark_qiangliliuxie</mark>时自身每回合恢复25点体力"
+          "description": "对手<mark>mark_qiangliliuxie</mark>时自身每回合<heal>恢复25点体力</heal>"
         },
         "mark_emblem_bushi": {
           "name": "捕食",
-          "description": "使捕食附加15点伤害"
+          "description": "使捕食<damage>附加15点伤害</damage>"
         },
         "mark_emblem_mangxing_baoshi": {
           "name": "狮子魔能宝石 1级",
-          "description": "增加★芒星10点威力"
+          "description": "增加★芒星<damage>10点威力</damage>"
         },
         "mark_emblem_mangxing_baoshi_lv2": {
           "name": "狮子魔能宝石 2级",
-          "description": "增加★芒星20点威力"
+          "description": "增加★芒星<damage>20点威力</damage>"
         },
         "mark_emblem_mangxing_baoshi_lv3": {
           "name": "狮子魔能宝石 3级",
-          "description": "增加★芒星30点威力"
+          "description": "增加★芒星<damage>30点威力</damage>"
         },
         "mark_emblem_mangxing_baoshi_lv4": {
           "name": "狮子魔能宝石 4级",
-          "description": "增加★芒星40点威力"
+          "description": "增加★芒星<damage>40点威力</damage>"
         },
         "mark_emblem_mangxing_baoshi_lv5": {
           "name": "狮子魔能宝石 5级",
-          "description": "增加★芒星50点威力"
+          "description": "增加★芒星<damage>50点威力</damage>"
         },
         "mark_ability_shaluo": {
           "name": "沙罗",
-          "description": "体力＜25%时恢复量增加35%"
+          "description": "体力＜25%时<heal>恢复量增加35%</heal>"
         },
         "mark_emblem_zhushan": {
           "name": "珠闪",
-          "description": "使珠闪增加10点威力"
+          "description": "使珠闪<damage>增加10点威力</damage>"
         },
         "mark_emblem_xianxing_baoshi": {
           "name": "处女魔能宝石 1级",
-          "description": "增加★仙星10点威力"
+          "description": "增加★仙星<damage>10点威力</damage>"
         },
         "mark_emblem_xianxing_baoshi_lv2": {
           "name": "处女魔能宝石 2级",
-          "description": "增加★仙星20点威力"
+          "description": "增加★仙星<damage>20点威力</damage>"
         },
         "mark_emblem_xianxing_baoshi_lv3": {
           "name": "处女魔能宝石 3级",
-          "description": "增加★仙星30点威力"
+          "description": "增加★仙星<damage>30点威力</damage>"
         },
         "mark_emblem_xianxing_baoshi_lv4": {
           "name": "处女魔能宝石 4级",
-          "description": "增加★仙星40点威力"
+          "description": "增加★仙星<damage>40点威力</damage>"
         },
         "mark_emblem_xianxing_baoshi_lv5": {
           "name": "处女魔能宝石 5级",
-          "description": "增加★仙星50点威力"
+          "description": "增加★仙星<damage>50点威力</damage>"
         },
         "mark_ability_longhun": {
           "name": "龙魂",
-          "description": "暴击时恢复30点体力"
+          "description": "暴击时<heal>恢复30点体力</heal>"
         },
         "mark_emblem_shunshan": {
           "name": "瞬闪",
-          "description": "使瞬闪增加10点威力"
+          "description": "使瞬闪<damage>增加10点威力</damage>"
         },
         "mark_emblem_baxing_baoshi": {
           "name": "天秤魔能宝石 1级",
-          "description": "使★霸星附加15点伤害"
+          "description": "使★霸星<damage>附加15点伤害</damage>"
         },
         "mark_emblem_baxing_baoshi_lv2": {
           "name": "天秤魔能宝石 2级",
-          "description": "使★霸星附加30点伤害"
+          "description": "使★霸星<damage>附加30点伤害</damage>"
         },
         "mark_emblem_baxing_baoshi_lv3": {
           "name": "天秤魔能宝石 3级",
-          "description": "使★霸星附加45点伤害"
+          "description": "使★霸星<damage>附加45点伤害</damage>"
         },
         "mark_emblem_baxing_baoshi_lv4": {
           "name": "天秤魔能宝石 4级",
-          "description": "使★霸星附加60点伤害"
+          "description": "使★霸星<damage>附加60点伤害</damage>"
         },
         "mark_emblem_baxing_baoshi_lv5": {
           "name": "天秤魔能宝石 5级",
-          "description": "使★霸星附加75点伤害"
+          "description": "使★霸星<damage>附加75点伤害</damage>"
         },
         "mark_yijiyecha": {
           "name": "夜叉效果",
-          "description": "物攻伤害提升35%"
+          "description": "<damage>物攻伤害提升35%</damage>"
         },
         "mark_yijihudie": {
           "name": "蝴蝶效果",
@@ -5356,15 +5356,15 @@
         },
         "mark_boduo": {
           "name": "剥夺",
-          "description": "造成伤害不超过100"
+          "description": "<damage>造成伤害不超过100</damage>"
         },
         "mark_xieshihuifu": {
           "name": "蝎噬恢复",
-          "description": "每回合恢复50点体力"
+          "description": "每回合<heal>恢复50点体力</heal>"
         },
         "mark_erjiyecha": {
           "name": "2级夜叉效果",
-          "description": "物攻伤害提升45%"
+          "description": "<damage>物攻伤害提升45%</damage>"
         },
         "mark_erjihudie": {
           "name": "2级蝴蝶效果",
@@ -5372,59 +5372,59 @@
         },
         "mark_sheshoubiaoji": {
           "name": "射手标记",
-          "description": "受到伤害增加35点"
+          "description": "<damage>受到伤害增加35点</damage>"
         },
         "mark_chongneng": {
           "name": "充能",
-          "description": "造成伤害增加50%"
+          "description": "<damage>造成伤害增加50%</damage>"
         },
         "mark_jianmangshanyao": {
           "name": "箭芒闪耀",
-          "description": "暴击率增加20%"
+          "description": "<buff>暴击率增加20%</buff>"
         },
         "mark_xuedu": {
           "name": "血毒",
-          "description": "每回合失去当前体力的13% 体力＜50%时无效"
+          "description": "每回合<damage>失去当前体力的13%</damage> 体力＜50%时无效"
         },
         "mark_shuixing": {
           "name": "水星",
-          "description": "提升50点特攻值"
+          "description": "<buff>提升50点特攻值</buff>"
         },
         "mark_baicaofengmao": {
           "name": "百草丰茂",
-          "description": "草系技能命中率提升25%"
+          "description": "草系技能<buff>命中率提升25%</buff>"
         },
         "mark_shuijingqiang": {
           "name": "水晶墙",
-          "description": "受到伤害减少35% 抵挡自身特防值50%的伤害"
+          "description": "<damage>受到伤害减少35%</damage> <shield>抵挡自身特防值50%的伤害</shield>"
         },
         "mark_milinzhibi": {
           "name": "密林之壁",
-          "description": "受到普通系伤害减半"
+          "description": "<damage>受到普通系伤害减半</damage>"
         },
         "mark_tefangtisheng_50": {
           "name": "特防提升",
-          "description": "提升50点特防值"
+          "description": "<buff>提升50点特防值</buff>"
         },
         "mark_chenxing": {
           "name": "尘星",
-          "description": "每层增加35点特防值 最多3层"
+          "description": "每层<buff>增加35点特防值</buff> 最多3层"
         },
         "mark_shuangzilianji": {
           "name": "双子连击",
-          "description": "威力＜100点的攻击技能连击数+1"
+          "description": "威力＜100点的攻击技能<buff>连击数+1</buff>"
         },
         "mark_mingxiangkuilei": {
           "name": "冥想傀儡",
-          "description": "反弹受到伤害的25% 无上限"
+          "description": "反弹受到伤害的<damage>25%</damage> 无上限"
         },
         "mark_qianghuafanbei": {
           "name": "强化翻倍",
-          "description": "获得强化翻倍"
+          "description": "<buff>获得强化翻倍</buff>"
         },
         "mark_yiciyuankongjian": {
           "name": "异次元空间",
-          "description": "降低50点速度值"
+          "description": "<debuff>降低50点速度值</debuff>"
         },
         "mark_linqi": {
           "name": "磷气",
@@ -5432,63 +5432,63 @@
         },
         "mark_mingjiebo": {
           "name": "尸气冥界波",
-          "description": "下回合攻击技能无效"
+          "description": "下回合<debuff>攻击技能无效</debuff>"
         },
         "mark_wugongtisheng_cancer": {
           "name": "物攻提升",
-          "description": "物攻值增加等同于层数的点数 最多105点"
+          "description": "<buff>物攻值增加等同于层数的点数</buff> 最多105点"
         },
         "mark_tefangtisheng_cancer": {
           "name": "特防提升",
-          "description": "特防值增加等同于层数的点数 最多105点"
+          "description": "<buff>特防值增加等同于层数的点数</buff> 最多105点"
         },
         "mark_fanpu": {
           "name": "反扑",
-          "description": "伤害＜对手时下个技能连击数+1"
+          "description": "伤害＜对手时下个技能<buff>连击数+1</buff>"
         },
         "mark_ruorouqiangshi": {
           "name": "弱肉强食",
-          "description": "受到伤害增加20% 受到伤害＞对手当前体力时恢复对手最大体力的25%"
+          "description": "<damage>受到伤害增加20%</damage> 受到伤害＞对手当前体力时<heal>恢复对手最大体力的25%</heal>"
         },
         "mark_yaoxing": {
           "name": "耀星",
-          "description": "每层使对手速度值降低35点 最多105点"
+          "description": "每层使对手<debuff>速度值降低35点</debuff> 最多105点"
         },
         "mark_mangxing": {
           "name": "芒星",
-          "description": "增加50点物攻值"
+          "description": "<buff>增加50点物攻值</buff>"
         },
         "mark_shenzhichengjie": {
           "name": "神之惩戒",
-          "description": "反弹受到伤害的15% 无上限"
+          "description": "反弹受到伤害的<damage>15%</damage> 无上限"
         },
         "mark_shenzhibihu": {
           "name": "神之庇护",
-          "description": "受到伤害减少15%"
+          "description": "<damage>受到伤害减少15%</damage>"
         },
         "mark_shaluoshuangshu": {
           "name": "沙罗双树",
-          "description": "每回合恢复自身最大体力的12.5%"
+          "description": "每回合<heal>恢复自身最大体力的12.5%</heal>"
         },
         "mark_shenyouhudun": {
           "name": "神佑护盾",
-          "description": "抵挡120点伤害 达到120点时反弹50点伤害"
+          "description": "<shield>抵挡120点伤害</shield> 达到120点时<damage>反弹50点伤害</damage>"
         },
         "mark_qianchuibailian": {
           "name": "千锤百炼",
-          "description": "物攻＞对手时每回合恢复30点体力"
+          "description": "物攻＞对手时每回合<heal>恢复30点体力</heal>"
         },
         "mark_tianlongdun": {
           "name": "天龙盾",
-          "description": "下一次受到伤害减少35%"
+          "description": "下一次<damage>受到伤害减少35%</damage>"
         },
         "mark_chenxingqianghua": {
           "name": "辰星强化",
-          "description": "增加{stack}点特防值"
+          "description": "<buff>增加{stack}点特防值</buff>"
         },
         "mark_wufangtisheng": {
           "name": "物防提升",
-          "description": "物防值增加{stack}点"
+          "description": "<buff>物防值增加{stack}点</buff>"
         },
         "mark_xuanwei": {
           "name": "旋尾",
@@ -5496,15 +5496,15 @@
         },
         "mark_bingjiehuan": {
           "name": "冰结环",
-          "description": "每回合叠加1个 最多6个"
+          "description": "每回合叠加<strong>1个</strong> 最多<strong>6个</strong>"
         },
         "mark_tisu_35": {
           "name": "提速",
-          "description": "速度值增加35点1回合"
+          "description": "<buff>速度值增加35点</buff>1回合"
         },
         "mark_xingxiulingyu": {
           "name": "星宿领域效果",
-          "description": "免疫星移且全能力值增加15点"
+          "description": "免疫<mark>mark_global_xingyi</mark>且<buff>全能力值增加15点</buff>"
         }
       },
       "skill": {
@@ -5522,7 +5522,7 @@
         },
         "skill_jiaosha": {
           "name": "绞杀",
-          "description": "具有<mark>golden-zodiac-community:mark_yijiyecha</mark>时造成伤害不低于对手当前体力的12.5%"
+          "description": "具有<mark>golden-zodiac-community:mark_yijiyecha</mark>时<damage>造成伤害不低于对手当前体力的12.5%</damage>"
         },
         "skill_hudie": {
           "name": "蝴蝶",
@@ -5550,7 +5550,7 @@
         },
         "skill_zhiming": {
           "name": "致命",
-          "description": "<guaranteedHit>必中</guaranteedHit> 具有<mark>golden-zodiac-community:mark_yijiyecha</mark>及<mark>golden-zodiac-community:mark_yijihudie</mark>时暴击率增加50%"
+          "description": "<guaranteedHit>必中</guaranteedHit> 具有<mark>golden-zodiac-community:mark_yijiyecha</mark>及<mark>golden-zodiac-community:mark_yijihudie</mark>时<buff>暴击率增加50%</buff>"
         },
         "skill_yedieshuangshan": {
           "name": "夜蝶双闪",
@@ -5562,11 +5562,11 @@
         },
         "skill_liuxing": {
           "name": "流星",
-          "description": "连击2次 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时连击3次"
+          "description": "<buff>连击2次</buff> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<buff>连击3次</buff>"
         },
         "skill_shunci": {
           "name": "瞬刺",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_xingci": {
           "name": "★星刺",
@@ -5590,7 +5590,7 @@
         },
         "skill_lianshe": {
           "name": "连射",
-          "description": "连击3~4次"
+          "description": "<buff>连击3~4次</buff>"
         },
         "skill_yixi": {
           "name": "翼袭",
@@ -5602,11 +5602,11 @@
         },
         "skill_zhimingsheji": {
           "name": "致命射击",
-          "description": "对手具有<mark>golden-zodiac-community:mark_sheshoubiaoji</mark>时暴击率增加25%"
+          "description": "对手具有<mark>golden-zodiac-community:mark_sheshoubiaoji</mark>时<buff>暴击率增加25%</buff>"
         },
         "skill_luanshe": {
           "name": "乱射",
-          "description": "连击4~7次"
+          "description": "<buff>连击4~7次</buff>"
         },
         "skill_juqi": {
           "name": "聚气",
@@ -5622,31 +5622,31 @@
         },
         "skill_huixing": {
           "name": "彗星",
-          "description": "暴击率增加10% 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时效果4倍"
+          "description": "<buff>暴击率增加10%</buff> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<buff>效果4倍</buff>"
         },
         "skill_feixing": {
           "name": "飞星",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_tianxing": {
           "name": "★天星",
-          "description": "连续使用必定暴击"
+          "description": "连续使用<buff>必定暴击</buff>"
         },
         "skill_nilin": {
           "name": "逆鳞",
-          "description": "强化自身物防1级"
+          "description": "<buff>强化自身物防1级</buff>"
         },
         "skill_liren": {
           "name": "利刃",
-          "description": "物防＞对手时伤害增加50%"
+          "description": "物防＞对手时<damage>伤害增加50%</damage>"
         },
         "skill_manjiaoji": {
           "name": "蛮角击",
-          "description": "恢复造成伤害25%的体力"
+          "description": "<heal>恢复造成伤害25%的体力</heal>"
         },
         "skill_mantijianta": {
           "name": "蛮蹄践踏",
-          "description": "造成伤害不低于90点"
+          "description": "<damage>造成伤害不低于90点</damage>"
         },
         "skill_xuanwei": {
           "name": "旋尾",
@@ -5654,7 +5654,7 @@
         },
         "skill_jianfeng": {
           "name": "剑锋",
-          "description": "物攻＞对手时伤害增加50%"
+          "description": "物攻＞对手时<damage>伤害增加50%</damage>"
         },
         "skill_qixi": {
           "name": "鳍袭",
@@ -5662,23 +5662,23 @@
         },
         "skill_jijiaozhili": {
           "name": "犄角之力",
-          "description": "强化自身物攻物防1级"
+          "description": "<buff>强化自身物攻物防1级</buff>"
         },
         "skill_qijiaoshuanglian": {
           "name": "鳍角双连",
-          "description": "物攻物防＞对手时伤害增加50%"
+          "description": "物攻物防＞对手时<damage>伤害增加50%</damage>"
         },
         "skill_aisikaliba": {
           "name": "艾斯卡里巴",
-          "description": "<guaranteedHit>必中</guaranteedHit> 物攻＞对手时附加50点固伤"
+          "description": "<guaranteedHit>必中</guaranteedHit> 物攻＞对手时<damage>附加50点固伤</damage>"
         },
         "skill_yunxing": {
           "name": "陨星",
-          "description": "具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时附加65点固伤"
+          "description": "具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<damage>附加65点固伤</damage>"
         },
         "skill_yuexi": {
           "name": "跃袭",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_xuanxing": {
           "name": "★旋星",
@@ -5686,7 +5686,7 @@
         },
         "skill_bingshuang": {
           "name": "冰霜",
-          "description": "强化自身特攻1级"
+          "description": "<buff>强化自身特攻1级</buff>"
         },
         "skill_bingjiehuan": {
           "name": "冰结环",
@@ -5694,23 +5694,23 @@
         },
         "skill_lengkubingshu": {
           "name": "冷酷冰术",
-          "description": "对手每个<mark>golden-zodiac-community:mark_bingjiehuan</mark>增加10点威力"
+          "description": "对手每个<mark>golden-zodiac-community:mark_bingjiehuan</mark><damage>增加10点威力</damage>"
         },
         "skill_lengkushanji": {
           "name": "冷酷闪击",
-          "description": "消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark>附加50点固伤"
+          "description": "消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark><damage>附加50点固伤</damage>"
         },
         "skill_dongjiebingxing": {
           "name": "冻结冰星",
-          "description": "<mark>golden-zodiac-community:mark_bingjiehuan</mark>＞2个时连击4次并消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark>"
+          "description": "<mark>golden-zodiac-community:mark_bingjiehuan</mark>＞2个时<buff>连击4次</buff>并消耗1个<mark>golden-zodiac-community:mark_bingjiehuan</mark>"
         },
         "skill_dongjiezhichu": {
           "name": "冻结之触",
-          "description": "对手每个<mark>golden-zodiac-community:mark_bingjiehuan</mark>附加10点伤害"
+          "description": "对手每个<mark>golden-zodiac-community:mark_bingjiehuan</mark><damage>附加10点伤害</damage>"
         },
         "skill_bingjieshenyuan": {
           "name": "冰结深渊",
-          "description": "弱化对手速度1级"
+          "description": "<debuff>弱化对手速度1级</debuff>"
         },
         "skill_binglingcaijue": {
           "name": "冰灵裁决",
@@ -5726,15 +5726,15 @@
         },
         "skill_jiguangchengjie": {
           "name": "极光惩戒",
-          "description": "<guaranteedHit>必中</guaranteedHit> <mark>golden-zodiac-community:mark_bingjiehuan</mark>＞1个时伤害增加10%"
+          "description": "<guaranteedHit>必中</guaranteedHit> <mark>golden-zodiac-community:mark_bingjiehuan</mark>＞1个时<damage>伤害增加10%</damage>"
         },
         "skill_jixing": {
           "name": "极星",
-          "description": "恢复自身35点体力 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时效果2倍"
+          "description": "<heal>恢复自身35点体力</heal> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<buff>效果2倍</buff>"
         },
         "skill_xingzuan": {
           "name": "星钻",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_fanxing": {
           "name": "★繁星",
@@ -5742,7 +5742,7 @@
         },
         "skill_shuilian": {
           "name": "水链",
-          "description": "强化自身特攻1级"
+          "description": "<buff>强化自身特攻1级</buff>"
         },
         "skill_xuedu": {
           "name": "血毒",
@@ -5750,11 +5750,11 @@
         },
         "skill_mogongjingji": {
           "name": "魔宫荆棘",
-          "description": "对手具有<mark>golden-zodiac-community:mark_xuedu</mark>时暴击率增加50%"
+          "description": "对手具有<mark>golden-zodiac-community:mark_xuedu</mark>时<buff>暴击率增加50%</buff>"
         },
         "skill_zuanshishuixing": {
           "name": "钻石水星",
-          "description": "无视对手双防强化"
+          "description": "<buff>无视对手双防强化</buff>"
         },
         "skill_mozuanyingci": {
           "name": "魔钻硬刺",
@@ -5762,35 +5762,35 @@
         },
         "skill_xuehongxili": {
           "name": "血红洗礼",
-          "description": "对手具有<mark>golden-zodiac-community:mark_xuedu</mark>时恢复造成伤害50%的体力"
+          "description": "对手具有<mark>golden-zodiac-community:mark_xuedu</mark>时<heal>恢复造成伤害50%的体力</heal>"
         },
         "skill_shufushuizao": {
           "name": "束缚水藻",
-          "description": "弱化对手速度1级"
+          "description": "<debuff>弱化对手速度1级</debuff>"
         },
         "skill_shenyuanqianghua": {
           "name": "深源强化",
-          "description": "强化自身双防1级"
+          "description": "<buff>强化自身双防1级</buff>"
         },
         "skill_xuexingyuci": {
           "name": "血腥鱼刺",
-          "description": "无视对手护盾"
+          "description": "无视对手<shield>护盾</shield>"
         },
         "skill_shenyuanxuanwo": {
           "name": "深源漩涡",
-          "description": "附加等于双方特攻差值的伤害，计算差值时忽略能力等级变化"
+          "description": "<damage>附加等于双方特攻差值的伤害</damage>，计算差值时忽略能力等级变化"
         },
         "skill_mogongshengyan": {
           "name": "魔宫盛宴",
-          "description": "<guaranteedHit>必中</guaranteedHit> 20%弱化对手速度1级"
+          "description": "<guaranteedHit>必中</guaranteedHit> 20%<debuff>弱化对手速度1级</debuff>"
         },
         "skill_xingxing": {
           "name": "行星",
-          "description": "具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时增加50点威力"
+          "description": "具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<damage>增加50点威力</damage>"
         },
         "skill_shuici": {
           "name": "水刺",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_shuixing": {
           "name": "★水星",
@@ -5798,7 +5798,7 @@
         },
         "skill_lvying": {
           "name": "绿影",
-          "description": "强化自身速度1级"
+          "description": "<buff>强化自身速度1级</buff>"
         },
         "skill_baicaofengmao": {
           "name": "百草丰茂",
@@ -5810,23 +5810,23 @@
         },
         "skill_xuancao": {
           "name": "玄草",
-          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时50%强化自身物攻1级"
+          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时50%<buff>强化自身物攻1级</buff>"
         },
         "skill_bilvciji": {
           "name": "碧绿刺击",
-          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时附加40点固伤"
+          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时<damage>附加40点固伤</damage>"
         },
         "skill_lvxizhiquan": {
           "name": "绿息之泉",
-          "description": "解除自身弱化 具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时解除自身不良"
+          "description": "<buff>解除自身弱化</buff> 具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时解除自身<status>不良和异常状态</status>"
         },
         "skill_linzhigu": {
           "name": "林之锢",
-          "description": "弱化对手物攻1级 具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时额外弱化特攻1级"
+          "description": "<debuff>弱化对手物攻1级</debuff> 具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时额外<debuff>弱化特攻1级</debuff>"
         },
         "skill_bilincixi": {
           "name": "碧林刺袭",
-          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时附加40点固伤"
+          "description": "具有<mark>golden-zodiac-community:mark_baicaofengmao</mark>时<damage>附加40点固伤</damage>"
         },
         "skill_caojing": {
           "name": "草晶",
@@ -5838,7 +5838,7 @@
         },
         "skill_xingchenxuanzhuangong": {
           "name": "星辰旋转功",
-          "description": "<guaranteedHit>必中</guaranteedHit> 附加自身物防值17%的伤害"
+          "description": "<guaranteedHit>必中</guaranteedHit> <damage>附加自身物防值17%的伤害</damage>"
         },
         "skill_chenxing": {
           "name": "尘星",
@@ -5846,7 +5846,7 @@
         },
         "skill_xuanci": {
           "name": "旋刺",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_chenxing_star": {
           "name": "★辰星",
@@ -5854,23 +5854,23 @@
         },
         "skill_qiangjiantipo": {
           "name": "强健体魄",
-          "description": "强化自身物防1级"
+          "description": "<buff>强化自身物防1级</buff>"
         },
         "skill_mengliezhuangji": {
           "name": "猛烈撞击",
-          "description": "体力＞对手时增加40点威力"
+          "description": "体力＞对手时<damage>增加40点威力</damage>"
         },
         "skill_yanshijupao": {
           "name": "岩石巨炮",
-          "description": "10%弱化对手速度1级"
+          "description": "10%<debuff>弱化对手速度1级</debuff>"
         },
         "skill_yeniuzhixin": {
           "name": "野牛之心",
-          "description": "恢复自身物防值25%的体力"
+          "description": "<heal>恢复自身物防值25%的体力</heal>"
         },
         "skill_yemanchongzhuang": {
           "name": "野蛮冲撞",
-          "description": "最大体力＞对手时增加30点威力"
+          "description": "最大体力＞对手时<damage>增加30点威力</damage>"
         },
         "skill_mengniuzhijiao": {
           "name": "猛牛之角",
@@ -5882,27 +5882,27 @@
         },
         "skill_juhezhili": {
           "name": "聚合之力",
-          "description": "强化自身物攻物防1级"
+          "description": "<buff>强化自身物攻物防1级</buff>"
         },
         "skill_manxingbadao": {
           "name": "蛮行霸道",
-          "description": "体力＞对手时造成伤害不低于100点"
+          "description": "体力＞对手时<damage>造成伤害不低于100点</damage>"
         },
         "skill_juxinghaojiao": {
           "name": "巨型号角",
-          "description": "最大体力＞对手时附加自身物防值9%的伤害"
+          "description": "最大体力＞对手时<damage>附加自身物防值9%的伤害</damage>"
         },
         "skill_taitanxinxing": {
           "name": "泰坦新星",
-          "description": "<guaranteedHit>必中</guaranteedHit> 附加自身物防值12%的伤害"
+          "description": "<guaranteedHit>必中</guaranteedHit> <damage>附加自身物防值12%的伤害</damage>"
         },
         "skill_zhuixing": {
           "name": "坠星",
-          "description": "具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时暴击率增加40%"
+          "description": "具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<buff>暴击率增加40%</buff>"
         },
         "skill_manxi": {
           "name": "蛮袭",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_jinxing": {
           "name": "★金星",
@@ -5910,23 +5910,23 @@
         },
         "skill_guangzhinian": {
           "name": "光之念",
-          "description": "强化自身速度1级"
+          "description": "<buff>强化自身速度1级</buff>"
         },
         "skill_shuangzilianji": {
           "name": "双子连击",
-          "description": "连击1~2次 连击1次时无视Miss使自身获得<mark>golden-zodiac-community:mark_shuangzilianji</mark>"
+          "description": "<buff>连击1~2次</buff> <buff>连击1次</buff>时无视Miss使自身获得<mark>golden-zodiac-community:mark_shuangzilianji</mark>"
         },
         "skill_shuangshenganying": {
           "name": "双生暗影",
-          "description": "连击时恢复15点怒气"
+          "description": "连击时<rage>恢复15点怒气</rage>"
         },
         "skill_yiciyuankongjian": {
           "name": "异次元空间",
-          "description": "50%弱化对手速度1级，否则使对手获得<mark>golden-zodiac-community:mark_yiciyuankongjian</mark>"
+          "description": "50%<debuff>弱化对手速度1级</debuff>，否则使对手获得<mark>golden-zodiac-community:mark_yiciyuankongjian</mark>"
         },
         "skill_shuangzimigong": {
           "name": "双子迷宫",
-          "description": "70%弱化对手物攻1级，否则使对手<mark>mark_meihuo</mark>"
+          "description": "70%<debuff>弱化对手物攻1级</debuff>，否则使对手<mark>mark_meihuo</mark>"
         },
         "skill_huanmoquan": {
           "name": "幻魔拳",
@@ -5934,11 +5934,11 @@
         },
         "skill_yingzhinian": {
           "name": "影之念",
-          "description": "强化自身特攻1级"
+          "description": "<buff>强化自身特攻1级</buff>"
         },
         "skill_huimieciyuan": {
           "name": "毁灭次元",
-          "description": "消耗<mark>golden-zodiac-community:mark_yiciyuankongjian</mark>附加200点固伤"
+          "description": "消耗<mark>golden-zodiac-community:mark_yiciyuankongjian</mark><damage>附加200点固伤</damage>"
         },
         "skill_mingxiangkuilei": {
           "name": "冥想傀儡",
@@ -5946,7 +5946,7 @@
         },
         "skill_huanlongmohuangquan": {
           "name": "幻胧魔皇拳",
-          "description": "斩杀体力＜100点的对手"
+          "description": "<damage>斩杀体力＜100点的对手</damage>"
         },
         "skill_yinhexingbao": {
           "name": "银河星爆",
@@ -5954,19 +5954,19 @@
         },
         "skill_shuoxing": {
           "name": "烁星",
-          "description": "连击2次 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时连击3次"
+          "description": "<buff>连击2次</buff> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<buff>连击3次</buff>"
         },
         "skill_shunquan": {
           "name": "瞬拳",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_shuangxing": {
           "name": "★双星",
-          "description": "装备双星魔能宝石时，每级增加10点威力，无法触发<mark>golden-zodiac-community:mark_shuangzilianji</mark>"
+          "description": "装备双星魔能宝石时，每级<damage>增加10点威力</damage>，无法触发<mark>golden-zodiac-community:mark_shuangzilianji</mark>"
         },
         "skill_jiaoli": {
           "name": "脚力",
-          "description": "强化自身速度1级"
+          "description": "<buff>强化自身速度1级</buff>"
         },
         "skill_linqi": {
           "name": "磷气",
@@ -5974,15 +5974,15 @@
         },
         "skill_juxieqiansha": {
           "name": "巨蟹钳杀",
-          "description": "恢复造成伤害25%的体力"
+          "description": "<heal>恢复造成伤害25%的体力</heal>"
         },
         "skill_juxiejiaosha": {
           "name": "巨蟹绞杀",
-          "description": "吸收对手50点体力"
+          "description": "<heal>吸收对手50点体力</heal>"
         },
         "skill_shiguihunfan": {
           "name": "尸鬼魂反",
-          "description": "体力＞对手时吸收对手双方当前体力差的体力"
+          "description": "体力＞对手时<heal>吸收对手双方当前体力差的体力</heal>"
         },
         "skill_hengxingbadao": {
           "name": "横行霸道",
@@ -5990,11 +5990,11 @@
         },
         "skill_shiguichanrao": {
           "name": "尸鬼缠绕",
-          "description": "强化自身物攻1级或弱化对手物防1级"
+          "description": "<buff>强化自身物攻1级</buff>或<debuff>弱化对手物防1级</debuff>"
         },
         "skill_shiqihuanrao": {
           "name": "尸气环绕",
-          "description": "强化自身特攻1级或弱化对手特防1级"
+          "description": "<buff>强化自身特攻1级</buff>或<debuff>弱化对手特防1级</debuff>"
         },
         "skill_shiqimingjiebo": {
           "name": "尸气冥界波",
@@ -6002,11 +6002,11 @@
         },
         "skill_shiqiguicangyan": {
           "name": "尸气鬼苍焰",
-          "description": "使双方失去50点体力"
+          "description": "使双方<damage>失去50点体力</damage>"
         },
         "skill_shiqihunzangpo": {
           "name": "尸气魂葬破",
-          "description": "后制-1 <guaranteedHit>必中</guaranteedHit> 造成伤害增加35%"
+          "description": "<debuff>后制-1</debuff> <guaranteedHit>必中</guaranteedHit> <damage>造成伤害增加35%</damage>"
         },
         "skill_hengxing": {
           "name": "横星",
@@ -6014,7 +6014,7 @@
         },
         "skill_qianci": {
           "name": "钳刺",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_qianxing": {
           "name": "★钳星",
@@ -6022,7 +6022,7 @@
         },
         "skill_haodangqishi": {
           "name": "浩荡气势",
-          "description": "强化自身物攻1级"
+          "description": "<buff>强化自身物攻1级</buff>"
         },
         "skill_xiongshifanpu": {
           "name": "雄狮反扑",
@@ -6038,19 +6038,19 @@
         },
         "skill_shuangrenjiaochazhan": {
           "name": "双刃交叉斩",
-          "description": "连击2次 {combineMultihitPower, select, true {30%} other {每次命中约16.33%}}弱化对手速度1级"
+          "description": "<buff>连击2次</buff> {combineMultihitPower, select, true {30%} other {每次命中约16.33%}}<debuff>弱化对手速度1级</debuff>"
         },
         "skill_yanjinliren": {
           "name": "炎金利刃",
-          "description": "连击时弱化对手物防1级"
+          "description": "连击时<debuff>弱化对手物防1级</debuff>"
         },
         "skill_paoxiaocangqiong": {
           "name": "咆哮苍穹",
-          "description": "弱化对手特攻和物防各1级"
+          "description": "<debuff>弱化对手特攻和物防各1级</debuff>"
         },
         "skill_xiongxionglieyan": {
           "name": "熊熊烈焰",
-          "description": "连击时无视对手双防强化"
+          "description": "连击时<buff>无视对手双防强化</buff>"
         },
         "skill_ruorouqiangshi": {
           "name": "弱肉强食",
@@ -6066,11 +6066,11 @@
         },
         "skill_yaoxing": {
           "name": "耀星",
-          "description": "使自身获得1层<mark>golden-zodiac-community:mark_yaoxing</mark> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时效果2倍"
+          "description": "使自身获得1层<mark>golden-zodiac-community:mark_yaoxing</mark> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时<buff>效果2倍</buff>"
         },
         "skill_bushi": {
           "name": "捕食",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_mangxing": {
           "name": "★芒星",
@@ -6078,11 +6078,11 @@
         },
         "skill_xiangji": {
           "name": "翔击",
-          "description": "5%弱化对手物防1级"
+          "description": "5%<debuff>弱化对手物防1级</debuff>"
         },
         "skill_ningshen": {
           "name": "凝神",
-          "description": "强化自身特防1级"
+          "description": "<buff>强化自身特防1级</buff>"
         },
         "skill_shenzhichengjie": {
           "name": "神之惩戒",
@@ -6090,15 +6090,15 @@
         },
         "skill_huanyingmizong": {
           "name": "幻影迷踪",
-          "description": "具有<mark>golden-zodiac-community:mark_shenzhichengjie</mark>时附加40点固伤"
+          "description": "具有<mark>golden-zodiac-community:mark_shenzhichengjie</mark>时<damage>附加40点固伤</damage>"
         },
         "skill_shaluozhiguo": {
           "name": "沙罗之果",
-          "description": "具有<mark>golden-zodiac-community:mark_shenzhichengjie</mark>时恢复自身最大体力的25%"
+          "description": "具有<mark>golden-zodiac-community:mark_shenzhichengjie</mark>时<heal>恢复自身最大体力的25%</heal>"
         },
         "skill_xinyan": {
           "name": "心眼",
-          "description": "50%弱化对手双攻中的1级"
+          "description": "50%<debuff>弱化对手双攻中的1级</debuff>"
         },
         "skill_shenzhibihu": {
           "name": "神之庇护",
@@ -6110,7 +6110,7 @@
         },
         "skill_shaluoshuangshu": {
           "name": "沙罗双树",
-          "description": "使自身获得<mark>golden-zodiac-community:mark_shaluoshuangshu</mark> 具有<mark>golden-zodiac-community:mark_shenzhibihu</mark>时恢复50点体力"
+          "description": "使自身获得<mark>golden-zodiac-community:mark_shaluoshuangshu</mark> 具有<mark>golden-zodiac-community:mark_shenzhibihu</mark>时<heal>恢复50点体力</heal>"
         },
         "skill_tianmoxiangfu": {
           "name": "天魔降伏",
@@ -6122,27 +6122,27 @@
         },
         "skill_liudaolunhui": {
           "name": "六道轮回",
-          "description": "<guaranteedHit>必中</guaranteedHit> 附加自身特防值17%的固伤"
+          "description": "<guaranteedHit>必中</guaranteedHit> <damage>附加自身特防值17%的固伤</damage>"
         },
         "skill_canxing": {
           "name": "灿星",
-          "description": "强化自身特防1级 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时额外强化物防1级"
+          "description": "<buff>强化自身特防1级</buff> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时额外<buff>强化物防1级</buff>"
         },
         "skill_zhushan": {
           "name": "珠闪",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_xianxing": {
           "name": "★仙星",
-          "description": "装备处女魔能宝石时，每级增加10点威力"
+          "description": "装备处女魔能宝石时，每级<damage>增加10点威力</damage>"
         },
         "skill_longquan": {
           "name": "龙拳",
-          "description": "5%弱化对手速度1级"
+          "description": "5%<debuff>弱化对手速度1级</debuff>"
         },
         "skill_cuilian": {
           "name": "淬炼",
-          "description": "强化自身物攻1级"
+          "description": "<buff>强化自身物攻1级</buff>"
         },
         "skill_qianchuibailian": {
           "name": "千锤百炼",
@@ -6150,7 +6150,7 @@
         },
         "skill_zhimingyiquan": {
           "name": "致命一拳",
-          "description": "上回合造成伤害＜对手时暴击率增加75%"
+          "description": "上回合造成伤害＜对手时<buff>暴击率增加75%</buff>"
         },
         "skill_tianlongdun": {
           "name": "天龙盾",
@@ -6166,19 +6166,19 @@
         },
         "skill_lushanshenglongba": {
           "name": "庐山升龙霸",
-          "description": "暴击率增加35% 暴击伤害增加15%"
+          "description": "<buff>暴击率增加35%</buff> <damage>暴击伤害增加15%</damage>"
         },
         "skill_lushanlongfeixiang": {
           "name": "庐山龙飞翔",
-          "description": "暴击率增加35% 未暴击时增加30点威力"
+          "description": "<buff>暴击率增加35%</buff> 未暴击时<damage>增加30点威力</damage>"
         },
         "skill_lushankanglongba": {
           "name": "庐山亢龙霸",
-          "description": "体力＞对手时使双方失去差值的体力 最多600点"
+          "description": "体力＞对手时使双方<damage>失去差值的体力</damage> 最多600点"
         },
         "skill_qianrenyanwu": {
           "name": "千人演舞",
-          "description": "连击3~9次"
+          "description": "<buff>连击3~9次</buff>"
         },
         "skill_lushanbailongba": {
           "name": "庐山百龙霸",
@@ -6186,15 +6186,15 @@
         },
         "skill_longxing": {
           "name": "龙星",
-          "description": "强化自身物攻1级 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时额外强化物防1级"
+          "description": "<buff>强化自身物攻1级</buff> 具有<mark>golden-zodiac-community:mark_xingxiulingyu</mark>时额外<buff>强化物防1级</buff>"
         },
         "skill_shunshan": {
           "name": "瞬闪",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_baxing": {
           "name": "★霸星",
-          "description": "装备天秤魔能宝石时，每级附加15点伤害"
+          "description": "装备天秤魔能宝石时，每级<damage>附加15点伤害</damage>"
         }
       },
       "species": {
