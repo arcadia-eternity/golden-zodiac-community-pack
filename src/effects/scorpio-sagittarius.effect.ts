@@ -421,6 +421,7 @@ export class RemovePositiveDefensesOnCriticalHit {
       triggers: [T.OnCritPreDamage],
       operations: [{ operation: 'consumeStacks', target: 'skillTarget' }],
       markRelations: [
+        { operation: 'check', target: 'skillTarget', markId: ['stat_stage_def_up', 'stat_stage_spd_up'] },
         { operation: 'consume', target: 'skillTarget', markId: ['stat_stage_def_up', 'stat_stage_spd_up'] },
       ],
       apply(ctx) {

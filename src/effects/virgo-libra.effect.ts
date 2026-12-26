@@ -125,14 +125,16 @@ export class HalveChanceDropRandomOffense {
       sourceKind: 'skill',
       parameters: { chance },
       triggers: [T.BeforeHit],
-      operations: [
-        {
-          operation: 'changeStatStage',
-          target: 'skillTarget',
-          direction: 'down',
-          parameters: { triggerChance: chance },
-        },
-      ],
+      operations: (['atk', 'spa'] as const).map(
+        stat =>
+          ({
+            operation: 'changeStatStage',
+            target: 'skillTarget',
+            stat,
+            direction: 'down',
+            parameters: { triggerChance: chance },
+          }) as const,
+      ),
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
         if (ctx.parent.actualTarget && conditions.chance(chance)(ctx)) {
