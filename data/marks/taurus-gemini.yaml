@@ -1,12 +1,14 @@
 - id: mark_shuangzilianji
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: extra-hit-below-hundred-power
       definitionId: { $ref: { projectId: golden-zodiac-community, kind: behavior, id: extra-hit-below-hundred-power } }
 - id: mark_mingxiangkuilei
   config:
     persistent: false
+    keepOnSwitchOut: true
     duration: 5
   behaviors:
     - useId: reflect-quarter-attack-damage

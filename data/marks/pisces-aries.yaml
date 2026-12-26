@@ -11,6 +11,7 @@
 - id: mark_shuixing
   config:
     persistent: true
+    keepOnSwitchOut: true
   effect:
     - effect_mark_add_spa_50
 - id: mark_baicaofengmao
@@ -27,6 +28,7 @@
 - id: mark_shuijingqiang
   config:
     persistent: true
+    keepOnSwitchOut: true
     isShield: true
     stackable: true
     maxStacks: 2147483647
@@ -36,6 +38,7 @@
 - id: mark_milinzhibi
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: halve-normal-damage
       definitionId:
@@ -46,6 +49,7 @@
 - id: mark_tefangtisheng_50
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: increase-special-defense-fifty
       definitionId:
@@ -56,6 +60,7 @@
 - id: mark_chenxing
   config:
     persistent: true
+    keepOnSwitchOut: true
     stackable: true
     defaultStacks: 1
     maxStacks: 3

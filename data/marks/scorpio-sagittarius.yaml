@@ -35,6 +35,7 @@
 - id: mark_xieshihuifu
   config:
     persistent: false
+    keepOnSwitchOut: true
     duration: 3
     durationClock:
       kind: globalRound

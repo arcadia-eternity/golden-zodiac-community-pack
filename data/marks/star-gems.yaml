@@ -1,6 +1,7 @@
 - id: mark_chenxingqianghua
   config:
     persistent: true
+    keepOnSwitchOut: true
     stackable: true
     maxStacks: 50
     stackStrategy: replace
@@ -11,6 +12,7 @@
 - id: mark_wufangtisheng
   config:
     persistent: true
+    keepOnSwitchOut: true
     stackable: true
     maxStacks: 50
     stackStrategy: replace
