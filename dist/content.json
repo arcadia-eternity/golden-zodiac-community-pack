@@ -6553,6 +6553,7 @@
         "id": "mark_chenxing",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "defaultStacks": 1,
           "maxStacks": 3,
@@ -6575,6 +6576,7 @@
         "id": "mark_chenxingqianghua",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 50,
           "stackStrategy": "replace"
@@ -8256,7 +8258,8 @@
       {
         "id": "mark_fanpu",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8300,7 +8303,8 @@
       {
         "id": "mark_linqi",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "effect": [
           "effect_mark_increase_healing_received_25_percent"
@@ -8309,7 +8313,8 @@
       {
         "id": "mark_mangxing",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8327,7 +8332,8 @@
       {
         "id": "mark_milinzhibi",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8369,6 +8375,7 @@
         "id": "mark_mingxiangkuilei",
         "config": {
           "persistent": false,
+          "keepOnSwitchOut": true,
           "duration": 5
         },
         "behaviors": [
@@ -8387,7 +8394,8 @@
       {
         "id": "mark_qianchuibailian",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8448,7 +8456,8 @@
         "id": "mark_shaluoshuangshu",
         "config": {
           "duration": 5,
-          "persistent": false
+          "persistent": false,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8468,6 +8477,7 @@
         "config": {
           "isShield": true,
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "stackStrategy": "max",
           "maxStacks": 120,
@@ -8490,7 +8500,8 @@
         "id": "mark_shenzhibihu",
         "config": {
           "duration": 5,
-          "persistent": false
+          "persistent": false,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8509,7 +8520,8 @@
         "id": "mark_shenzhichengjie",
         "config": {
           "duration": 5,
-          "persistent": false
+          "persistent": false,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8537,7 +8549,8 @@
       {
         "id": "mark_shuangzilianji",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8556,6 +8569,7 @@
         "id": "mark_shuijingqiang",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "isShield": true,
           "stackable": true,
           "maxStacks": 2147483647,
@@ -8568,7 +8582,8 @@
       {
         "id": "mark_shuixing",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "effect": [
           "effect_mark_add_spa_50"
@@ -8577,7 +8592,8 @@
       {
         "id": "mark_tefangtisheng_50",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8596,6 +8612,7 @@
         "id": "mark_tefangtisheng_cancer",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 105,
           "stackStrategy": "stack"
@@ -8616,7 +8633,8 @@
       {
         "id": "mark_tianlongdun",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -8661,6 +8679,7 @@
         "id": "mark_wufangtisheng",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 50,
           "stackStrategy": "replace"
@@ -8682,6 +8701,7 @@
         "id": "mark_wugongtisheng_cancer",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 105,
           "stackStrategy": "stack"
@@ -8703,6 +8723,7 @@
         "id": "mark_xieshihuifu",
         "config": {
           "persistent": false,
+          "keepOnSwitchOut": true,
           "duration": 3,
           "durationClock": {
             "kind": "globalRound"
@@ -8781,6 +8802,7 @@
         "id": "mark_yaoxing",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "stackStrategy": "stack",
           "maxStacks": 3
