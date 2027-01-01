@@ -647,15 +647,16 @@ export class AddHitAfterDealingLessRoundDamage {
   static turnEnd(ctx: Frame<T.TurnEnd>) {
     if (!conditions.ownerIsActive(ctx)) return
     const pet = ctx.read(targets.ownerPet.first())
-    let ownLoss = 0
-    let rivalLoss = 0
+    let ownDamage = 0
+    let rivalDamage = 0
     for (const action of ctx.parent.contexts) {
       const use = action as UseSkillContext
       if (use.type !== 'use-skill' || !use.damageSummary) continue
-      if (use.pet === pet) ownLoss += use.damageSummary.totalHpLoss
-      else rivalLoss += use.damageSummary.totalHpLoss
+      const damage = use.damageSummary.hits.reduce((sum, hit) => sum + hit.dealtDamage, 0)
+      if (use.pet === pet) ownDamage += damage
+      else rivalDamage += damage
     }
-    if (ownLoss < rivalLoss) ctx.ops.setEffectState(counterRound, ctx.parent.battle.currentTurn + 1)
+    if (ownDamage < rivalDamage) ctx.ops.setEffectState(counterRound, ctx.parent.battle.currentTurn + 1)
   }
   static beforeMultiHit(ctx: Frame<T.BeforeMultiHit>) {
     if (conditions.ownerUsesSkill(ctx) && ctx.getEffectState(counterRound) === ctx.parent.battle.currentTurn) {

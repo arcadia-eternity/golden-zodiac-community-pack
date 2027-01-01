@@ -49,8 +49,8 @@ export class ComparePreviousRoundDamage {
     const { origin, result, target } = ctx.parent
     if (!owner || !opponent || !result || origin.trigger === 'effect') return
     let balance = ctx.getEffectState(thisRoundBalance)
-    if (origin.petId === owner.id && target === opponent) balance += result.hpLoss
-    else if (origin.petId === opponent.id && target === owner) balance -= result.hpLoss
+    if (origin.petId === owner.id && target === opponent) balance += result.dealtDamage
+    else if (origin.petId === opponent.id && target === owner) balance -= result.dealtDamage
     else return
     ctx.ops.setEffectState(thisRoundBalance, balance)
   }
